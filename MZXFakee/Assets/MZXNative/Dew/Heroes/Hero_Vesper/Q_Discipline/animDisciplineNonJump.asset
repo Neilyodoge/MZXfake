@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animDisciplineNonJump
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: f2d870f102d15e4cb6e145071b36b708, type: 2}
+    trimRange: {x: 0.059272006, y: 0.20303819}
+    duration: 1.5
+    timeCurve: 8
+  onlyUpperBody: 0
+  overrideWalk: 1
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 0
+  <resourceId>k__BackingField: 4b41a4761e524dc49bf151fffc35d6ba

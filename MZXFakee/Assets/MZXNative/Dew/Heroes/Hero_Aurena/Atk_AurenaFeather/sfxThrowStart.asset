@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxThrowStart
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 5eee98554e4550bdbc0a21f097da6cee, type: 3}
+  - {fileID: 8300000, guid: 4acee792fcfc5759861bf3b77d8b6f9a, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.4
+  volume: 0.5
+  timeOffset: 0.05
+  <resourceId>k__BackingField: fce744c7fd6882544a0f7cced74a02a7

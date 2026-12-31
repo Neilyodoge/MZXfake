@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animMistAttackEnd
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 766b3d032bc5598b8e6fc287109c859b, type: 2}
+    trimRange: {x: 0.25363442, y: 0.9872404}
+    duration: 1
+    timeCurve: 2
+  - rawClip: {fileID: 7400000, guid: 0f3cb7616194505cb6039fc0a6bb16eb, type: 2}
+    trimRange: {x: 0.26273346, y: 0.8134119}
+    duration: 1
+    timeCurve: 2
+  - rawClip: {fileID: 7400000, guid: c48abffcd0e8544a9c0e95d8908dacc6, type: 2}
+    trimRange: {x: 0.8857297, y: 1.6605654}
+    duration: 1
+    timeCurve: 0
+  onlyUpperBody: 0
+  overrideWalk: 2
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 0
+  <resourceId>k__BackingField: 743d177d98257244e85967c9c633ee9d

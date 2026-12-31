@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxChargeHitEachVictim
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f137fe596ed55281b122c61333cb6c46, type: 3}
+  - {fileID: 8300000, guid: 3f5a53ccdd1f50919fd9d74da42ac98e, type: 3}
+  - {fileID: 8300000, guid: 48968f726d0f572b90a70ecba1c5afd3, type: 3}
+  - {fileID: 8300000, guid: 5cf736bed8a75e4887ac62bba27e8947, type: 3}
+  - {fileID: 8300000, guid: 08d3e69f62d35732ad14fee3386bd73c, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.4
+  volume: 0.15
+  timeOffset: 0
+  <resourceId>k__BackingField: b516b5a9e4ada9d4bbfb3349fae9bc93

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxInnocenceShoot
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 8f8f345987be5a7296ef356d60a667ab, type: 3}
+  - {fileID: 8300000, guid: 5c7a05487a455c44b9239c9d323c992e, type: 3}
+  - {fileID: 8300000, guid: 40194e8587125075871d6b4b3436a29a, type: 3}
+  pitch: 2
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 2
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: ae9ad48e007a4de4b9063876380946b0

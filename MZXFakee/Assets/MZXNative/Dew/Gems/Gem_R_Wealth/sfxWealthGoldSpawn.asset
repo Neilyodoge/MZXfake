@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxWealthGoldSpawn
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 79063123081851a3b5474a7624b7151e, type: 3}
+  - {fileID: 8300000, guid: b8adadf2bb8b517bbe76ef0c5dac1fae, type: 3}
+  - {fileID: 8300000, guid: b7ee0e05232c58a4b8b17f0d6ca8a2c6, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: 034fc0e2c290ee74ebee1d245be97283

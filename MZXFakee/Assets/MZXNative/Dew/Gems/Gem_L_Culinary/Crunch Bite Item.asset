@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: Crunch Bite Item
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: d1f3eb356acd58a4a19c697256bfa614, type: 3}
+  - {fileID: 8300000, guid: 4a6e69e26c1a5046b94e96688ce66645, type: 3}
+  - {fileID: 8300000, guid: 1f5724c810355e688c782d2b620f33de, type: 3}
+  - {fileID: 8300000, guid: 6873f69f70775e5ea5961f6b2091d30a, type: 3}
+  - {fileID: 8300000, guid: c3214e3e2a1652b1873508b6d56602f6, type: 3}
+  - {fileID: 8300000, guid: a5d97e189df951eb9ddd2e7a776701b3, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: 86efc4e3f4a9af84ea1edf598b2e4aa0

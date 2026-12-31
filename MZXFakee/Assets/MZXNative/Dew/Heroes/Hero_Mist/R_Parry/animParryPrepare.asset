@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animParryPrepare
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: ad25079bc4c659ae90ab4805f6629d8f, type: 2}
+    trimRange: {x: 0.117167436, y: 0.2979704}
+    duration: 0.7
+    timeCurve: 0
+  onlyUpperBody: 0
+  overrideWalk: 0
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 0
+  <resourceId>k__BackingField: 149c9bdcf4d3e984aa39c3d4da9156bf

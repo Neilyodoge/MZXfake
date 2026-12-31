@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxThornFlavourRaw
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 9dca9fefd9f258c0be8ad6574e77f41d, type: 3}
+  - {fileID: 8300000, guid: 0b7187eb9fd4538cb8398fae7da36b1b, type: 3}
+  - {fileID: 8300000, guid: 05b446a7df205e11bee6f0264e0f833f, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.85
+  maxPitch: 1.05
+  volume: 0.8
+  timeOffset: 0
+  <resourceId>k__BackingField: ccc2fec42f6074147a6841f72b5db4f7

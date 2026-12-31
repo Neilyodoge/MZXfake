@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxOrbLand
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 9d33a038cc1b54b298800a71ea53a556, type: 3}
+  - {fileID: 8300000, guid: 476ae3bc9e2b57ac9f888f789db49610, type: 3}
+  - {fileID: 8300000, guid: 3232d9ba45895371b2000faf5bc666cc, type: 3}
+  - {fileID: 8300000, guid: ccfd9fb8fd63553e8a400180bc9adb0f, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.1
+  timeOffset: 0
+  <resourceId>k__BackingField: 0538030c5c1dff0419ac127090d3bc22

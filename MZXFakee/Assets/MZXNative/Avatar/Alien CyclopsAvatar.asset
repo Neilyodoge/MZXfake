@@ -1,0 +1,981 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!90 &9000000
+Avatar:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Alien CyclopsAvatar
+  m_AvatarSize: 3736
+  m_Avatar:
+    serializedVersion: 3
+    m_AvatarSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 4
+          m_AxesId: -1
+        - m_ParentId: 5
+          m_AxesId: -1
+        - m_ParentId: 6
+          m_AxesId: -1
+        - m_ParentId: 7
+          m_AxesId: -1
+        - m_ParentId: 8
+          m_AxesId: -1
+        - m_ParentId: 9
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 11
+          m_AxesId: -1
+        - m_ParentId: 12
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 14
+          m_AxesId: -1
+        - m_ParentId: 15
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 17
+          m_AxesId: -1
+        - m_ParentId: 18
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 20
+          m_AxesId: -1
+        - m_ParentId: 21
+          m_AxesId: -1
+        - m_ParentId: 3
+          m_AxesId: -1
+        - m_ParentId: 23
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        m_ID: 000000006ad3a360d90790f75ee8fb3a5d53ddf8ca478823864d9e0b511a6dd3ee421420f6181acf3f9a311805b852a8c44ea8cf309a1828e69182771de069b971b6507213fac33355400880335d9d9ef0d313ec8ceec9f67271d5c43858391f2c3d5c73b5a08720579eaec523ca3ee0c1f41705
+        m_AxesArray: []
+    m_AvatarSkeletonPose:
+      data:
+        m_X:
+        - t:
+            x: 0
+            y: 0
+            z: 0
+          q:
+            x: 0
+            y: 0
+            z: 0
+            w: 1
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0
+            y: 0
+            z: 3.6670063E-08
+          q:
+            x: -0.7071068
+            y: -1.5559617E-13
+            z: -1.3172448E-09
+            w: 0.7071068
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0
+            y: 0
+            z: 0
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -7.442836E-10
+            y: 0.3909554
+            z: -0.017027972
+          q:
+            x: 0.52779764
+            y: -0.4705632
+            z: -0.5277976
+            w: 0.4705631
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.028088417
+            y: -0.00014723778
+            z: 2.992806E-11
+          q:
+            x: 7.552259E-09
+            y: -1.2489792E-07
+            z: -0.0006641821
+            w: 0.9999998
+          s:
+            x: 1.0000001
+            y: 1.0000002
+            z: 1
+        - t:
+            x: -0.11998832
+            y: 0
+            z: 9.094947E-15
+          q:
+            x: -3.0936644E-09
+            y: -4.042385E-08
+            z: 0.038667798
+            w: 0.99925214
+          s:
+            x: 0.99999994
+            y: 0.99999976
+            z: 1
+        - t:
+            x: -0.06329048
+            y: 0
+            z: 1.8189894E-14
+          q:
+            x: 1.1918168E-08
+            y: 1.726416E-07
+            z: 0.031021034
+            w: 0.99951875
+          s:
+            x: 1
+            y: 1.0000001
+            z: 1
+        - t:
+            x: -0.068451114
+            y: 0
+            z: 0
+          q:
+            x: 1.7028957E-10
+            y: 1.0159936E-08
+            z: 0.0014919315
+            w: 0.9999989
+          s:
+            x: 0.9999998
+            y: 0.9999997
+            z: 1
+        - t:
+            x: -0.06662979
+            y: 0
+            z: 0
+          q:
+            x: -3.3346548E-09
+            y: 8.796717E-08
+            z: 0.01983532
+            w: 0.99980325
+          s:
+            x: 0.99999994
+            y: 0.9999998
+            z: 0.9999999
+        - t:
+            x: -0.09852417
+            y: 0
+            z: 0
+          q:
+            x: -7.744443E-10
+            y: -8.221798E-08
+            z: 0.030703943
+            w: 0.9995285
+          s:
+            x: 1.0000002
+            y: 1.0000004
+            z: 1.0000001
+        - t:
+            x: -0.19329803
+            y: -0.0022642135
+            z: 4.408639E-10
+          q:
+            x: -1.9082922E-15
+            y: -1.3615394E-07
+            z: -0.6992755
+            w: 0.7148523
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.030749587
+            y: 0.13440283
+            z: 0.12960824
+          q:
+            x: -0.26726243
+            y: 0.9018821
+            z: 0.33016482
+            w: 0.07855363
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.17963216
+            y: 9.5367426E-08
+            z: -4.7683715E-09
+          q:
+            x: -0.012919995
+            y: 0.059241913
+            z: 0.21900363
+            w: 0.9738382
+          s:
+            x: 1.0000033
+            y: 0.99999744
+            z: 0.9999993
+        - t:
+            x: -0.111087084
+            y: 1.9073486E-08
+            z: 0
+          q:
+            x: 0.08490909
+            y: -0.008945756
+            z: 0.04753963
+            w: 0.9952138
+          s:
+            x: 0.9999958
+            y: 1.0000043
+            z: 1.0000001
+        - t:
+            x: 0.030749625
+            y: 0.13440284
+            z: -0.12960824
+          q:
+            x: -0.2672978
+            y: 0.901879
+            z: -0.33015737
+            w: -0.07850004
+          s:
+            x: 0.99999994
+            y: 1
+            z: 0.99999994
+        - t:
+            x: -0.17963216
+            y: 9.5367426E-08
+            z: 4.7683715E-09
+          q:
+            x: 0.012842683
+            y: -0.059096448
+            z: 0.21904585
+            w: 0.97383857
+          s:
+            x: 0.9999966
+            y: 1.0000026
+            z: 1.0000007
+        - t:
+            x: -0.11108707
+            y: 0
+            z: 7.152557E-09
+          q:
+            x: -0.08485579
+            y: 0.008847256
+            z: 0.047500867
+            w: 0.9952211
+          s:
+            x: 1.0000042
+            y: 0.99999577
+            z: 1.0000001
+        - t:
+            x: 0.058636207
+            y: -0.13348715
+            z: 0.15473537
+          q:
+            x: 0.12901041
+            y: 0.93382186
+            z: -0.32049704
+            w: 0.09281571
+          s:
+            x: 1
+            y: 1
+            z: 1.0000001
+        - t:
+            x: -0.16002719
+            y: 0
+            z: -7.152557E-09
+          q:
+            x: -0.004120674
+            y: 0.024624806
+            z: -0.14733817
+            w: 0.988771
+          s:
+            x: 1.0000001
+            y: 1.0000004
+            z: 1.0000002
+        - t:
+            x: -0.12015071
+            y: -1.9073486E-08
+            z: -7.152557E-09
+          q:
+            x: -0.084246784
+            y: -0.0034203979
+            z: -0.094083324
+            w: 0.99198747
+          s:
+            x: 1.0000002
+            y: 1.0000001
+            z: 0.9999995
+        - t:
+            x: 0.058636244
+            y: -0.13348715
+            z: -0.15473537
+          q:
+            x: 0.1290113
+            y: 0.93382174
+            z: 0.3204969
+            w: -0.09281635
+          s:
+            x: 1
+            y: 0.99999994
+            z: 1
+        - t:
+            x: -0.16002719
+            y: 3.8146972E-08
+            z: 4.2915342E-08
+          q:
+            x: 0.0041215173
+            y: -0.02462509
+            z: -0.14734057
+            w: 0.98877066
+          s:
+            x: 1.0000002
+            y: 0.9999996
+            z: 1.0000004
+        - t:
+            x: -0.12015072
+            y: -1.9073486E-08
+            z: -1.1920928E-08
+          q:
+            x: 0.084245734
+            y: 0.0034204007
+            z: -0.09408155
+            w: 0.9919877
+          s:
+            x: 0.9999997
+            y: 1.0000005
+            z: 1.0000002
+        - t:
+            x: 0.08354301
+            y: -0.21295951
+            z: 4.1464745E-08
+          q:
+            x: 1.2019361E-13
+            y: 1.7103385E-07
+            z: 0.8784161
+            w: 0.4778966
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.05421136
+            y: 0
+            z: -9.094947E-15
+          q:
+            x: -3.9754708E-15
+            y: -1.750209E-08
+            z: -0.089889795
+            w: 0.9959517
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.17519549
+            y: -1.14812195E-08
+            z: 0.18216564
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.17519544
+            y: -1.1481229E-08
+            z: 0.18216568
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.1969619
+            y: -2.7741947E-09
+            z: -0.20628373
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.19696197
+            y: -2.7742049E-09
+            z: -0.20628366
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+    m_DefaultPose:
+      data:
+        m_X:
+        - t:
+            x: 0
+            y: 0
+            z: 0
+          q:
+            x: 0
+            y: 0
+            z: 0
+            w: 1
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0
+            y: 0
+            z: 3.6670063E-08
+          q:
+            x: -0.7071068
+            y: -1.5559617E-13
+            z: -1.3172448E-09
+            w: 0.7071068
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0
+            y: 0
+            z: 0
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -7.442836E-10
+            y: 0.3909554
+            z: -0.017027972
+          q:
+            x: 0.52779764
+            y: -0.4705632
+            z: -0.5277976
+            w: 0.4705631
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.028088417
+            y: -0.00014723778
+            z: 2.992806E-11
+          q:
+            x: 7.552259E-09
+            y: -1.2489792E-07
+            z: -0.0006641821
+            w: 0.9999998
+          s:
+            x: 1.0000001
+            y: 1.0000002
+            z: 1
+        - t:
+            x: -0.11998832
+            y: 0
+            z: 9.094947E-15
+          q:
+            x: -3.0936644E-09
+            y: -4.042385E-08
+            z: 0.038667798
+            w: 0.99925214
+          s:
+            x: 0.99999994
+            y: 0.99999976
+            z: 1
+        - t:
+            x: -0.06329048
+            y: 0
+            z: 1.8189894E-14
+          q:
+            x: 1.1918168E-08
+            y: 1.726416E-07
+            z: 0.031021034
+            w: 0.99951875
+          s:
+            x: 1
+            y: 1.0000001
+            z: 1
+        - t:
+            x: -0.068451114
+            y: 0
+            z: 0
+          q:
+            x: 1.7028957E-10
+            y: 1.0159936E-08
+            z: 0.0014919315
+            w: 0.9999989
+          s:
+            x: 0.9999998
+            y: 0.9999997
+            z: 1
+        - t:
+            x: -0.06662979
+            y: 0
+            z: 0
+          q:
+            x: -3.3346548E-09
+            y: 8.796717E-08
+            z: 0.01983532
+            w: 0.99980325
+          s:
+            x: 0.99999994
+            y: 0.9999998
+            z: 0.9999999
+        - t:
+            x: -0.09852417
+            y: 0
+            z: 0
+          q:
+            x: -7.744443E-10
+            y: -8.221798E-08
+            z: 0.030703943
+            w: 0.9995285
+          s:
+            x: 1.0000002
+            y: 1.0000004
+            z: 1.0000001
+        - t:
+            x: -0.19329803
+            y: -0.0022642135
+            z: 4.408639E-10
+          q:
+            x: -1.9082922E-15
+            y: -1.3615394E-07
+            z: -0.6992755
+            w: 0.7148523
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.030749587
+            y: 0.13440283
+            z: 0.12960824
+          q:
+            x: -0.26726243
+            y: 0.9018821
+            z: 0.33016482
+            w: 0.07855363
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.17963216
+            y: 9.5367426E-08
+            z: -4.7683715E-09
+          q:
+            x: -0.012919995
+            y: 0.059241913
+            z: 0.21900363
+            w: 0.9738382
+          s:
+            x: 1.0000033
+            y: 0.99999744
+            z: 0.9999993
+        - t:
+            x: -0.111087084
+            y: 1.9073486E-08
+            z: 0
+          q:
+            x: 0.08490909
+            y: -0.008945756
+            z: 0.04753963
+            w: 0.9952138
+          s:
+            x: 0.9999958
+            y: 1.0000043
+            z: 1.0000001
+        - t:
+            x: 0.030749625
+            y: 0.13440284
+            z: -0.12960824
+          q:
+            x: -0.2672978
+            y: 0.901879
+            z: -0.33015737
+            w: -0.07850004
+          s:
+            x: 0.99999994
+            y: 1
+            z: 0.99999994
+        - t:
+            x: -0.17963216
+            y: 9.5367426E-08
+            z: 4.7683715E-09
+          q:
+            x: 0.012842683
+            y: -0.059096448
+            z: 0.21904585
+            w: 0.97383857
+          s:
+            x: 0.9999966
+            y: 1.0000026
+            z: 1.0000007
+        - t:
+            x: -0.11108707
+            y: 0
+            z: 7.152557E-09
+          q:
+            x: -0.08485579
+            y: 0.008847256
+            z: 0.047500867
+            w: 0.9952211
+          s:
+            x: 1.0000042
+            y: 0.99999577
+            z: 1.0000001
+        - t:
+            x: 0.058636207
+            y: -0.13348715
+            z: 0.15473537
+          q:
+            x: 0.12901041
+            y: 0.93382186
+            z: -0.32049704
+            w: 0.09281571
+          s:
+            x: 1
+            y: 1
+            z: 1.0000001
+        - t:
+            x: -0.16002719
+            y: 0
+            z: -7.152557E-09
+          q:
+            x: -0.004120674
+            y: 0.024624806
+            z: -0.14733817
+            w: 0.988771
+          s:
+            x: 1.0000001
+            y: 1.0000004
+            z: 1.0000002
+        - t:
+            x: -0.12015071
+            y: -1.9073486E-08
+            z: -7.152557E-09
+          q:
+            x: -0.084246784
+            y: -0.0034203979
+            z: -0.094083324
+            w: 0.99198747
+          s:
+            x: 1.0000002
+            y: 1.0000001
+            z: 0.9999995
+        - t:
+            x: 0.058636244
+            y: -0.13348715
+            z: -0.15473537
+          q:
+            x: 0.1290113
+            y: 0.93382174
+            z: 0.3204969
+            w: -0.09281635
+          s:
+            x: 1
+            y: 0.99999994
+            z: 1
+        - t:
+            x: -0.16002719
+            y: 3.8146972E-08
+            z: 4.2915342E-08
+          q:
+            x: 0.0041215173
+            y: -0.02462509
+            z: -0.14734057
+            w: 0.98877066
+          s:
+            x: 1.0000002
+            y: 0.9999996
+            z: 1.0000004
+        - t:
+            x: -0.12015072
+            y: -1.9073486E-08
+            z: -1.1920928E-08
+          q:
+            x: 0.084245734
+            y: 0.0034204007
+            z: -0.09408155
+            w: 0.9919877
+          s:
+            x: 0.9999997
+            y: 1.0000005
+            z: 1.0000002
+        - t:
+            x: 0.08354301
+            y: -0.21295951
+            z: 4.1464745E-08
+          q:
+            x: 1.2019361E-13
+            y: 1.7103385E-07
+            z: 0.8784161
+            w: 0.4778966
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.05421136
+            y: 0
+            z: -9.094947E-15
+          q:
+            x: -3.9754708E-15
+            y: -1.750209E-08
+            z: -0.089889795
+            w: 0.9959517
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.17519549
+            y: -1.14812195E-08
+            z: 0.18216564
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.17519544
+            y: -1.1481229E-08
+            z: 0.18216568
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: -0.1969619
+            y: -2.7741947E-09
+            z: -0.20628373
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+        - t:
+            x: 0.19696197
+            y: -2.7742049E-09
+            z: -0.20628366
+          q:
+            x: 0.50000006
+            y: -0.50000006
+            z: -0.49999997
+            w: 0.49999997
+          s:
+            x: 1
+            y: 1
+            z: 1
+    m_SkeletonNameIDArray: 000000006ad3a360d90790f75ee8fb3a303b830f8a6a8a961c5a8de1bfcfe97f29ffee0891544a0bf3c93f4a88fba69b32aaaf02187981bd6bd27644d1837fddfbe083d99eb9370024e83e9962d96ab47d90e7dfc7c1ee46814068d0553067e8ef616e71b5a08720579eaec523ca3ee0c1f41705
+    m_Human:
+      data:
+        serializedVersion: 2
+        m_RootX:
+          t:
+            x: 0
+            y: 0
+            z: 0
+          q:
+            x: 0
+            y: 0
+            z: 0
+            w: 1
+          s:
+            x: 1
+            y: 1
+            z: 1
+        m_Skeleton:
+          data:
+            m_Node: []
+            m_ID:
+            m_AxesArray: []
+        m_SkeletonPose:
+          data:
+            m_X: []
+        m_LeftHand:
+          data:
+            m_HandBoneIndex: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        m_RightHand:
+          data:
+            m_HandBoneIndex: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        m_HumanBoneIndex: ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+        m_HumanBoneMass:
+        - 0.14545456
+        - 0.12121213
+        - 0.12121213
+        - 0.048484854
+        - 0.048484854
+        - 0.009696971
+        - 0.009696971
+        - 0.030303033
+        - 0.14545456
+        - 0.14545456
+        - 0.012121214
+        - 0.048484854
+        - 0.006060607
+        - 0.006060607
+        - 0.024242427
+        - 0.024242427
+        - 0.01818182
+        - 0.01818182
+        - 0.006060607
+        - 0.006060607
+        - 0.0024242427
+        - 0.0024242427
+        - 0
+        - 0
+        - 0
+        m_Scale: 1
+        m_ArmTwist: 0.5
+        m_ForeArmTwist: 0.5
+        m_UpperLegTwist: 0.5
+        m_LegTwist: 0.5
+        m_ArmStretch: 0.05
+        m_LegStretch: 0.05
+        m_FeetSpacing: 0
+        m_HasLeftHand: 0
+        m_HasRightHand: 0
+        m_HasTDoF: 0
+    m_HumanSkeletonIndexArray:
+    m_HumanSkeletonReverseIndexArray:
+    m_RootMotionBoneIndex: 3
+    m_RootMotionBoneX:
+      t:
+        x: 0
+        y: 0
+        z: 0
+      q:
+        x: 0.52779764
+        y: -0.4705632
+        z: -0.5277976
+        w: 0.4705631
+      s:
+        x: 1
+        y: 1
+        z: 1
+    m_RootMotionSkeleton:
+      data:
+        m_Node:
+        - m_ParentId: -1
+          m_AxesId: -1
+        - m_ParentId: 0
+          m_AxesId: -1
+        m_ID: 000000005ee8fb3a
+        m_AxesArray: []
+    m_RootMotionSkeletonPose:
+      data:
+        m_X: []
+    m_RootMotionSkeletonIndexArray: 0000000003000000
+  m_TOS:
+    4140428940: RigPelvis/RigBRLeg1/RigBRLeg2
+    3547142737: RigPelvis/RigNeck1/RigNeck2/RigNeck3/RigNeck4
+    3302322546: RigPelvis/RigBRLeg1/RigBRLeg2/RigBRLegAnkle
+    523851832: RigPelvis/RigTail1
+    3316555351: RigFRLegPlatform
+    1935424812: RigPelvis/RigTail1/RigTail2
+    1917892209: RigPelvis/RigFRLeg1/RigFRLeg2/RigFRLegAnkle
+    538198766: RigPelvis/RigNeck1/RigNeck2/RigNeck3/RigNeck4/RigNeck5
+    4175254365: RigPelvis/RigNeck1
+    596133834: RigPelvis/RigNeck1/RigNeck2
+    3483913924: RigPelvis/RigFLLeg1/RigFLLeg2
+    2148024405: RigPelvis/RigBLLeg1/RigBLLeg2
+    2661113139: RigPelvis/RigBLLeg1/RigBLLeg2/RigBLLegAnkle
+    2823993349: RigPelvis/RigFLLeg1
+    1621349226: Alien Cyclops
+    405903935: RigPelvis/RigNeck1/RigNeck2/RigNeck3/RigNeck4/RigNeck5/RigHead/RigEyeball
+    194923910: RigPelvis/RigNeck1/RigNeck2/RigNeck3
+    672700976: RigPelvis/RigFLLeg1/RigFLLeg2/RigFLLegAnkle
+    0:
+    4153411545: Rig
+    2005045734: RigPelvis/RigFRLeg1
+    989587550: RigPelvis
+    545759413: RigFLLegPlatform
+    3960722416: RigPelvis/RigBRLeg1
+    868481555: RigPelvis/RigBLLeg1
+    3110723613: RigPelvis/RigFRLeg1/RigFRLeg2
+    3474594038: RigPelvis/RigNeck1/RigNeck2/RigNeck3/RigNeck4/RigNeck5/RigHead
+    3762211363: RigBLLegPlatform
+    85456065: RigBRLegPlatform
+  m_HumanDescription:
+    serializedVersion: 3
+    m_Human: []
+    m_Skeleton: []
+    m_ArmTwist: 0.5
+    m_ForeArmTwist: 0.5
+    m_UpperLegTwist: 0.5
+    m_LegTwist: 0.5
+    m_ArmStretch: 0.05
+    m_LegStretch: 0.05
+    m_FeetSpacing: 0
+    m_GlobalScale: 1
+    m_RootMotionBoneName: RigPelvis
+    m_HasTranslationDoF: 0
+    m_HasExtraRoot: 0
+    m_SkeletonHasParents: 1

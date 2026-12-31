@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxAurenaBeforeSwingFlavour
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e50d9320510359b5ac676a2f53a4a135, type: 3}
+  - {fileID: 8300000, guid: 4e5d28f1a8195230842b2bd0e9df48dc, type: 3}
+  - {fileID: 8300000, guid: 22ef00b51fdd561385fd791e641ceb1f, type: 3}
+  pitch: 0.7
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 2
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: bd601d7f867bfba4496389d2d6dc1001

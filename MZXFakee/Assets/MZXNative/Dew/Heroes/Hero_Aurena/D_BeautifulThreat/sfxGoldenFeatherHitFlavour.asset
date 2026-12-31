@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxGoldenFeatherHitFlavour
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e12cbc84ebda5f6187031b377747dcfc, type: 3}
+  - {fileID: 8300000, guid: 77fa752cba355f3588b9c16364b9aed0, type: 3}
+  - {fileID: 8300000, guid: d35a1088bfaf541f9cc01b8f6ecd6e02, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 2
+  volume: 0.2
+  timeOffset: 0
+  <resourceId>k__BackingField: bc626d3db634e9645b5f8e3fda0d2170

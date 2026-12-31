@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxLacerationCircleHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 53f69264ea9752a2b806f280b2626cd7, type: 3}
+  - {fileID: 8300000, guid: 24c5f4bfd67f5a7fa60d5b341af5b131, type: 3}
+  - {fileID: 8300000, guid: c980b84ab6c35c938860351310d6c06a, type: 3}
+  - {fileID: 8300000, guid: f29db4aeb0e35afab74f320d170471f0, type: 3}
+  - {fileID: 8300000, guid: 0976113c19455296bb19fb08ebcb96b6, type: 3}
+  pitch: 0.8
+  randomizePitch: 1
+  minPitch: 0.8
+  maxPitch: 1
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: 5a712efacb54694438dc48ec30ece897

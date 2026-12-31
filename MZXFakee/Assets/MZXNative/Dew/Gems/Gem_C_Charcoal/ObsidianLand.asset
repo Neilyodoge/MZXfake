@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: ObsidianLand
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 9c48731c878b55e492f94f66c2f8d494, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.4
+  maxPitch: 1.6
+  volume: 0.375
+  timeOffset: 0
+  <resourceId>k__BackingField: c1432b2911010da4bb749d1b3a0885ee

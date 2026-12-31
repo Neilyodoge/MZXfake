@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxBreak
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 922d4add6ab05de9b8c59e058b5f1f75, type: 3}
+  - {fileID: 8300000, guid: 5c2650e86497563ebe01ffc787a0138c, type: 3}
+  - {fileID: 8300000, guid: 437601775d625120af14bd447e26b36a, type: 3}
+  - {fileID: 8300000, guid: 246719d82aeb5b17a132c18575a0af33, type: 3}
+  - {fileID: 8300000, guid: 5f7fce03168f5d48afaa848104ae9adc, type: 3}
+  pitch: 0.9
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: 842ae2dd8c003fa4ab6627c65c12791f

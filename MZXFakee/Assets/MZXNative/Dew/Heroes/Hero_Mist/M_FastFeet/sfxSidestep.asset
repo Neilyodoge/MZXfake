@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSidestep
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e0ba4378be555b32a231441690b8ee31, type: 3}
+  pitch: 0.7
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.3
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: 231c89ea6f4c4dd4db9c6855b00f7033

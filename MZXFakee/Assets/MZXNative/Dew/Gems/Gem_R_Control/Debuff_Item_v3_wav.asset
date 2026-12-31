@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: Debuff_Item_v3_wav
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: d78e839298ff55f4aaaca0912fb5dc03, type: 3}
+  - {fileID: 8300000, guid: 9fc5737380c95ab4a9f16b83be514cbf, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.1
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: c25e277af0636124f9001dacc6c76ed9

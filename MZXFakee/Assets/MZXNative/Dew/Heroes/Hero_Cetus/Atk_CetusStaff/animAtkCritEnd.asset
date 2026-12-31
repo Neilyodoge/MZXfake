@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animAtkCritEnd
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 900f49b222f15c09ae58a978bf38320d, type: 2}
+    trimRange: {x: 1.5019252, y: 1.8997864}
+    duration: 0.7
+    timeCurve: 5
+  - rawClip: {fileID: 7400000, guid: c308f83eb9b45292ae32fd7b60410d1b, type: 2}
+    trimRange: {x: 0.16527627, y: 0.71800363}
+    duration: 0.7
+    timeCurve: 5
+  onlyUpperBody: 0
+  overrideWalk: 2
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 0
+  <resourceId>k__BackingField: 058562dbee59b9c4d9c2acd245793acd
