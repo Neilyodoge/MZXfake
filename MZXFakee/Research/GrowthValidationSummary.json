@@ -1,0 +1,55 @@
+{
+  "utc": "2026-10-15T10:42:57.519433+00:00",
+  "passed": true,
+  "scope": "Forest single-hero default-difficulty kill XP/gold, original serialized 30-level cap and scaling, original orb sizes/motion, live XP HUD, queue settlement, restart and death guards. Complete economy and visual equivalence remain pending.",
+  "totalChecks": 985,
+  "reports": [
+    {
+      "report": "growth-gameplay-final-report.json",
+      "checks": 646,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-15T10:38:02.5528814Z"
+    },
+    {
+      "report": "growth-economy-final-report.json",
+      "checks": 69,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-15T10:39:52.8619846Z"
+    },
+    {
+      "report": "growth-world-final-report.json",
+      "checks": 95,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-15T10:39:53.7185105Z"
+    },
+    {
+      "report": "growth-combat-final-report.json",
+      "checks": 60,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-15T10:40:00.3895485Z"
+    },
+    {
+      "report": "growth-art-data-report.json",
+      "checks": 115,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-15T10:37:20.982015+00:00"
+    }
+  ],
+  "isolatedChecks": 65,
+  "isolatedReport": "growth-isolated-final-report.json",
+  "newArtFiles": 15,
+  "newArtBytes": 4325284,
+  "totalArtFiles": 2140,
+  "totalArtBytes": 1001728391,
+  "captures": [
+    "gameplay-growth-experience-orbs.png",
+    "gameplay-growth-xp-hud.png",
+    "gameplay-growth-level-up.png",
+    "gameplay-growth-detail.png"
+  ]
+}

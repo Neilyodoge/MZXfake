@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-15T07:12:30.613160+00:00",
+  "scope": "Forest single-hero prototype with limited adapted memory/gem pool; Fire/Dark damage, expiry and powder synergy, actual healthbar element icons, full forest route and independent combat regression",
+  "passed": true,
+  "totalChecks": 582,
+  "reports": [
+    {
+      "report": "elemental-final-report.json",
+      "utc": "2026-10-15T07:03:29.1610265Z",
+      "passed": true,
+      "checks": 427,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "elemental-data-report.json",
+      "utc": "2026-10-15T06:51:25.0668368Z",
+      "passed": true,
+      "checks": 95,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "elemental-combat-report.json",
+      "utc": "2026-10-15T06:54:39.2999142Z",
+      "passed": true,
+      "checks": 60,
+      "runtimeErrors": 0
+    }
+  ],
+  "originalArtFiles": 1811,
+  "originalArtBytes": 953660862,
+  "additionalVisualVerification": {
+    "report": "elemental-visual-report.json",
+    "passed": true,
+    "checks": 45,
+    "runtimeErrors": 0,
+    "note": "isolated repeated elemental checks and delayed offscreen capture; excluded from main regression total"
+  }
+}

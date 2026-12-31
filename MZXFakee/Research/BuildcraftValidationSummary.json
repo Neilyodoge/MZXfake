@@ -1,0 +1,51 @@
+{
+  "utc": "2026-10-15T09:02:22.451081+00:00",
+  "scope": "Forest single-hero buildcraft batch: 20 additional original gems (23 total), seven memories, common/rare pool, source armor/basic critical rules, actual timed damage/heal/shield effects, inventory upgrades/merging, world dismantle taps and live dust HUD; controlled tests and traversal, not full-game equivalence",
+  "passed": true,
+  "totalChecks": 1292,
+  "reports": [
+    {
+      "report": "buildcraft-gameplay-final-report.json",
+      "checks": 657,
+      "utc": "2026-10-15T08:57:08.5543350Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "buildcraft-world-data-report.json",
+      "checks": 95,
+      "utc": "2026-10-15T08:46:35.2202467Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "buildcraft-combat-regression-report.json",
+      "checks": 60,
+      "utc": "2026-10-15T08:46:42.2747326Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "buildcraft-art-data-report.json",
+      "checks": 480,
+      "utc": "2026-10-15T08:55:28.942488+00:00",
+      "passed": true,
+      "runtimeErrors": 0
+    }
+  ],
+  "isolatedChecks": 275,
+  "isolatedReport": "buildcraft-isolated-final-report.json",
+  "newGems": 20,
+  "totalGems": 23,
+  "commonGems": 11,
+  "rareGems": 12,
+  "memories": 7,
+  "newArtFiles": 126,
+  "newArtBytes": 10097231,
+  "totalArtFiles": 2063,
+  "totalArtBytes": 989780762,
+  "visualCaptures": [
+    "gameplay-buildcraft-inventory.png",
+    "gameplay-buildcraft-hud.png"
+  ]
+}

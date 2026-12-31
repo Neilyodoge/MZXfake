@@ -3,7 +3,12 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 2
-  tags: []
+  tags:
+  - PortraitCamera
+  - GameCanvas
+  - OreNode
+  - OSK__Key
+  - CinemachineTarget
   layers:
   - Default
   - TransparentFX
@@ -13,20 +18,20 @@ TagManager:
   - UI
   - 
   - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
-  - 
+  - Entity
+  - EntityModel
+  - Ground
+  - Post-Processing
+  - DewCollider
+  - Portrait
+  - Interactable
+  - CollidableWithProjectile
+  - Gibs
+  - IncludeInNavigation
+  - Wave
+  - UI Post-Processing
+  - Preview
+  - AfterTransparents
   - 
   - 
   - 
@@ -40,4 +45,7 @@ TagManager:
   m_SortingLayers:
   - name: Default
     uniqueID: 0
+    locked: 0
+  - name: Front
+    uniqueID: 1863079129
     locked: 0

@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-15T07:39:28.384695+00:00",
+  "scope": "Forest single-hero adaptation: four elements, four common memories and three common gems; controlled temporal checks, actual skill hits, UI clicks, room traversal, source art hash audit; not full-game equivalence or manual balance testing",
+  "passed": true,
+  "totalChecks": 702,
+  "reports": [
+    {
+      "report": "cold-light-final-v2-report.json",
+      "utc": "2026-10-15T07:34:12.1623543Z",
+      "checks": 469,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "cold-light-world-data-report.json",
+      "utc": "2026-10-15T07:30:03.5126845Z",
+      "checks": 95,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "cold-light-combat-regression-report.json",
+      "utc": "2026-10-15T07:33:59.4282661Z",
+      "checks": 60,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "cold-light-art-data-report.json",
+      "utc": "2026-10-15T07:29:38.926915+00:00",
+      "checks": 78,
+      "runtimeErrors": 0,
+      "passed": true
+    }
+  ],
+  "isolatedVisualChecks": 87,
+  "isolatedVisualReport": "cold-light-isolated-final-report.json",
+  "visualCapture": "gameplay-cold-light.png",
+  "newArtFiles": 57,
+  "newArtBytes": 12269952,
+  "totalArtFiles": 1868,
+  "totalArtBytes": 965930814
+}

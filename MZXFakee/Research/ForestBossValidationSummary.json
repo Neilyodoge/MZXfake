@@ -1,0 +1,152 @@
+{
+  "utc": "2026-10-16T11:35:34.286692+08:00",
+  "project": "D:\\other\\Fork\\MZXfake\\MZXFakee",
+  "unity": "2022.3.62f3c1",
+  "passed": true,
+  "checks": 1177,
+  "runtimeErrors": 0,
+  "backgroundHidden": true,
+  "muted": true,
+  "suites": {
+    "test": {
+      "report": "Research/forest-boss-test-r3.json",
+      "utc": "2026-10-16T03:31:51.5180321Z",
+      "checks": 131,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "gameplay": {
+      "report": "Research/forest-boss-gameplay-r3.json",
+      "utc": "2026-10-16T03:32:40.750433Z",
+      "checks": 659,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "ui": {
+      "report": "Research/forest-boss-ui-r3.json",
+      "utc": "2026-10-16T03:30:54.3411139Z",
+      "checks": 113,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "gpu": {
+      "report": "Research/forest-boss-gpu-r3.json",
+      "utc": "2026-10-16T03:30:54.9945059Z",
+      "checks": 214,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "combat": {
+      "report": "Research/forest-boss-combat-r3.json",
+      "utc": "2026-10-16T03:32:01.0063766Z",
+      "checks": 60,
+      "passed": true,
+      "runtimeErrors": 0
+    }
+  },
+  "builds": {
+    "world": {
+      "utc": "2026-10-16T03:30:04.7003466Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 0,
+      "bytes": 1098456826,
+      "seconds": 7.246556699999999,
+      "files": [
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype.exe",
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/globalgamemanagers",
+          "bytes": 406564,
+          "sha256": "ec826f46e1c0dccbd486471822837e0fc8ad30497c9b0d3bd47050bce7cca8be"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/level0",
+          "bytes": 4069704,
+          "sha256": "ec5273aae85da78e3a22b1be243bd08e46a239789b398f3711fc3c7caa15973d"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/Managed/Assembly-CSharp.dll",
+          "bytes": 517632,
+          "sha256": "7972189817816c81b582cda150d1ad7505f97311a63e10c10017258be7e86c38"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/resources.assets",
+          "bytes": 917032,
+          "sha256": "634cbad2959584a51a4c633ee365ab7993cfa1df3c27b3e24b0196a6e08328d3"
+        }
+      ]
+    },
+    "combat": {
+      "utc": "2026-10-16T03:31:11.809898Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 34,
+      "bytes": 767136178,
+      "seconds": 13.0717965,
+      "files": [
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype.exe",
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/globalgamemanagers",
+          "bytes": 406468,
+          "sha256": "f85569be47bbf2b3acd7f1d94744e3917954a72d4c01109a857ba4a65d8fab24"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/level0",
+          "bytes": 3035548,
+          "sha256": "0aa80dbd8d0578a5be0a283dc276c209880d5901abc814fa67e12183ddf1aca7"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/Managed/Assembly-CSharp.dll",
+          "bytes": 517632,
+          "sha256": "7972189817816c81b582cda150d1ad7505f97311a63e10c10017258be7e86c38"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/resources.assets",
+          "bytes": 16898520,
+          "sha256": "162ac73373c2d1363057c40071cc422240db68d651a7c88c46c229e0e7dc7547"
+        }
+      ]
+    }
+  },
+  "shaderDiagnostics": {
+    "utc": "2026-10-16T03:32:34.5653442Z",
+    "shaders": 73,
+    "errors": 0,
+    "warnings": 0
+  },
+  "coverage": {
+    "originalBossTriggers": 7,
+    "originalBossInstances": 14,
+    "originalBossFXCopies": 32,
+    "addedSourceArtAssets": 96,
+    "addedSourceArtBytes": 23853175,
+    "addedMaterials": 20,
+    "unresolvedTextures": 0,
+    "totalRestoredOriginalMaterials": 393,
+    "gpuShaderFamilies": 60,
+    "ringMissilesPerCast": 35,
+    "mainTreesPerCast": 36,
+    "linesPerCast": 40,
+    "alternateStompsPerCast": 3,
+    "summonsSingleHero": 7,
+    "specialSegmentsPerCast": 10,
+    "testedBossVariants": [
+      "normal",
+      "hard"
+    ]
+  },
+  "limitations": [
+    "Default play uses the normal boss pool. Hard pool is supported by ForestBossCatalog.hardVariant; title difficulty selection has not been restored.",
+    "Boss AD/AP and source ability multipliers use original base values. Full ambient-level/difficulty/multiplayer scaling is not ported; summon bonus level is stored as metadata.",
+    "All visual assets are from the original local installation. Complex shader arithmetic, FX lights/trails/camera effects and animation time curves remain partial adapters and have not been matched frame by frame.",
+    "Unique Hysteria reward, other heroes/regions, full memory/gem pools, complete UI behavior, save/load and multiplayer remain unfinished."
+  ]
+}

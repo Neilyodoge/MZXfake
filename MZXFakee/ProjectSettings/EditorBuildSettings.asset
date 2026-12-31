@@ -4,5 +4,599 @@
 EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
-  m_Scenes: []
+  m_Scenes:
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/Splash.unity
+    guid: 6d850ae632e3517e86ed1862f5fc248f
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/Intro.unity
+    guid: 6c84b0b9f6aa5eafa4a52e160599260a
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/Title.unity
+    guid: 57b8d2a78cff5848a79c2826441fa2f3
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/Collectables.unity
+    guid: 1aed130d4b3952b9bec62cf205c66600
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/PlayLobby.unity
+    guid: 5be4ae25110257efa738d36f8abfd5b3
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/PlayGame.unity
+    guid: 279bc1e86285530582e719994a231b23
+  - enabled: 1
+    path: Assets/MZXNative/Dew/GameMods/StarlessPath/Room_Special_StarlessPath_BossPolaris/Room_Special_StarlessPath_BossPolaris.unity
+    guid: 83ab559888915e3bbba7da644bc92dc8
+  - enabled: 1
+    path: Assets/MZXNative/Dew/GameMods/StarlessPath/Room_Special_TheChamberOfJonas/Room_Special_TheChamberOfJonas.unity
+    guid: 714755ac232e517c86a4f80646d06209
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Quests/CallOfTheRavenous/Room_Special_CallOfTheRavenous_Boss/Room_Special_CallOfTheRavenous_Boss.unity
+    guid: bbb162776abe54eeaffa71469be039cf
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Quests/FragmentOfRadiance/Room_Special_FragmentOfRadiance_Boss/Room_Special_FragmentOfRadiance_Boss.unity
+    guid: 32fed21ce2315e5bb21ffd54731a062c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Quests/FragmentOfRadiance/Room_Special_FragmentOfRadiance_MysteriousPlace/Room_Special_FragmentOfRadiance_MysteriousPlace.unity
+    guid: f606de26486e575d862f0e8a99fd28d1
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Quests/Obliviax/Room_Special_Obliviax/Room_Special_Obliviax_Nest.unity
+    guid: 31922306cd6d529db0f12826c9a4d047
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Quests/TheConsortOfNight/Room_Special_TheConsortOfNight_Boss/Room_Special_TheConsortOfNight_Boss.unity
+    guid: 4c2880fc9d0e57ecb5aa86d687e68519
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Boss_0/Room_DarkCave_Boss_0.unity
+    guid: 9120c482c95d5a40989ac59086fa4a16
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0/Room_DarkCave_Combat_0.unity
+    guid: 6f85796f17c856ff9c389b6021ccdb7e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0_1/Room_DarkCave_Combat_0_1.unity
+    guid: 40daa22aeaf954beab7c420c63f7c46c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0_2/Room_DarkCave_Combat_0_2.unity
+    guid: b91bc0995c3651c8818c771505c9dc8e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0_3/Room_DarkCave_Combat_0_3.unity
+    guid: d0fdc9fdef205a2bb871f1978b04b321
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0_4/Room_DarkCave_Combat_0_4.unity
+    guid: 5af023a52ecd5cf296cda34d5efe5cdd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_0_5/Room_DarkCave_Combat_0_5.unity
+    guid: 254aa2e488ba503d9fcd672201fb810d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_1/Room_DarkCave_Combat_1.unity
+    guid: f5d0cb0d77b056b2be0863d589ee3abc
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_1_1/Room_DarkCave_Combat_1_1.unity
+    guid: 29b5a337b5c25816a36b65f533d977dd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_1_2/Room_DarkCave_Combat_1_2.unity
+    guid: 1de0bd7fe98e578a8b90e5814f31589b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_1_3/Room_DarkCave_Combat_1_3.unity
+    guid: 893761c9bf6153d796dfe9393c814af2
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_1_4/Room_DarkCave_Combat_1_4.unity
+    guid: 14810c8499fc56b8acde036e6f39b298
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_2/Room_DarkCave_Combat_2.unity
+    guid: e8809d858910511ab76d4ad6850a5cdd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_2_1/Room_DarkCave_Combat_2_1.unity
+    guid: 972e11e5157f5f4db6d15ff1f44a2d6d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_2_2/Room_DarkCave_Combat_2_2.unity
+    guid: da4a1ddcc2335563a8effd09583fb2b7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_2_3/Room_DarkCave_Combat_2_3.unity
+    guid: d4867bff6bb55ba3b639b286263c1048
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_3/Room_DarkCave_Combat_3.unity
+    guid: d7dc270e806c5dd185352e82afd0f5d8
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_3_1/Room_DarkCave_Combat_3_1.unity
+    guid: 7ffdb94ad64b591a8db40227bdc6656b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_3_2/Room_DarkCave_Combat_3_2.unity
+    guid: a72fd760cb855ff9a85a88ff42c94326
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_4/Room_DarkCave_Combat_4.unity
+    guid: 659503081c255b81a5b3ec7b8f057aab
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_4_1/Room_DarkCave_Combat_4_1.unity
+    guid: 99acbd57154056da8f818abc06dd3830
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Combat_4_2/Room_DarkCave_Combat_4_2.unity
+    guid: 50dca84fd860547a9d9ca7454b63d2bb
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Shop_0/Room_DarkCave_Shop_0.unity
+    guid: d31b7795a122527f90b89f7e4ad247f0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Shop_1/Room_DarkCave_Shop_1.unity
+    guid: 6382f397ee1150d3bcbc61ed0bd9864b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Shop_2/Room_DarkCave_Shop_2.unity
+    guid: e8f8576a37eb5c0383827eae0ca1cbfa
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Shop_3/Room_DarkCave_Shop_3.unity
+    guid: 0da651b949cc5270a02d9bf99fd86225
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/DarkCave/Rooms/Start_0/Room_DarkCave_Start_0.unity
+    guid: e205bcadfd5456418d2affc9400cbc95
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Boss_0/Room_Despair_Boss_0.unity
+    guid: fa24eb00d5075d8a99b6e774e96d8d89
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_0/Room_Despair_Combat_0.unity
+    guid: e2be34be3e84515f9891726a5078d206
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_0_1/Room_Despair_Combat_0_1.unity
+    guid: bd0eb8144e2855398f78a6a9024c6982
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_0_2/Room_Despair_Combat_0_2.unity
+    guid: 1deaef318c5f505380c4f77e0e5e08fd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_0_3/Room_Despair_Combat_0_3.unity
+    guid: 78dae693e2af53f1b876325d11fda536
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_0_4/Room_Despair_Combat_0_4.unity
+    guid: c5c3f57f817958a4a11133a8540b74cc
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_1/Room_Despair_Combat_1.unity
+    guid: fff502cac2b45f119177cd8dea192449
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_1_1/Room_Despair_Combat_1_1.unity
+    guid: 6f3a6d0ef62652a992ed6627a4bf6d49
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_1_2/Room_Despair_Combat_1_2.unity
+    guid: 54dbafe038ed5c67a2db085fb9b026d0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_1_3/Room_Despair_Combat_1_3.unity
+    guid: 743baadc01f855d79a787ce27bb58561
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_1_4/Room_Despair_Combat_1_4.unity
+    guid: 48741afe0b385e2ba02f36aa7a4f18fb
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_2/Room_Despair_Combat_2.unity
+    guid: 5f76e42bcb97563587af0e1847b28699
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_2_1/Room_Despair_Combat_2_1.unity
+    guid: df2ad0bcc72c5fca85923536fb5a75c2
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_2_2/Room_Despair_Combat_2_2.unity
+    guid: ae133a42550758fd8139631538bf1747
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_2_3/Room_Despair_Combat_2_3.unity
+    guid: fbefb0d2c1685a54b945c306689a9e26
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_2_4/Room_Despair_Combat_2_4.unity
+    guid: 34298879b2435ce0a4af9c18c070d26a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_3/Room_Despair_Combat_3.unity
+    guid: 4da0e43971a857f79d89848f752d5c90
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_3_1/Room_Despair_Combat_3_1.unity
+    guid: 5951b07f3d9457b1ad85b6acc20a1ce7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_3_2/Room_Despair_Combat_3_2.unity
+    guid: db9842d70e225e5284a058aba7ca8ec5
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_3_3/Room_Despair_Combat_3_3.unity
+    guid: bd1888f693a9525e8a471a47a0675f63
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Combat_3_4/Room_Despair_Combat_3_4.unity
+    guid: 665a10ceca165466ace1d12111675628
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Shop_0/Room_Despair_Shop_0.unity
+    guid: 2b7f098045645f1f935c4c324555610e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Shop_1/Room_Despair_Shop_1.unity
+    guid: 4cdc6bc0fdd558f9b2c4d86e4e26d2c5
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Shop_2/Room_Despair_Shop_2.unity
+    guid: af94ed167f4a51ba84026c5c724a47a3
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Shop_3/Room_Despair_Shop_3.unity
+    guid: 4e4a1a47beea507eb4f33315f0bd06cc
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Despair/Rooms/Start_0/Room_Despair_Start_0.unity
+    guid: 308ad6bebc8c55ad86a420942c8372a7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Boss_0/Room_Forest_Boss_0.unity
+    guid: 8e21f8339a5b59bbb502f19ee59b4ee0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_0/Room_Forest_Combat_0.unity
+    guid: 1927bd780a51550d8963b683a16661fe
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_0_1/Room_Forest_Combat_0_1.unity
+    guid: 7a85120ca4d95ad2aef3d815b2666e5b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_0_2/Room_Forest_Combat_0_2.unity
+    guid: 5df320e534a75e39b34f8c284a47ccac
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_0_3/Room_Forest_Combat_0_3.unity
+    guid: 28f00ff0aa835e13a3c57aa090104fa0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_0_4/Room_Forest_Combat_0_4.unity
+    guid: 4d6c2410588d5477937e5c0230d3e018
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_1/Room_Forest_Combat_1.unity
+    guid: e60281f1f1d05a84b7c043b73e0e4716
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_1_1/Room_Forest_Combat_1_1.unity
+    guid: 8c045fe7b1a45213bea29e2df7f212ed
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_1_2/Room_Forest_Combat_1_2.unity
+    guid: 58c546332a805430912c5e9e82833daa
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_2/Room_Forest_Combat_2.unity
+    guid: 5a6b4112e22d54a08b75b45fba3fc2d4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_2_1/Room_Forest_Combat_2_1.unity
+    guid: 227284af3341531281b90b6b6e9dc84e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_2_2/Room_Forest_Combat_2_2.unity
+    guid: 55ff8a6308a05729bf0ad1a11b0bd372
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_2_3/Room_Forest_Combat_2_3.unity
+    guid: 0c5e86c6c99d5597915d0bc47725c846
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_3/Room_Forest_Combat_3.unity
+    guid: 53e3a334b10d57f1b68f8b1cef097e49
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_3_1/Room_Forest_Combat_3_1.unity
+    guid: 1efe1b6e067e58b0a8078f929ab416e4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_4/Room_Forest_Combat_4.unity
+    guid: 872efda09f38527daacdc6989b3e2b6e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_4_1/Room_Forest_Combat_4_1.unity
+    guid: 6b8230d972b355c8bd8eebccd8517a62
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_4_2/Room_Forest_Combat_4_2.unity
+    guid: 59890fc33018591a97e2b64480b613f3
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Combat_4_3/Room_Forest_Combat_4_3.unity
+    guid: a644b1a9e6065221a5688ffa5e632176
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Shop_0/Room_Forest_Shop_0.unity
+    guid: 7087aae1a46c5f1490dfdd0b6fbd5500
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Shop_1/Room_Forest_Shop_1.unity
+    guid: 718ab7bafa665905843af0dcc11204f3
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Shop_2/Room_Forest_Shop_2.unity
+    guid: 7ba690b4cea353d6afeff74115836c0e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Shop_3/Room_Forest_Shop_3.unity
+    guid: a16d66317d31553286e06dbf3116ea23
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Shop_4/Room_Forest_Shop_4.unity
+    guid: 7732da16907a5942b3bcbd52570c9d15
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Forest/Rooms/Start_0/Room_Forest_Start_0.unity
+    guid: d7c4f368ca6758f590bc22c70ceee594
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Boss_0/Room_Ink_Boss_0.unity
+    guid: 5b07e65bd95059b4bca3be189dab0f68
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_0/Room_Ink_Combat_0.unity
+    guid: 1ae2be2c68c959bcab616c8f68cb5d0a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_0_1/Room_Ink_Combat_0_1.unity
+    guid: 0d37ba887901550e8b175a85175aad90
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_0_2/Room_Ink_Combat_0_2.unity
+    guid: 7e850aa754e8539ebeda4759308042fd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_0_3/Room_Ink_Combat_0_3.unity
+    guid: b31611166a1a560d9deb3d120b6d56bb
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_0_4/Room_Ink_Combat_0_4.unity
+    guid: bfdd3a8db2335a04a1f68e0c2529f323
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_1/Room_Ink_Combat_1.unity
+    guid: c59cdcd0038553cb9903fe4a6f77d16c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_1_1/Room_Ink_Combat_1_1.unity
+    guid: 88f2702a556c51df998943b8b01aabcd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_1_2/Room_Ink_Combat_1_2.unity
+    guid: 21125aa880645a689ce209a97ab91a5a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_1_3/Room_Ink_Combat_1_3.unity
+    guid: 09b50b82ca9c50c9946ae026b71efb16
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_1_4/Room_Ink_Combat_1_4.unity
+    guid: 203920b4f1be5d019bc45bb9a266590f
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_2/Room_Ink_Combat_2.unity
+    guid: f186baf69ac25f5692f26e5dc2da8a1f
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_2_1/Room_Ink_Combat_2_1.unity
+    guid: 9f402f50dd355bf3a461598ded364474
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_2_2/Room_Ink_Combat_2_2.unity
+    guid: bd2b9d8ceb385c5696efb1d6dceef28a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_2_3/Room_Ink_Combat_2_3.unity
+    guid: 198f0ee5d36e54899b95d91174fe7ff1
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_3/Room_Ink_Combat_3.unity
+    guid: a49e0811df8a5441ae331424388b8783
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_3_1/Room_Ink_Combat_3_1.unity
+    guid: c7d25ee58b7151cb986f46d3c3e89228
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_3_2/Room_Ink_Combat_3_2.unity
+    guid: 950fce0f1a0c5c6e8e7a933806b5529f
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_3_3/Room_Ink_Combat_3_3.unity
+    guid: e65285e35aee53da8e3ce59c80ce245f
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_4/Room_Ink_Combat_4.unity
+    guid: 6d133e42f150536b989742c056e7840c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_4_1/Room_Ink_Combat_4_1.unity
+    guid: 6385e66903af57fe8970e3e4a3d08a70
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_4_2/Room_Ink_Combat_4_2.unity
+    guid: 48c7a7e29d205ed9a8fae3dff39091a5
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_4_3/Room_Ink_Combat_4_3.unity
+    guid: 608ec142a21d5dbe8ac933789c7ec4be
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Combat_4_4/Room_Ink_Combat_4_4.unity
+    guid: 3c143b20c4695346b73026a4acf6b257
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Shop_0/Room_Ink_Shop_0.unity
+    guid: 093c1973bc8357359ccf543c06138e8b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Shop_1/Room_Ink_Shop_1.unity
+    guid: 2778e5cd734e56249bee9f88c9066a4e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Shop_2/Room_Ink_Shop_2.unity
+    guid: 289756eb64235fd1b72d1c01748a2158
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Shop_3/Room_Ink_Shop_3.unity
+    guid: be7c63f6743e5cf99d6ef9fff5323c2d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Shop_4/Room_Ink_Shop_4.unity
+    guid: 23875850b3265071ab35ad6738149859
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Ink/Rooms/Start_0/Room_Ink_Start_0.unity
+    guid: e468fab0889f5afb85748dfde502fd46
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Boss_0/Room_LavaLand_Boss_0.unity
+    guid: 5688369504ac5aa58aae8dc42c5b80af
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_0/Room_LavaLand_Combat_0.unity
+    guid: a15a66b1a9ae5b43b01c01d565c48756
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_0_1/Room_LavaLand_Combat_0_1.unity
+    guid: e2e6430af0cc58a3828e7eb767de85a8
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_0_2/Room_LavaLand_Combat_0_2.unity
+    guid: aaa05a8fba775fe4a7ff4d1d4087282e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_0_3/Room_LavaLand_Combat_0_3.unity
+    guid: 56b5fc190dc75ed19dc6654246d6ac77
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_0_4/Room_LavaLand_Combat_0_4.unity
+    guid: 1cbcd720cff2559ea98d012a293f1b8e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_1/Room_LavaLand_Combat_1.unity
+    guid: 3a7be7c2207b55219b20aa226229beab
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_1_1/Room_LavaLand_Combat_1_1.unity
+    guid: 66c0949b74c85f97bd5acf6606c16166
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_1_2/Room_LavaLand_Combat_1_2.unity
+    guid: bca80d6b10165906bdf987b01b20e106
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_1_3/Room_LavaLand_Combat_1_3.unity
+    guid: adca89b8605856f6b842ca0420bd06d4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_2/Room_LavaLand_Combat_2.unity
+    guid: e9d90fbdf4415ca3ad53796ea0641de9
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_2_1/Room_LavaLand_Combat_2_1.unity
+    guid: 28b547c0fe4d55c4ac22e64a9ca4448f
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_2_2/Room_LavaLand_Combat_2_2.unity
+    guid: 566098eecb865ed29bb70aab49d3b443
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_3/Room_LavaLand_Combat_3.unity
+    guid: d2d9025d1cb25b20b40d6c1eb4352088
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_3_1/Room_LavaLand_Combat_3_1.unity
+    guid: 086a726735f35dbb8491064952d6f86b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_3_2/Room_LavaLand_Combat_3_2.unity
+    guid: d761d734094c5e0e8f0ee19c56632bf4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_3_3/Room_LavaLand_Combat_3_3.unity
+    guid: ad8b842eff1c5a54ae81c2b3dc31cd76
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_3_4/Room_LavaLand_Combat_3_4.unity
+    guid: 0b977c3771315774a6a511f98a853fae
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_4/Room_LavaLand_Combat_4.unity
+    guid: 0d12abe944095788aac7056ad5e0a7de
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_4_1/Room_LavaLand_Combat_4_1.unity
+    guid: 2cbe5dc51c075dcc9c7c6a07c75cf18d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Combat_4_2/Room_LavaLand_Combat_4_2.unity
+    guid: 84df0f3a45cb5802ba169b51c6832abc
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Shop_0/Room_LavaLand_Shop_0.unity
+    guid: 6a7858fd85975624972a2e8f08fb0a8e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Shop_1/Room_LavaLand_Shop_1.unity
+    guid: e6632fab06995a719bd0050500fb740b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Shop_2/Room_LavaLand_Shop_2.unity
+    guid: 5f74f1d6c88452319a0a87999f963aaa
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Shop_4/Room_LavaLand_Shop_3.unity
+    guid: 80fae021d71f561b9e7ffefb7a59c498
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/LavaLand/Rooms/Start_0/Room_LavaLand_Start_0.unity
+    guid: e6ec39fd42b0587fa24e44ec7ea97325
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Primus/Rooms/Room_Primus_Boss_0/Room_Primus_Boss_0.unity
+    guid: 6949de34f38e5cb28b64c1931560f927
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Primus/Rooms/Room_Primus_Combat_0/Room_Primus_Combat_0.unity
+    guid: b2d6f8f29aec50e182daafe02f92b81e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Primus/Rooms/Room_Primus_Start_0/Room_Primus_Start_0.unity
+    guid: 1bb0f959ba8d5ce29bb4811636548754
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Boss_0/Room_Sky_Boss_0.unity
+    guid: 5cdaaac542bd544d9ab1274407d450ba
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_0/Room_Sky_Combat_0.unity
+    guid: 492abc439118525e8030ab25633e3473
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_0_1/Room_Sky_Combat_0_1.unity
+    guid: 292c52b95f38568a9117c26bc06809b0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_0_2/Room_Sky_Combat_0_2.unity
+    guid: 0897d2362a175b5e91487694e52321eb
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_0_3/Room_Sky_Combat_0_3.unity
+    guid: 66c1c4b4e8615ff58a990e268451d0a6
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_0_4/Room_Sky_Combat_0_4.unity
+    guid: aa6a3ee2ce6e54f7b5feb9328d845b8d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_1/Room_Sky_Combat_1.unity
+    guid: f67d0845122e5fa2bea75e75eec00a56
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_1_1/Room_Sky_Combat_1_1.unity
+    guid: a7664cfca8985d099449fe3c0a6b613b
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_1_2/Room_Sky_Combat_1_2.unity
+    guid: da222d43fa9a5a0f83522cd9405517f2
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_1_3/Room_Sky_Combat_1_3.unity
+    guid: 0afa9517ef6356109f67a4751b68a540
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_2/Room_Sky_Combat_2.unity
+    guid: 9ec385b9b57b5d2296c1391edca149b7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_2_1/Room_Sky_Combat_2_1.unity
+    guid: 6b50d1ca676f57fcb01c77e54a1637e3
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_2_2/Room_Sky_Combat_2_2.unity
+    guid: 73a1e5071c53583ca84153c9a7414e1e
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_2_3/Room_Sky_Combat_2_3.unity
+    guid: e6e014ee4dea51aab515bf91ce18ffeb
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_3/Room_Sky_Combat_3.unity
+    guid: db2984a178705be9ad82712ec8d187e7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_3_1/Room_Sky_Combat_3_1.unity
+    guid: bca96faf8f585de0bf0a948516608e0a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_3_2/Room_Sky_Combat_3_2.unity
+    guid: ecf577130f6f5edab4b66c19ff9402a1
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_3_3/Room_Sky_Combat_3_3.unity
+    guid: 51b1573397965983816adfaf20e86097
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_4/Room_Sky_Combat_4.unity
+    guid: 8357fbda9859527daf486a25d58c99b7
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_4_1/Room_Sky_Combat_4_1.unity
+    guid: c890bb565d7e55b58ef861bc2a2b4cb0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Combat_4_2/Room_Sky_Combat_4_2.unity
+    guid: 609bbdc40f175645974dda5d160366ab
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Shop_0/Room_Sky_Shop_0.unity
+    guid: d03e0383d5635078ac58993de5ee93e5
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Shop_1/Room_Sky_Shop_1.unity
+    guid: 35afacf820cf50da8803070ea5f68e30
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Shop_2/Room_Sky_Shop_2.unity
+    guid: 4637f295e82d5d03814766a5d94fa90c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Shop_3/Room_Sky_Shop_3.unity
+    guid: c556ffd579b25872befe48a058f9a08c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Shop_4/Room_Sky_Shop_4.unity
+    guid: b10f8b283e875ecea97c40248641d1a4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/Sky/Rooms/Start_0/Room_Sky_Start_0.unity
+    guid: 2b54ef618fad5c07b815b2078e8b4b00
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Boss_0/Room_SnowMountain_Boss_0.unity
+    guid: 95739d4431815d03be7e32159ffc0338
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_0/Room_SnowMountain_Combat_0.unity
+    guid: 0bf731c6ce40519086192a6463ca7128
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_0_1/Room_SnowMountain_Combat_0_1.unity
+    guid: 22fc2dc10ace50708954380d8f8e6a57
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_0_2/Room_SnowMountain_Combat_0_2.unity
+    guid: e827d4112a245a4990d7b118fd5a6e46
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_2/Room_SnowMountain_Combat_2.unity
+    guid: 677386e735ce57b8a5ad6bc7754dcac4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_2_1/Room_SnowMountain_Combat_2_1.unity
+    guid: 80917de9f0b353979a21f0a2bc05f7de
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_2_2/Room_SnowMountain_Combat_2_2.unity
+    guid: 5361f9cac60f507fa27958562e96b68a
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_3/Room_SnowMountain_Combat_3.unity
+    guid: 25b28e0558ee5372a8e0da3cff438d42
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_3_1/Room_SnowMountain_Combat_3_1.unity
+    guid: 2c37b83e5226568182cae58f88e0f337
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_3_2/Room_SnowMountain_Combat_3_2.unity
+    guid: 3b13fc6f18dc5f95a314d9fe698b4355
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_4/Room_SnowMountain_Combat_4.unity
+    guid: 5643990ec3f15c3cae0bdf915f88fcc0
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_4_1/Room_SnowMountain_Combat_4_1.unity
+    guid: c1c161033b8e51989876bcd4ac0abe13
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Combat_4_2/Room_SnowMountain_Combat_4_2.unity
+    guid: 7088ebeb06cd5c959a549a22ed81574d
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Shop_0/Room_SnowMountain_Shop_0.unity
+    guid: a3185cc53c8254e581f69ad5f52c6ca4
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Shop_1/Room_SnowMountain_Shop_1.unity
+    guid: f1cf5cb83baa552f90eff3c0885d90ca
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Shop_2/Room_SnowMountain_Shop_2.unity
+    guid: 9a47c5e059e6592598fdb7c35a93791c
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Shop_4/Room_SnowMountain_Shop_4.unity
+    guid: 6effc1f3d6f052509c3c4e9fa9ace7bd
+  - enabled: 1
+    path: Assets/MZXNative/Dew/Zones/SnowMountain/Rooms/Start_0/Room_SnowMountain_Start_0.unity
+    guid: 87150d56568e53aa80a4dcdd01beb0e3
+  - enabled: 1
+    path: Assets/MZXNative/Scenes/PlayTutorial/PlayTutorial.unity
+    guid: 2e54ddb716245f9089ffe4fb84043a36
+  - enabled: 0
+    path: Assets/MZX/Scenes/WorldPrototype.unity
+    guid: dccb2537a3e4e1e45a2d4ce2a64111cb
+  - enabled: 0
+    path: Assets/MZX/Scenes/CombatPrototype.unity
+    guid: a4103cddf76aa034ba05698a237cf523
   m_configObjects: {}

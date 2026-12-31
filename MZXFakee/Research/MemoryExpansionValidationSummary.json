@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-15T08:04:56.707763+00:00",
+  "scope": "Forest single-hero adaptation: seven common memories, three common gems; source art hash audit, controlled actual skill hits, temporal and crowd-control checks, real UI clicks and room traversal; not full-game equivalence or manual balance testing",
+  "passed": true,
+  "totalChecks": 784,
+  "reports": [
+    {
+      "report": "memory-expansion-gameplay-regression-report.json",
+      "utc": "2026-10-15T08:02:11.3383302Z",
+      "checks": 512,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "memory-expansion-world-data-report.json",
+      "utc": "2026-10-15T08:01:04.4976398Z",
+      "checks": 95,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "memory-expansion-combat-regression-report.json",
+      "utc": "2026-10-15T08:00:54.9071214Z",
+      "checks": 60,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    {
+      "report": "memory-expansion-art-data-report.json",
+      "utc": "2026-10-15T07:56:25.985892+00:00",
+      "checks": 117,
+      "runtimeErrors": 0,
+      "passed": true
+    }
+  ],
+  "isolatedVisualChecks": 130,
+  "isolatedVisualReport": "memory-expansion-isolated-v2-report.json",
+  "visualCaptures": [
+    "gameplay-memory-expansion-inventory.png",
+    "gameplay-memory-expansion-hud.png"
+  ],
+  "newArtFiles": 69,
+  "newArtBytes": 13752717,
+  "totalArtFiles": 1937,
+  "totalArtBytes": 979683531
+}

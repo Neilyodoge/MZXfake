@@ -1,0 +1,314 @@
+{
+    "utc": "2026-10-16T09:26:51.0185734Z",
+    "unity": "2022.3.62f3c1",
+    "sourceVersion": "r.1.4.1.2_s",
+    "passed": true,
+    "checks": [
+        {
+            "name": "original art bindings",
+            "passed": true,
+            "details": "Original model, projectile, attack and dodge clips bound"
+        },
+        {
+            "name": "original humanoid avatar",
+            "passed": true,
+            "details": "Restored original humanoid avatar"
+        },
+        {
+            "name": "movement",
+            "passed": true,
+            "details": "distance=1.500153"
+        },
+        {
+            "name": "original animation playback",
+            "passed": true,
+            "details": "right-hand rotation delta=21.51353"
+        },
+        {
+            "name": "eight directional original clips",
+            "passed": true,
+            "details": "All eight original movement clips bound"
+        },
+        {
+            "name": "hand cannon original clips",
+            "passed": true,
+            "details": "Original preparation and fire clips bound"
+        },
+        {
+            "name": "directional movement 0",
+            "passed": true,
+            "details": "selected=0, weight=1"
+        },
+        {
+            "name": "directional movement 1",
+            "passed": true,
+            "details": "selected=1, weight=0.9809574"
+        },
+        {
+            "name": "directional movement 2",
+            "passed": true,
+            "details": "selected=2, weight=0.9734777"
+        },
+        {
+            "name": "directional movement 3",
+            "passed": true,
+            "details": "selected=3, weight=0.9815168"
+        },
+        {
+            "name": "directional movement 4",
+            "passed": true,
+            "details": "selected=4, weight=1"
+        },
+        {
+            "name": "directional movement 5",
+            "passed": true,
+            "details": "selected=5, weight=0.9815165"
+        },
+        {
+            "name": "directional movement 6",
+            "passed": true,
+            "details": "selected=6, weight=0.9734775"
+        },
+        {
+            "name": "directional movement 7",
+            "passed": true,
+            "details": "selected=7, weight=0.9809577"
+        },
+        {
+            "name": "adjacent directional blending",
+            "passed": true,
+            "details": "weights=0.4896498,0.5103502"
+        },
+        {
+            "name": "rifle damage",
+            "passed": true,
+            "details": "damage=43"
+        },
+        {
+            "name": "rifle friendly fire",
+            "passed": true,
+            "details": "player HP=220"
+        },
+        {
+            "name": "rifle one command release",
+            "passed": true,
+            "details": "damage remains=43"
+        },
+        {
+            "name": "rifle range limit",
+            "passed": true,
+            "details": "11m target HP=185"
+        },
+        {
+            "name": "rifle terrain obstruction",
+            "passed": true,
+            "details": "HP behind wall=185"
+        },
+        {
+            "name": "projectile penetration order",
+            "passed": true,
+            "details": "HP=133.4,133.4,133.4,185"
+        },
+        {
+            "name": "projectile cleanup",
+            "passed": true,
+            "details": "active=0"
+        },
+        {
+            "name": "quick trigger three shots",
+            "passed": true,
+            "details": "damage=154.8"
+        },
+        {
+            "name": "quick trigger charge spent",
+            "passed": true,
+            "details": "charges=2"
+        },
+        {
+            "name": "quick trigger recharge",
+            "passed": true,
+            "details": "charges=3"
+        },
+        {
+            "name": "hand cannon near/far damage",
+            "passed": true,
+            "details": "near=73.8, far=32.8"
+        },
+        {
+            "name": "hand cannon polygon exclusion",
+            "passed": true,
+            "details": "side=185, behind=185"
+        },
+        {
+            "name": "hand cannon knockback",
+            "passed": true,
+            "details": "distance=4"
+        },
+        {
+            "name": "hand cannon recoil",
+            "passed": true,
+            "details": "distance=2.75"
+        },
+        {
+            "name": "hand cannon cooldown",
+            "passed": true,
+            "details": "HP unchanged=111.2"
+        },
+        {
+            "name": "knockback/recoil collision stop",
+            "passed": true,
+            "details": "knockback end=4.16, recoil end=-2.16"
+        },
+        {
+            "name": "dodge invulnerability",
+            "passed": true,
+            "details": "HP=220"
+        },
+        {
+            "name": "dodge immunity expiry",
+            "passed": true,
+            "details": "HP=120"
+        },
+        {
+            "name": "dodge distance/charge",
+            "passed": true,
+            "details": "distance=5.082989, charges=1"
+        },
+        {
+            "name": "dodge recharge",
+            "passed": true,
+            "details": "charges=2"
+        },
+        {
+            "name": "enemy attack windup",
+            "passed": true,
+            "details": "HP before impact=220"
+        },
+        {
+            "name": "enemy attack damage",
+            "passed": true,
+            "details": "HP after impact=184"
+        },
+        {
+            "name": "player death/defeat",
+            "passed": true,
+            "details": "outcome=Defeat"
+        },
+        {
+            "name": "round reset",
+            "passed": true,
+            "details": "outcome=Fighting, enemies=4"
+        },
+        {
+            "name": "enemy death/victory",
+            "passed": true,
+            "details": "outcome=Victory"
+        },
+        {
+            "name": "serial charge recovery",
+            "passed": true,
+            "details": "charges after 2 spends and 14s=2"
+        },
+        {
+            "name": "serial full recovery",
+            "passed": true,
+            "details": "charges after 28s=3"
+        },
+        {
+            "name": "original HUD bindings",
+            "passed": true,
+            "details": "Original health, Q/R/dodge sprites and state references"
+        },
+        {
+            "name": "original numeric font",
+            "passed": true,
+            "details": "Recovered original glyph table and atlas"
+        },
+        {
+            "name": "victory UI",
+            "passed": true,
+            "details": "result=战斗胜利"
+        },
+        {
+            "name": "restart UI action",
+            "passed": true,
+            "details": "Button resets combat and closes result view"
+        },
+        {
+            "name": "numeric label geometry",
+            "passed": true,
+            "details": "vertices=36"
+        },
+        {
+            "name": "restart resets HUD and overhead health immediately",
+            "passed": true,
+            "details": "HUD=1, overhead=1,1,1,1,1"
+        },
+        {
+            "name": "HUD damage update",
+            "passed": true,
+            "details": "fill=0.5454546, text=120 / 220"
+        },
+        {
+            "name": "world health bar bindings",
+            "passed": true,
+            "details": "bound bars=5"
+        },
+        {
+            "name": "world health bar damage",
+            "passed": true,
+            "details": "fill=0.7675676"
+        },
+        {
+            "name": "Q cooldown HUD",
+            "passed": true,
+            "details": "fill=0.9666662, text=6"
+        },
+        {
+            "name": "TMP charge text geometry",
+            "passed": true,
+            "details": "characters=1"
+        },
+        {
+            "name": "R charge HUD",
+            "passed": true,
+            "details": "charges=2"
+        },
+        {
+            "name": "defeat UI",
+            "passed": true,
+            "details": "result=梦境破碎"
+        },
+        {
+            "name": "Awaitable frame delay",
+            "passed": true,
+            "details": "Not completed in the caller frame"
+        },
+        {
+            "name": "Awaitable next frame",
+            "passed": true,
+            "details": "Completed after a frame boundary"
+        },
+        {
+            "name": "Awaitable async builder",
+            "passed": true,
+            "details": "nested frame delays=2"
+        },
+        {
+            "name": "Awaitable exception propagation",
+            "passed": true,
+            "details": "Async exception observed by caller"
+        },
+        {
+            "name": "Awaitable pending cancellation",
+            "passed": true,
+            "details": "Pending next-frame request canceled"
+        },
+        {
+            "name": "Awaitable pre-cancellation",
+            "passed": true,
+            "details": "Pre-canceled token does not enqueue work"
+        }
+    ],
+    "runtimeErrors": []
+}

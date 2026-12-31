@@ -1,0 +1,79 @@
+{
+  "utc": "2026-10-16T08:31:14.630235+00:00",
+  "status": "Accepted for this playtest-fix scope",
+  "latestReports": [
+    {
+      "report": "playtest-final-accepted-placement.json",
+      "utc": "2026-10-16T08:27:14.7929612Z",
+      "passed": true,
+      "checks": 411,
+      "runtimeErrors": 0,
+      "verifiedAgainstLatestSource": true
+    },
+    {
+      "report": "playtest-final-accepted-combat.json",
+      "utc": "2026-10-16T08:28:15.3316767Z",
+      "passed": true,
+      "checks": 61,
+      "runtimeErrors": 0,
+      "verifiedAgainstLatestSource": true
+    }
+  ],
+  "latestChecks": 472,
+  "runtimeErrors": 0,
+  "builds": [
+    {
+      "report": "difficulty-world-build-report.json",
+      "utc": "2026-10-16T08:25:57.7091423Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 53,
+      "bytes": 1623645558,
+      "seconds": 24.816641
+    },
+    {
+      "report": "difficulty-combat-build-report.json",
+      "utc": "2026-10-16T08:27:23.7829984Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 34,
+      "bytes": 771248402,
+      "seconds": 10.7637989
+    }
+  ],
+  "priorGameplayBaselines": [
+    {
+      "report": "playtest-verified-gameplay.json",
+      "utc": "2026-10-16T07:42:59.3663263Z",
+      "passed": true,
+      "checks": 690,
+      "runtimeErrors": 0,
+      "verifiedAgainstLatestSource": false
+    },
+    {
+      "report": "playtest-verified-snow.json",
+      "utc": "2026-10-16T07:56:43.3027581Z",
+      "passed": true,
+      "checks": 254,
+      "runtimeErrors": 0,
+      "verifiedAgainstLatestSource": false
+    }
+  ],
+  "scope": [
+    "43 rooms / 75 sections: original Ground, polygon, navigation, path and spacing placement checks",
+    "HUD/overhead actual mesh width, shield, trailing health, healing and immediate reset",
+    "Full-screen original transition texture, cover-before-travel, duplicate-click/input lock, complete cover/reveal pixels",
+    "Independent combat movement, attacks, animation, reset and health UI"
+  ],
+  "mcpRepair": {
+    "version": "2.36.0",
+    "localLauncher": true,
+    "activeSessionConnected": true,
+    "targetPort": 7890
+  },
+  "pendingAcceptance": [],
+  "visualLimitations": [
+    "Existing forest vegetation/ground color differences remain; exact original timing/pixel matching needs reference footage"
+  ],
+  "wholeGameComplete": false
+}

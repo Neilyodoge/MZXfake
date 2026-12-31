@@ -1,0 +1,151 @@
+{
+  "utc": "2026-10-16T06:04:55.438591+00:00",
+  "passed": true,
+  "checks": 1860,
+  "runtimeErrors": 0,
+  "shaderDiagnostics": "utc=2026-10-16T06:01:03.6777477Z shaders=84 errors=0 warnings=0",
+  "reports": {
+    "hysteria": {
+      "report": "Research/hysteria-final-hysteria.json",
+      "utc": "2026-10-16T06:00:47.1851901Z",
+      "passed": true,
+      "checks": 126,
+      "runtimeErrors": 0
+    },
+    "difficulty": {
+      "report": "Research/hysteria-final-difficulty.json",
+      "utc": "2026-10-16T06:02:35.4724710Z",
+      "passed": true,
+      "checks": 212,
+      "runtimeErrors": 0
+    },
+    "gameplay": {
+      "report": "Research/hysteria-final-gameplay.json",
+      "utc": "2026-10-16T06:02:05.4611278Z",
+      "passed": true,
+      "checks": 659,
+      "runtimeErrors": 0
+    },
+    "boss": {
+      "report": "Research/hysteria-final-boss.json",
+      "utc": "2026-10-16T06:03:00.6511090Z",
+      "passed": true,
+      "checks": 131,
+      "runtimeErrors": 0
+    },
+    "reward": {
+      "report": "Research/hysteria-final-reward.json",
+      "utc": "2026-10-16T06:02:31.4453499Z",
+      "passed": true,
+      "checks": 71,
+      "runtimeErrors": 0
+    },
+    "ui": {
+      "report": "Research/hysteria-final-ui.json",
+      "utc": "2026-10-16T06:00:26.0655267Z",
+      "passed": true,
+      "checks": 113,
+      "runtimeErrors": 0
+    },
+    "gpu": {
+      "report": "Research/hysteria-final-gpu.json",
+      "utc": "2026-10-16T06:00:26.7794992Z",
+      "passed": true,
+      "checks": 214,
+      "runtimeErrors": 0
+    },
+    "advanced": {
+      "report": "Research/hysteria-final-advanced.json",
+      "utc": "2026-10-16T06:00:31.1531095Z",
+      "passed": true,
+      "checks": 274,
+      "runtimeErrors": 0
+    },
+    "combat": {
+      "report": "Research/hysteria-final-combat.json",
+      "utc": "2026-10-16T06:00:36.6507807Z",
+      "passed": true,
+      "checks": 60,
+      "runtimeErrors": 0
+    }
+  },
+  "builds": {
+    "world": {
+      "utc": "2026-10-16T05:58:43.4024682Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 43,
+      "bytes": 1100000506,
+      "seconds": 19.6965206,
+      "files": {
+        "Builds/WorldPrototype/WorldPrototype.exe": {
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/Managed/Assembly-CSharp.dll": {
+          "bytes": 576512,
+          "sha256": "6f6126ce05051e625630f3ff13e069cb47bd23bddffdd314cd2004ea0183e904"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/globalgamemanagers": {
+          "bytes": 406916,
+          "sha256": "d218b20c4915ffbdbc9c57f0248cf11d992839df4471bb8aec2aa9a2a82d7f03"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/level0": {
+          "bytes": 4088000,
+          "sha256": "b1dfe85fedd180e64a371ed813661ca3d84d5c73c81a39ffea6f094f2ed6f398"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/resources.assets": {
+          "bytes": 914920,
+          "sha256": "dbaf7168d259462c49926c95ad0a6f0c2cdb72dd63b718e09d529fcc9a8a5707"
+        }
+      }
+    },
+    "combat": {
+      "utc": "2026-10-16T05:59:05.7835031Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 34,
+      "bytes": 767198778,
+      "seconds": 9.5505256,
+      "files": {
+        "Builds/CombatPrototype/CombatPrototype.exe": {
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/Managed/Assembly-CSharp.dll": {
+          "bytes": 576512,
+          "sha256": "6f6126ce05051e625630f3ff13e069cb47bd23bddffdd314cd2004ea0183e904"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/globalgamemanagers": {
+          "bytes": 406820,
+          "sha256": "56aafc137ab3568aec81f7e11ec80046edcb09d8adf1583fe15c6005cbcebb9c"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/level0": {
+          "bytes": 3035668,
+          "sha256": "bc84f06c1ced87d9129a3f63b1b3552bd17ee2ea333819f591f4e55eef5f70e8"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/resources.assets": {
+          "bytes": 16898616,
+          "sha256": "c482bf6ca54162fc5654652ae901e66592a5336804eff37b8830ea8f70c008de"
+        }
+      }
+    }
+  },
+  "sourceHashes": {
+    "Research/OriginalCode/Dew.Contents/St_U_Hysteria.cs": "f333e1ba59630582a187325fbfd154246f22452df2e2e8114e3ee47357532348",
+    "Research/OriginalCode/Dew.Contents/Se_U_Hysteria.cs": "c57501caf953fde8939b93593282e408b2139ae6fe06e67cf23d3d9f5fbe6b09",
+    "Research/OriginalCode/Dew.Contents/Ai_U_Hysteria_Claw.cs": "ec3fec4d79d6b6bd9e3d7ac124d227c38f547e0c4384f5fa4bb085dd06e52174",
+    "Research/OriginalCode/Dew.Contents/Mon_Forest_BossDemon.cs": "57cad75167c13eba02d668818a37e99600028efea4e7d3c5fde96c0afa425339",
+    "Research/OriginalCode/Dew.Core/Shrine_BossSoul.cs": "210c0281e93925a0ff49bf2a520a6915ddc67e23af9e06e43143e6746bad3659",
+    "Research/OriginalCode/Dew.Core/LootManager.cs": "90d2306f37024e30ad55b54d549fae5124cd8e655d6caaa10705044f5dbb8c70",
+    "Research/OriginalCode/Dew.Core/EntityStatus.cs": "b0ec8b586e62e3551841b41efb5b35a035bd7d7f5aeacd21bba7d91e189fd7ea"
+  },
+  "newArtFiles": 45,
+  "restoredMaterials": 17,
+  "limitations": [
+    "Original shader graph arithmetic and per-pixel reference matching remain incomplete",
+    "Original upper-body walk override and all animation mixing not yet reproduced",
+    "Only Lacerta and the forest are currently playable; other heroes, zones, full pools, saves and multiplayer remain incomplete",
+    "Unique reward RNG is isolated and seeded; no promise to match the original global Unity RNG sequence"
+  ]
+}

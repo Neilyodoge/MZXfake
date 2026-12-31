@@ -1,0 +1,61 @@
+{
+  "utc": "2026-10-16T09:03:05.270154+00:00",
+  "reports": {
+    "surface_gpu": {
+      "path": "Research/SurfaceRenderingFinal/surface-report.json",
+      "utc": "2026-10-16T08:57:38.8372785Z",
+      "checks": 24,
+      "runtimeErrors": 0
+    },
+    "scene_gpu": {
+      "path": "Research/SurfaceRenderingFinal/render-report.json",
+      "utc": "2026-10-16T08:58:39.3812919Z",
+      "checks": 214,
+      "runtimeErrors": 0
+    },
+    "snow": {
+      "path": "Research/surface-final-snow.json",
+      "utc": "2026-10-16T08:59:49.2172421Z",
+      "checks": 254,
+      "runtimeErrors": 0
+    },
+    "ui": {
+      "path": "Research/surface-final-ui.json",
+      "utc": "2026-10-16T09:00:40.0158954Z",
+      "checks": 34,
+      "runtimeErrors": 0
+    },
+    "combat": {
+      "path": "Research/surface-final-combat.json",
+      "utc": "2026-10-16T09:02:31.3621312Z",
+      "checks": 61,
+      "runtimeErrors": 0
+    }
+  },
+  "builds": {
+    "world": {
+      "utc": "2026-10-16T08:57:15.8072781Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 0,
+      "bytes": 1623666634,
+      "seconds": 7.1476098
+    },
+    "combat": {
+      "utc": "2026-10-16T08:57:51.8576735Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 34,
+      "bytes": 771269486,
+      "seconds": 11.300763499999999
+    }
+  },
+  "files": {
+    "Assets/OriginalArt/Shader/Dew_Dew New Ground.shader": "03c0636e098eb6acfe19d59b9a0a52791aa3c786ab99d677fec401d18a005b04",
+    "Assets/OriginalArt/Shader/Dew_Dew New Terrain.shader": "cdd4ee4119b735001894b657fc31a88d45424e612c4e1c024c4fcd8d60409755",
+    "Assets/MZX/Rendering/SurfaceRenderingSmokeRunner.cs": "488c2a04a864cf77c8872a9e678ea29052e7a4f02e6f5907f176591efb7b7e95",
+    "Builds/WorldPrototype/WorldPrototype_Data/Managed/Assembly-CSharp.dll": "4234646cc777ee7f98f572d98e5b59527bed98002ae68160d3961de670558e2f",
+    "Builds/CombatPrototype/CombatPrototype_Data/Managed/Assembly-CSharp.dll": "4234646cc777ee7f98f572d98e5b59527bed98002ae68160d3961de670558e2f"
+  },
+  "totalPassed": 587
+}

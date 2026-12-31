@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-15T03:47:37.6399305Z",
+  "scope": "Forest single-hero prototype; accelerated encounter clearing plus separate attack and combat checks",
+  "passed": true,
+  "totalChecks": 406.0,
+  "reports": [
+    {
+      "report": "gameplay-final-report.json",
+      "utc": "2026-10-15T03:43:57.0323598Z",
+      "passed": true,
+      "checks": 251,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "gameplay-world-data-report.json",
+      "utc": "2026-10-15T03:22:44.6481998Z",
+      "passed": true,
+      "checks": 95,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "gameplay-combat-regression-final.json",
+      "utc": "2026-10-15T03:00:43.9519361Z",
+      "passed": true,
+      "checks": 60,
+      "runtimeErrors": 0
+    }
+  ],
+  "worldBuild": {
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 9,
+    "utc": "2026-10-15T03:43:19.7111967Z"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "utc": "2026-10-15T11:30:22.669695+00:00",
+  "passed": true,
+  "allChecks": 1264,
+  "runtimeErrors": 0,
+  "reports": {
+    "special": {
+      "file": "Research/boss-reward-final-special-report.json",
+      "checks": 71,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "gameplay": {
+      "file": "Research/boss-reward-final-gameplay-report.json",
+      "checks": 659,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "growth": {
+      "file": "Research/boss-reward-final-growth-report.json",
+      "checks": 73,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "economy": {
+      "file": "Research/boss-reward-final-economy-report.json",
+      "checks": 69,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "world": {
+      "file": "Research/boss-reward-final-world-report.json",
+      "checks": 95,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "combat": {
+      "file": "Research/boss-reward-final-combat-report.json",
+      "checks": 60,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "bossSource": {
+      "file": "Research/boss-reward-art-data-report.json",
+      "checks": 122,
+      "runtimeErrors": 0,
+      "passed": true
+    },
+    "growthSource": {
+      "file": "Research/growth-art-data-report.json",
+      "checks": 115,
+      "runtimeErrors": 0,
+      "passed": true
+    }
+  },
+  "scope": "Single-player Lacerta Forest; normal difficulty boss reward/regen branch; original visual assets adapted for Unity 2022.3. Full game, metaprogression and complete shader equivalence pending."
+}

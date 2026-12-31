@@ -1,0 +1,134 @@
+{
+  "utc": "2026-10-16T02:53:03.624881+00:00",
+  "project": "D:\\other\\Fork\\MZXfake\\MZXFakee",
+  "unity": "2022.3.62f3c1",
+  "sourceUnity": "6000.0.77f1",
+  "passed": true,
+  "checks": 1375,
+  "runtimeErrors": 0,
+  "suites": {
+    "advancedGPU": {
+      "report": "Research/advanced-rendering-test-r3.json",
+      "checks": 274,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:47:07.4231029Z"
+    },
+    "gpu": {
+      "report": "Research/advanced-rendering-gpu-final.json",
+      "checks": 210,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:47:02.9350925Z"
+    },
+    "ui": {
+      "report": "Research/advanced-rendering-ui-final.json",
+      "checks": 113,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:47:51.2438462Z"
+    },
+    "forest": {
+      "report": "Research/advanced-rendering-gameplay-final.json",
+      "checks": 659,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:48:49.2317447Z"
+    },
+    "combat": {
+      "report": "Research/advanced-rendering-combat-final.json",
+      "checks": 60,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:49:01.9472694Z"
+    },
+    "menuCapture": {
+      "report": "Research/AdvancedRenderingVisuals/menu-report.json",
+      "checks": 59,
+      "passed": true,
+      "runtimeErrors": 0,
+      "utc": "2026-10-16T02:49:54.6507705Z"
+    }
+  },
+  "coverage": {
+    "materials": 373,
+    "restoredVisualCopies": 111,
+    "unresolvedTextures": 0,
+    "shaderFamiliesOnGPU": 59,
+    "rooms": 25,
+    "volumeConfigurations": 227,
+    "dayNightMaterialAnimations": 75,
+    "uiMaterials": 47,
+    "uiFeatureTypes": 26,
+    "galaxyMaterials": 7,
+    "deathArtSets": 8,
+    "sourceDeathEffects": 3,
+    "dynamicParticleFamilies": 3,
+    "matchingEntityVisibilityPasses": 4
+  },
+  "builds": {
+    "world": {
+      "utc": "2026-10-16T02:46:30.1825907Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 41,
+      "bytes": 1074269842,
+      "seconds": 22.3801157,
+      "files": [
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype.exe",
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/globalgamemanagers",
+          "bytes": 367556,
+          "sha256": "981202d588041f262054c524af6046bd3f03bea48e7b4fe440642de9d7ccd771"
+        },
+        {
+          "path": "Builds/WorldPrototype/WorldPrototype_Data/level0",
+          "bytes": 4069704,
+          "sha256": "1b7ec2eaba765324be990ff021fb5a96d93b95e8e8952567b6eccfb17ecb4eeb"
+        }
+      ]
+    },
+    "combat": {
+      "utc": "2026-10-16T02:48:27.2828083Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 32,
+      "bytes": 742978530,
+      "seconds": 14.9072218,
+      "files": [
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype.exe",
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/globalgamemanagers",
+          "bytes": 367460,
+          "sha256": "678828a8477563f1782f75838ff6dbf7aa89b131788f56f50d1ee9269bf30642"
+        },
+        {
+          "path": "Builds/CombatPrototype/CombatPrototype_Data/level0",
+          "bytes": 3035548,
+          "sha256": "7389c043366de8c3aea82099521bfacce44d16924e8b1c29c9f41dfa417549ae"
+        }
+      ]
+    }
+  },
+  "shaderDiagnostics": {
+    "utc": "2026-10-16T02:52:57.2113666Z",
+    "errors": 0,
+    "warnings": 0
+  },
+  "backgroundHidden": true,
+  "muted": true,
+  "limitations": [
+    "Original shader exports contain property declarations, not HLSL or ShaderGraph arithmetic. Complex rendering is reconstructed and has not been compared pixel by pixel with the original.",
+    "Galaxy and three Sine particle families now use original texture resources and curves. Other complex particle families and volumetric fog remain partial adapters.",
+    "Original missing script warnings are retained; visual-only death FX copies are cleaned and do not yet implement scripted physical gibs.",
+    "Playable scope remains Lacerta, six forest monsters, 25 forest rooms, seven common memories and 23 gems. Other heroes, regions, memories, complete boss abilities, save and multiplayer are unfinished."
+  ]
+}

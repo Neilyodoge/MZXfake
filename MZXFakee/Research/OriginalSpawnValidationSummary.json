@@ -1,0 +1,46 @@
+{
+  "sourceVersion": "r.1.4.1.2_s",
+  "rooms": 43,
+  "sections": 75,
+  "sourcePoints": 873,
+  "referenceCoordinatesAndRngStatesMatched": 9600,
+  "passed": true,
+  "checks": 2410,
+  "runtimeErrors": 0,
+  "placementSamples": 1200,
+  "maximumPlacementCallsForNarrowPlatforms": 4,
+  "realWaveSpawnsCheckedBeforeMovement": 16,
+  "realWaveMinimumDistance": 3.329831,
+  "realWaveMaximumDistance": 9.502886,
+  "reports": [
+    {
+      "suite": "placement",
+      "report": "D:\\other\\Fork\\MZXfake\\MZXFakee\\Research\\source-spawn-v3-placement.json",
+      "utc": "2026-10-16T09:32:26.1688176Z",
+      "checks": 1405,
+      "runtimeErrors": 0
+    },
+    {
+      "suite": "snow",
+      "report": "D:\\other\\Fork\\MZXfake\\MZXFakee\\Research\\source-spawn-v3-snow.json",
+      "utc": "2026-10-16T09:32:48.0298875Z",
+      "checks": 254,
+      "runtimeErrors": 0
+    },
+    {
+      "suite": "combat",
+      "report": "D:\\other\\Fork\\MZXfake\\MZXFakee\\Research\\source-spawn-v3-combat.json",
+      "utc": "2026-10-16T09:33:09.7816014Z",
+      "checks": 61,
+      "runtimeErrors": 0
+    },
+    {
+      "suite": "gameplay",
+      "report": "D:\\other\\Fork\\MZXfake\\MZXFakee\\Research\\source-spawn-v3-gameplay.json",
+      "utc": "2026-10-16T09:36:01.6867898Z",
+      "checks": 690,
+      "runtimeErrors": 0
+    }
+  ],
+  "scope": "Original forest and snow rooms; random samples restored; stricter minimum distance and navigation adaptation differ from original fallback; not a same-seed gameplay-coordinate parity claim."
+}

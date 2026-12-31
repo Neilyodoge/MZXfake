@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-15T05:57:54.648626+00:00",
+  "scope": "Forest single-hero prototype with a limited adapted memory/gem pool; accelerated room clearing, actual attack, equipment UI and commerce checks",
+  "passed": true,
+  "totalChecks": 455,
+  "reports": [
+    {
+      "report": "memory-progression-release-report.json",
+      "utc": "2026-10-15T05:56:36.7903322Z",
+      "passed": true,
+      "checks": 300,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "memory-world-data-report.json",
+      "utc": "2026-10-15T05:48:02.5966995Z",
+      "passed": true,
+      "checks": 95,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "memory-combat-regression-report.json",
+      "utc": "2026-10-15T05:51:39.2814975Z",
+      "passed": true,
+      "checks": 60,
+      "runtimeErrors": 0
+    }
+  ]
+}

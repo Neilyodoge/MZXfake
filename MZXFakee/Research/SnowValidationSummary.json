@@ -1,0 +1,106 @@
+{
+  "utc": "2026-10-16T06:45:44.185007+00:00",
+  "reference": "r.1.4.1.2_s",
+  "targetUnity": "2022.3.62f3c1",
+  "passed": true,
+  "checks": 1439,
+  "runtimeErrors": 0,
+  "rooms": 18,
+  "sections": 33,
+  "monsters": 6,
+  "sourceAttackAndInstanceConfigurations": 31,
+  "suites": [
+    {
+      "suite": "snow",
+      "checks": 240,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-snow.json",
+      "sha256": "61ffeaf9fce9ea39f98a944e5dd5c76b231b46251e46601ff7e5a7625302fad7"
+    },
+    {
+      "suite": "hysteria",
+      "checks": 126,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-hysteria.json",
+      "sha256": "d6ed81e81626498d26b621aeb689f8e854c8d4795885daf78731a26da1302371"
+    },
+    {
+      "suite": "difficulty",
+      "checks": 212,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-difficulty.json",
+      "sha256": "015806b5fc6f644a944265b4e19a160089564c6cd69142eae3637366d911591e"
+    },
+    {
+      "suite": "gameplay",
+      "checks": 659,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-gameplay.json",
+      "sha256": "9d49e6c3512f120beb92b0f69b967410de1f47d7f3caf881615d506b8ac017bb"
+    },
+    {
+      "suite": "boss",
+      "checks": 131,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-boss.json",
+      "sha256": "31194552efab2df6d549b79aa9a36d3383de62b79d29657ff2e2a998ac7391e1"
+    },
+    {
+      "suite": "reward",
+      "checks": 71,
+      "passed": true,
+      "runtimeErrors": 0,
+      "path": "Research\\snow-final-reward.json",
+      "sha256": "57e31b6ec7a30d4dd35d9e7f4f64bc70433f92a298cd75fab50a4847d4625b53"
+    }
+  ],
+  "builds": [
+    {
+      "target": "world",
+      "report": {
+        "utc": "2026-10-16T06:40:16.3009961Z",
+        "result": "Succeeded",
+        "errors": 0,
+        "warnings": 0,
+        "bytes": 1621664758,
+        "seconds": 7.8963936
+      },
+      "executable": "Builds\\WorldPrototype\\WorldPrototype.exe",
+      "executableSha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+    },
+    {
+      "target": "combat",
+      "report": {
+        "utc": "2026-10-16T06:41:03.7373776Z",
+        "result": "Succeeded",
+        "errors": 0,
+        "warnings": 34,
+        "bytes": 771223634,
+        "seconds": 11.195739699999999
+      },
+      "executable": "Builds\\CombatPrototype\\CombatPrototype.exe",
+      "executableSha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+    }
+  ],
+  "sourceHashes": {
+    "Assets\\MZX\\Editor\\OriginalSnowRenderingSetup.cs": "a06a98c1980b2889dfb22397681822b70fab39656e2a518136860c379814dae0",
+    "Assets\\MZX\\Editor\\OriginalSnowSetup.cs": "1d543776779e0ff80bb6657e411d3b8047d92ee62b15c5ef09addf333368b3c7",
+    "Assets\\MZX\\Editor\\OriginalSnowWorldSetup.cs": "92b75b26ea6db7e8d311412f86d6169d40c1f87307a824e478a0420e40341bfa",
+    "Assets\\MZX\\Gameplay\\BossRewardService.cs": "9e34f9261369a7f3ba8038d9a19eade183f4d5fcc250f82c98ec342a74fb6dbf",
+    "Assets\\MZX\\Gameplay\\ForestEnemy.cs": "59d6ba2a6f2a01a81bbc9cf707749017156867b4cebb5b450b07f7561e31bc5e",
+    "Assets\\MZX\\Gameplay\\ForestGameplayCatalog.cs": "8d1e8f2635c17ef993d575cedb106441d131498927dc51ac6bce29907cf11994",
+    "Assets\\MZX\\Gameplay\\GameplayFlow.cs": "138b53dfcf726116ec613158f3214ebd7f0ba11c4669a017b185223b09f7bf3d",
+    "Assets\\MZX\\Gameplay\\MemoryProgression.cs": "d1457c2ba2c599b60c35897f8479d994f830aa9409c3e9d4da148378e7423e61",
+    "Assets\\MZX\\Gameplay\\OriginalSnowEnemy.cs": "3bb87af595baf32ef0ee1357418b803f3d8038a2fa2aad094efc48d3e0761856",
+    "Assets\\MZX\\Gameplay\\RunDifficulty.cs": "a4ef07dc754f513af3a5e5944a25a44adf72d53cd77e069982e5c36ceaa1cde0",
+    "Assets\\MZX\\Gameplay\\SnowCombatCatalog.cs": "7f67fe45e57da2019e8ed5ce58863abd8b683f5255ea61151c2d919411777778",
+    "Assets\\MZX\\Gameplay\\SnowSmokeChecks.cs": "72ae9dfd7c2b5a93ea761eaa6cf9b6ea34f10438f184137e42ae0a855934d147",
+    "Assets\\MZX\\Gameplay\\WorldEconomy.cs": "a466c9368cd31061725667f99065cfbecfdf176eab5f9bc51a8c6efd0b278b67",
+    "Assets\\MZX\\World\\WorldRun.cs": "a4f1c700b348799681828de6a7b508f68f5bd4a452d73b34973fe7647732fda9"
+  }
+}

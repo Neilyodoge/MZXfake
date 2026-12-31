@@ -1,0 +1,129 @@
+{
+  "utc": "2026-10-16T04:09:23.354865+00:00",
+  "checks": 1389,
+  "passed": true,
+  "runtimeErrors": 0,
+  "shaderErrors": 0,
+  "shaderWarnings": 0,
+  "reports": {
+    "difficulty": {
+      "report": "Research/difficulty-final-difficulty.json",
+      "utc": "2026-10-16T04:06:32.8656527Z",
+      "checks": 212,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "gameplay": {
+      "report": "Research/difficulty-final-gameplay.json",
+      "utc": "2026-10-16T04:07:47.6910246Z",
+      "checks": 659,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "boss": {
+      "report": "Research/difficulty-final-boss.json",
+      "utc": "2026-10-16T04:06:57.4816461Z",
+      "checks": 131,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "ui": {
+      "report": "Research/difficulty-final-ui.json",
+      "utc": "2026-10-16T04:06:01.2588037Z",
+      "checks": 113,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "gpu": {
+      "report": "Research/difficulty-final-gpu.json",
+      "utc": "2026-10-16T04:06:02.4794322Z",
+      "checks": 214,
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    "combat": {
+      "report": "Research/difficulty-final-combat.json",
+      "utc": "2026-10-16T04:06:11.1960431Z",
+      "checks": 60,
+      "passed": true,
+      "runtimeErrors": 0
+    }
+  },
+  "builds": {
+    "world": {
+      "utc": "2026-10-16T04:04:51.1265385Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 43,
+      "bytes": 1098567498,
+      "seconds": 15.986864899999999,
+      "files": {
+        "Builds/WorldPrototype/WorldPrototype.exe": {
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/globalgamemanagers": {
+          "bytes": 406740,
+          "sha256": "e17d24bb46fd86f552aae002b6398ed914492a63c1a3fe46b20afa63212f2987"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/level0": {
+          "bytes": 4087864,
+          "sha256": "fab6ba641b98c35668b5d30cb48044c4ba6738d8096be22f85cd383d8d713dd7"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/Managed/Assembly-CSharp.dll": {
+          "bytes": 534016,
+          "sha256": "9b15daa76db6d8d1582b09c6ab7fa77e5dbc58ab6e327369ebd78ce3c5928ae4"
+        },
+        "Builds/WorldPrototype/WorldPrototype_Data/resources.assets": {
+          "bytes": 917032,
+          "sha256": "c0a4c7a1ea8a046ab89f2c221aea7f022bc4f520eec82c08672e042d84bf3357"
+        }
+      }
+    },
+    "combat": {
+      "utc": "2026-10-16T04:02:22.9315296Z",
+      "result": "Succeeded",
+      "errors": 0,
+      "warnings": 34,
+      "bytes": 767153538,
+      "seconds": 10.3838606,
+      "files": {
+        "Builds/CombatPrototype/CombatPrototype.exe": {
+          "bytes": 666624,
+          "sha256": "059c313352892718258a120b87bdc6fc7c23ce67181084abe14f86f204f5dddb"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/globalgamemanagers": {
+          "bytes": 406644,
+          "sha256": "29554be77e24e3eff17080255e0a4cc412f4897ff4920a535bb34d631270a81c"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/level0": {
+          "bytes": 3035548,
+          "sha256": "9ffb28ffc5f77a21bf61109ce0bfdc6055d0c535ef23164747814cc962f0c0cc"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/Managed/Assembly-CSharp.dll": {
+          "bytes": 534016,
+          "sha256": "9b15daa76db6d8d1582b09c6ab7fa77e5dbc58ab6e327369ebd78ce3c5928ae4"
+        },
+        "Builds/CombatPrototype/CombatPrototype_Data/resources.assets": {
+          "bytes": 16898616,
+          "sha256": "f59a53b041a7aaa4e61e23ccfa38ea5413709304d735d85294e6442479b8422e"
+        }
+      }
+    }
+  },
+  "sourceHashes": {
+    "Research/OriginalCode/Dew.Core/DewDifficultySettings.cs": "e332ecc709e93ababdbc0007d777b9877b1fe8981112758624285548e8d3254e",
+    "Research/OriginalCode/Dew.Core/ZoneManager.cs": "5b6378ab47a9eba297903a4256b9a720f28c53b5d322dcd2022eddffdd098533",
+    "Research/OriginalCode/Dew.UI/UI_Lobby_DifficultyGroup.cs": "646f20aeaf22a2c87a470fbd9ee762930725337238c0170dfaee5c25906dc9ac",
+    "Research/OriginalCode/Dew.UI/UI_Lobby_DifficultyItem.cs": "a7aa3d31524a204654cfe32cd54a04cf1c37290cf37004aa5200d94529a1363e",
+    "Research/OriginalCode/Dew.Contents/Mon_Forest_BossDemon.cs": "57cad75167c13eba02d668818a37e99600028efea4e7d3c5fde96c0afa425339"
+  },
+  "limitations": [
+    "original zone/environment scaling not migrated",
+    "full prediction sampling and curves not applied",
+    "multiplayer and lost soul rules not implemented",
+    "hunter and beneficial/harmful room modifiers not wired",
+    "Hysteria unique boss drop and skill pending",
+    "shader pixel comparison remains pending"
+  ]
+}

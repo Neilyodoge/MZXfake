@@ -1,0 +1,49 @@
+{
+  "utc": "2026-10-15T10:03:10.697164+00:00",
+  "scope": "Forest single-hero exploration economy: original well modifier ratio, provider-based equipped item and Q/R/D upgrading, destructible gold/dust resources, timed original currency attraction, persistent damaged/destroyed props, room-transition collection and restart cleanup. Original edit mode and complete game economy are not yet equivalent.",
+  "passed": true,
+  "totalChecks": 937,
+  "reports": [
+    {
+      "report": "economy-gameplay-verified-report.json",
+      "checks": 658,
+      "utc": "2026-10-15T09:57:46.5730058Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "economy-world-verified-report.json",
+      "checks": 95,
+      "utc": "2026-10-15T09:56:09.0503821Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "economy-combat-verified-report.json",
+      "checks": 60,
+      "utc": "2026-10-15T09:56:15.6563650Z",
+      "passed": true,
+      "runtimeErrors": 0
+    },
+    {
+      "report": "economy-art-data-report.json",
+      "checks": 124,
+      "utc": "2026-10-15T09:56:03.258040+00:00",
+      "passed": true,
+      "runtimeErrors": 0
+    }
+  ],
+  "isolatedChecks": 69,
+  "isolatedReport": "economy-isolated-verified-report.json",
+  "newArtFiles": 62,
+  "newArtBytes": 7622345,
+  "totalArtFiles": 2125,
+  "totalArtBytes": 997403107,
+  "captures": [
+    "gameplay-economy-stones.png",
+    "gameplay-economy-dust-pickups.png",
+    "gameplay-economy-upgrade-well.png",
+    "gameplay-economy-upgrade-ui.png",
+    "gameplay-economy-well-map.png"
+  ]
+}
