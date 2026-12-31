@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: DissolveParticleMVForExplosions_v2
+  m_Shader: {fileID: 4800000, guid: dcc1c57a718450238bc2c11313c4e268, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _SURFACE_TYPE_TRANSPARENT
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _DissolveMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTexture:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Distortion:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MVMainMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MVMainMaskMotionVectors:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MV_Normals:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Ramp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DISSOLVETEXTUREFLIP: 0
+    - _DissolveMaskRemapMin: -1
+    - _DissolveMaskScale: 1
+    - _DissolveTextureRandomMax: 1.1
+    - _DissolveTextureRandomMin: 0.9
+    - _DissolveTextureScaleU: 1
+    - _DissolveTextureScaleV: 1
+    - _Dissolve_Smooth_Steepness: 1
+    - _Dissolve_Use_Mask_Texture: 0
+    - _DistortionPower: -0.375
+    - _DistortionScaleU: 1
+    - _DistortionScaleV: 1
+    - _DistortionScrollSpeedU: 0
+    - _DistortionScrollSpeedV: 0
+    - _DistortionU: 1
+    - _DistortionV: 1
+    - _EMISSIONVERTEXSTREAMENABLED: 0
+    - _FinalOpacityExp: 1
+    - _FinalOpacityPower: 1
+    - _FinalPower: 4
+    - _Final_Opacity_Power: 1
+    - _MVAnimationSpeed: 1
+    - _MVColums: 8
+    - _MVDistortionFrameOffset: 0.001
+    - _MVMainMaskExp: 1
+    - _MVMainMaskRotation: 0
+    - _MVPARTICLEFRAMECONTROLENABLED: 0
+    - _MVRandomFrame: 0
+    - _MVRows: 8
+    - _QueueControl: -1
+    - _QueueOffset: 0
+    - _RAMPAFFECTEDBYVERTEXCOLOR: 0
+    - _RAMPENABLED: 0
+    - _RampAffectedByDynamics: 1
+    - _RampOffsetExp: 1
+    - _RampOffsetMultiply: 1
+    - _Ramp_Add: 0
+    - _Ramp_Add_VS_Switch: 0
+    - _Ramp_Multiply_By_Main_Mask: 0
+    m_Colors:
+    - _Explosion_Lighting_Color_1: {r: 0, g: 0, b: 0, a: 0}
+    - _Explosion_Lighting_Color_2: {r: 0.6603774, g: 0.6603774, b: 0.6603774, a: 0}
+    - _Explosion_Lighting_Vector_Adjust: {r: 0, g: 0, b: 0, a: 0}
+    - _FinalColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RampColorTint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

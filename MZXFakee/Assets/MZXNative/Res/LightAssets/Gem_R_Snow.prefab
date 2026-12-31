@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: Gem_R_Snow
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 870862060, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0.01
+  icon: {fileID: 21300000, guid: 9917c65751405ae88cb3d0a2b174cbb0, type: 2}
+  rarity: 1
+  tags: 130
+  isCooldownEnabled: 0
+  cooldownTime:
+    leveling: 0
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  isRateLimited: 0
+  rateLimitTime:
+    leveling: 0
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  rateLimitCount:
+    leveling: 0
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  setNumberDisplay: 1
+  readyEffect: {fileID: 0}
+  enableStatBonus: 0
+  statBonus:
+    _attackDamageFlat: 0
+    _attackDamagePercentage: 0
+    _abilityPowerFlat: 0
+    _abilityPowerPercentage: 0
+    _maxHealthFlat: 0
+    _maxHealthPercentage: 0
+    _maxManaFlat: 0
+    _maxManaPercentage: 0
+    _healthRegenFlat: 0
+    _healthRegenPercentage: 0
+    _manaRegenFlat: 0
+    _manaRegenPercentage: 0
+    _attackSpeedPercentage: 0
+    _critAmpFlat: 0
+    _critAmpPercentage: 0
+    _critChanceFlat: 0
+    _critChancePercentage: 0
+    _abilityHasteFlat: 0
+    _abilityHastePercentage: 0
+    _tenacityFlat: 0
+    _tenacityPercentage: 0
+    _movementSpeedPercentage: 0
+    _fireEffectAmpFlat: 0
+    _coldEffectAmpFlat: 0
+    _lightEffectAmpFlat: 0
+    _darkEffectAmpFlat: 0
+    _armorFlat: 0
+    _armorPercentage: 0
+    _attackRangeFlat: 0
+    _attackRangePercentage: 0
+    _everyFourAttackStartIndexFlat: 0
+  excludeFromPool: 0
+  shieldAmount:
+    leveling: 2
+    scalingMultiplier: 1
+    baseValue: 20
+    adFactor: 0
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  rechargeTime: 5
+  range: 7
+  shootIntervalMax: 1.5
+  shootIntervalMin: 0.2
+  maxSpeedShieldHpRatio: 0.6
+  targets:
+    targets: 4
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 2405191733
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

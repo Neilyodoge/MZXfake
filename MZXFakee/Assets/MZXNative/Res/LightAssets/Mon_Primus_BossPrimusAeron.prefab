@@ -1,0 +1,576 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 136044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  m_Layer: 0
+  m_Name: Mon_Primus_BossPrimusAeron
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 113638792, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  type: 3
+  chaseRandomness: 0.5
+  chasePredictiveness: 0.5
+  <populationCost>k__BackingField: 1
+  abilityPools: []
+  isHiddenBoss: 0
+  playBossKillFeedback: 0
+  animsByPhase:
+  - idle: {fileID: 7400000, guid: ced7ab1d533858aca2df8b37746a74ce, type: 2}
+    runForward: {fileID: 7400000, guid: bcd28f82e4105930a745e0969cfd7c19, type: 2}
+    runForwardRight: {fileID: 7400000, guid: 06489d59f7505cafa5de1be224150a3f, type: 2}
+    runRight: {fileID: 7400000, guid: e09c0405bd745051ae7d33bdad73aeb2, type: 2}
+    runBackwardRight: {fileID: 7400000, guid: d3dd2d3a4c145be986dedb223ca080bb, type: 2}
+    runBackward: {fileID: 7400000, guid: e26af76236065087858b7b4d8eac1147, type: 2}
+    runBackwardLeft: {fileID: 7400000, guid: e24b6b78a1aa54ffa540ab91c140742b, type: 2}
+    runLeft: {fileID: 7400000, guid: d130d0b1f1d155608da2fc99bb47ee59, type: 2}
+    runForwardLeft: {fileID: 7400000, guid: 1e92049b86b251c3b3d3b16bfa651abd, type: 2}
+  - idle: {fileID: 7400000, guid: 6c7f4e7e4a195556bf320cc112f6bc3f, type: 2}
+    runForward: {fileID: 7400000, guid: ef9e78ae37da5b3b88e33ebd07bf8932, type: 2}
+    runForwardRight: {fileID: 7400000, guid: 1e8a9f22d9285e73814cbb9fee2375b1, type: 2}
+    runRight: {fileID: 7400000, guid: a90074aa55f757dcb77af1ec910aa733, type: 2}
+    runBackwardRight: {fileID: 7400000, guid: 68ef4a4b9058586f9b79fc96e41318db, type: 2}
+    runBackward: {fileID: 7400000, guid: 7da1d04fb85e598eb116fa29c75cc7e8, type: 2}
+    runBackwardLeft: {fileID: 7400000, guid: 4bb083469a595785bc186e858fc8bcb4, type: 2}
+    runLeft: {fileID: 7400000, guid: c08f09d935a05d5da07d46a6db7a6ceb, type: 2}
+    runForwardLeft: {fileID: 7400000, guid: 3d5860a80ef0582dad81719d5bfe1e5c, type: 2}
+  - idle: {fileID: 7400000, guid: de6b307114ff5b3dae4a36979e31f081, type: 2}
+    runForward: {fileID: 7400000, guid: ad104f68895556778d9b963b7f57c8eb, type: 2}
+    runForwardRight: {fileID: 0}
+    runRight: {fileID: 7400000, guid: 9384d60dd8d25ec7acc38039bd006372, type: 2}
+    runBackwardRight: {fileID: 0}
+    runBackward: {fileID: 7400000, guid: 3847c04087c850a6beb16c3beba5176d, type: 2}
+    runBackwardLeft: {fileID: 0}
+    runLeft: {fileID: 7400000, guid: cdc4c00875625a3dac1c86102b8eac1e, type: 2}
+    runForwardLeft: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1612866112, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  disableAI: 0
+  excludeFromAutoTargeting: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1319329969, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  attackAbilityPreset:
+    guid: 4b268aca90b6b084ebc8817955fd3826
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_Atk
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_Atk, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  abilityPreset:
+  - guid: 375cd36e700427543809372edd095e83
+    typeName: At_Mon_Primus_BossPrimusAeron_Dash
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Dash, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 3f19ed7314ef40842a23abfdae6d8003
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_DropGiantSword
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_DropGiantSword, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: b8a820c3eb8a5af4a9bda20c4dc0b19b
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_GoldRain
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_GoldRain, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 601b9d175d30d344c8722dcdf49b6fa4
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_Grab
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_Grab, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: a101bb5c2e39dc14ea32f749f9101024
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_JumpAttack
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_JumpAttack, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: ba8f97be4d2df1b4d9b9f081b6391919
+    typeName: At_Mon_Primus_BossPrimusAeron_Force_Swipe
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Force_Swipe, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: fe239f2b15081e141a5d7bb0598bfbae
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_Arbalest
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_Arbalest, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: c0a301855bdf6864f8bb8ecef9ea59f3
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_Doom
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_Doom, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 795967e408af18649a8071910be95fe4
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_IceBlock
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_IceBlock, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 041dadf12de137e4ba6512a5255bcabc
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_IceClaw
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_IceClaw, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: db83ea3528121774d95e8a621e417724
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_SmiteStorm
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_SmiteStorm, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 75da3d2f7e4b18c4c8d96b936fc6d750
+    typeName: At_Mon_Primus_BossPrimusAeron_Adapt_Starfall
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Adapt_Starfall, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: e4e7eddd85fd6c441a51a4bba31c9ad6
+    typeName: At_Mon_Primus_BossPrimusAeron_Rage_DashAttack
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Rage_DashAttack, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 1780a7a269d393649b7defed75ae7438
+    typeName: At_Mon_Primus_BossPrimusAeron_Rage_MassDelusion
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Rage_MassDelusion, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: c3015e3a93736d54b80a9396f716995c
+    typeName: At_Mon_Primus_BossPrimusAeron_Rage_MassSilence
+    typeAssemblyQualifiedName: At_Mon_Primus_BossPrimusAeron_Rage_MassSilence, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 117121261, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _level: 0
+  manaTypeKey:
+  baseStats:
+    attackDamage: 50
+    abilityPower: 50
+    maxHealth: 7000
+    maxMana: 0
+    healthRegen: 0
+    manaRegen: 0
+    critAmp: 0
+    critChance: 0
+    abilityHaste: 0
+    tenacity: 0
+    fireEffectAmp: 0
+    coldEffectAmp: 0
+    lightEffectAmp: 0
+    darkEffectAmp: 0
+    armor: 0
+  scalingStats:
+    attackDamageFlat: 0
+    attackDamagePercentage: 0
+    abilityPowerFlat: 0
+    abilityPowerPercentage: 0
+    maxHealthFlat: 0
+    maxHealthPercentage: 0
+    maxManaFlat: 0
+    maxManaPercentage: 0
+    healthRegenFlat: 0
+    healthRegenPercentage: 0
+    manaRegenFlat: 0
+    manaRegenPercentage: 0
+    attackSpeedPercentage: 0
+    critAmpFlat: 0
+    critAmpPercentage: 0
+    critChanceFlat: 0
+    critChancePercentage: 0
+    abilityHasteFlat: 0
+    abilityHastePercentage: 0
+    tenacityFlat: 0
+    tenacityPercentage: 0
+    attackRangeFlat: 0
+    attackRangePercentage: 0
+    movementSpeedPercentage: 0
+    fireEffectAmpFlat: 0
+    coldEffectAmpFlat: 0
+    lightEffectAmpFlat: 0
+    darkEffectAmpFlat: 0
+    armorFlat: 0
+    armorPercentage: 0
+    everyFourAttackStartIndexFlat: 0
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -945240451, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1904762587, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _outerRadius: 0.85
+  _innerRadius: 0.6
+  _freeMovement: 0
+  obstacleAvoidance: 1
+  baseAgentSpeed: 3
+  rotationSmoothTime: 0.05
+  normalizedAcceleration: 4
+  rotateSpeed: 720
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1535165061, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  spawnDuration: 1.5
+  invulnerableWhileSpawning: 1
+  dazeAfterSpawnDuration: 3
+  doPositionOffset: 1
+  spawnXOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 20
+      inSlope: 0.037656218
+      outSlope: 0.037656218
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.925
+      value: 20.034832
+      inSlope: 0.037656218
+      outSlope: -267.13113
+      weightedMode: 0
+      inWeight: 0.31541818
+      outWeight: 0.22129065
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -267.13113
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0.60688984
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  doScaling: 1
+  useSeparateAxis: 0
+  spawnXScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.6957252
+      value: 0
+      inSlope: -0
+      outSlope: 3.2865028
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 3.2865028
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnAnim: {fileID: 11400000, guid: 0acde2c1ab775076876db25e43fe2777, type: 2}
+  delayLoopEffectTilSpawned: 0
+  spawnEffect: {fileID: 0}
+  delaySpawnEffectUntilSpawned: 0
+  spawnEffectOnGround: {fileID: 0}
+  delaySpawnEffectOnGroundTilSpawned: 0
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1636099571, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  voiceStart: {fileID: 0}
+  voiceIdle: {fileID: 0}
+  voiceIdleInterval: {x: 5, y: 10}
+  voiceDeath: {fileID: 0}
+  conversationStart: {fileID: 0}
+  conversationClick: {fileID: 0}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -9114802, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!136 &136044625135789424
+CapsuleCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  m_Radius: 0.73
+  m_Height: 3.33
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.7, z: 0}
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 3482845536
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1754650942, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  disableHighlight: 0

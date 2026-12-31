@@ -1,0 +1,133 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: Skin_Yubar_SummerMood
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1016363366, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  category:
+  rarity: 3
+  requiredLevel: 0
+  generatedFromServer: 1
+  dlcIds: []
+  skillVisuals:
+  - targets:
+    - Se_M_Flicker
+    - Ai_Q_EtherealInfluence
+    - Ai_Q_EtherealInfluence_Projectile_Backward
+    - Ai_Q_EtherealInfluence_Projectile_Forward
+    - Ai_Q_SuperNova
+    - Ai_R_Cataclysm_Meteor
+    - Ai_R_Cataclysm_Meteor_Burn
+    - Se_R_Cataclysm
+    - Ai_R_Tranquility_Damage
+    - Se_R_Tranquility
+    - At_Atk_YubarStardust
+    - St_Q_EtherealInfluence
+    - St_Q_SuperNova
+    materialReplacements:
+    - from: {fileID: 2100000, guid: 596c328e098557809274072c12b19634, type: 2}
+      to: {fileID: 2100000, guid: 668c64d0499758e9a4df50634ea98afd, type: 2}
+    - from: {fileID: 2100000, guid: de3fa3a63acb56f38b59d07e3b727ca3, type: 2}
+      to: {fileID: 2100000, guid: 0c9da42ec815593aadaa80132c8198e7, type: 2}
+    - from: {fileID: 2100000, guid: b3b178b557e35c0a822b7369a4226365, type: 2}
+      to: {fileID: 2100000, guid: f1e4aee53af658a9ad4d00b7adbd9714, type: 2}
+    changeHue: 1
+    hue: 182
+    changeSaturation: 1
+    saturationMultiplier: 0.8
+    changeValue: 1
+    valueMultiplier: 0.8
+  previewImage: {fileID: 21300000, guid: ec77d959c22d5d9eb58a0e352ba09194, type: 2}
+  previewRotationOffset: {x: 7, y: 1, z: 0}
+  previewFovOffset: 0
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1838199215, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  bodyRenderers:
+  - {fileID: 0}
+  - {fileID: 0}
+  healthBarPosition: {fileID: 0}
+  conversationPivotPosition: {fileID: 0}
+  hasGoldDissolve: 0
+  deathBehavior: 2
+  dissolveDelay: 0.2
+  dissolveDuration: 1
+  fxLoop: {fileID: 0}
+  fxDeath: {fileID: 0}
+  fxTakeDamage: {fileID: 0}
+  idle:
+    clip: {fileID: 0}
+    speed: 0.5
+  locomotion: 2
+  walkAnimationSpeed: 1
+  runForwardClip: {fileID: 0}
+  runForwardRightClip: {fileID: 0}
+  runRightClip: {fileID: 0}
+  runBackwardRightClip: {fileID: 0}
+  runBackwardClip: {fileID: 0}
+  runBackwardLeftClip: {fileID: 0}
+  runLeftClip: {fileID: 0}
+  runForwardLeftClip: {fileID: 0}
+  stagger:
+    clip: {fileID: 0}
+    speed: 1
+  death:
+    clip: {fileID: 0}
+    speed: 1
+  abilityAnimationReplacements: []
+  lobby:
+    clip: {fileID: 0}
+    speed: 0.8
+  weapon: {fileID: 0}
+  holsteredWeapon: {fileID: 0}
+  customMappings: []

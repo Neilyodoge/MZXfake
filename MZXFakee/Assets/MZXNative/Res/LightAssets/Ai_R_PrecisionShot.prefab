@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: Ai_R_PrecisionShot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -112775643, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  startEffectNoStop: {fileID: 0}
+  startEffect: {fileID: 0}
+  endEffect: {fileID: 0}
+  budgetCost: 0
+  channel:
+    chargeAnim: {fileID: 11400000, guid: 8564939be3c95fceac14dd5d8e8d0c23, type: 2}
+    chargeEffect: {fileID: 0}
+    chargeFullAnim: {fileID: 0}
+    chargeFullEffect: {fileID: 0}
+    castAnim: {fileID: 11400000, guid: d49c3480a4975647ab2ba2c63992aac4, type: 2}
+    castEffect: {fileID: 0}
+    completeAnim: {fileID: 0}
+    completeEffect: {fileID: 0}
+    cancelAnim: {fileID: 0}
+    cancelEffect: {fileID: 0}
+    chargeFullDuration: 1
+    completeDuration: 5.5
+    castDazeDuration: 0.1
+    completeDazeDuration: 0
+    selfValidator:
+      isMovementAbility: 0
+      allowWhileDashing: 0
+      allowWhileDodging: 1
+      allowWhileDisabled: 0
+    targetValidator:
+      targets: 6
+    castMethod:
+      type: 2
+      _angle: 0
+      _length: 0
+      _width: 2.5
+      _range: 0
+      _radius: 0
+      _isClamping: 0
+    angleSpeedLimit: 130
+    setFillAmount: 1
+    showOnScreenTimer: 0
+    completeWhenCast: 1
+    showCastIndicator: 1
+    canMove: 0
+    selfSlowAmount: 0
+    canCancel: 0
+    rotateForwardWhenCharging: 1
+    rotateForwardWhenCast: 1
+    rotateForwardWhenComplete: 0
+    rotateForwardOverrideRoationTime: 0.25
+    castOnButtonRelease: 1
+  lengthMin: 5
+  lengthMax: 16
+  cooldownRefundRatioOnCancel: 0.7
+  fullGraceThreshold: 0.95
+  cameraOffsetMultiplier: 0.5
+  cameraZoomIndex: 0
+  cameraRevertDelay: 0.1
+  cameraRevertTime: 0.5
+  doUnstoppable: 0
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 3580717831
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

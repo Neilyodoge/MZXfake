@@ -1,0 +1,276 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: matPrimusStartSkyBox
+  m_Shader: {fileID: 4800000, guid: 9e52e1551f80575fb091590029b8d65c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  - _FLIPBOOKBLENDING_OFF
+  - _KEYWORD0_ON
+  - _REFRECTIONCASECONDMODE_ON
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 1000
+  stringTagMap:
+    RenderType: Background
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CloudsRamp:
+        m_Texture: {fileID: 2800000, guid: ce1c18f1056a5b068cff9e51f6056f3b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CloudsTexture:
+        m_Texture: {fileID: 8900000, guid: 64c8252e10b3535895ff410534c35870, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DarkCloudsTexture:
+        m_Texture: {fileID: 8900000, guid: 8c3ce4b525455f0789f9273d834db803, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _StarsTexture:
+        m_Texture: {fileID: 8900000, guid: 136f7be9bffd5b508271da6674f5ab52, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Vector1_01254a41763b429cb33b364bf1814cf9: 0
+    - _554: 9.86
+    - _A1: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendOp: 0
+    - _BumpScale: 1
+    - _CameraFadingEnabled: 0
+    - _CameraFarFadeDistance: 2
+    - _CameraNearFadeDistance: 1
+    - _ChomaticAberration: 0
+    - _CloudOpacityExp: 2
+    - _CloudsEmissionPower: 1.42
+    - _CloudsOpacityExp: 0.62
+    - _CloudsOpacityPower: 1.45
+    - _CloudsRampOffsetExp: 0.2
+    - _CloudsRampOffsetExp2: 0.53
+    - _CloudsRampOffsetMultiply: 1
+    - _CloudsRampTilingMultiply: 1
+    - _CloudsRotationSpeed: -0.01
+    - _ColorMode: 0
+    - _CometsDistortionAmount: 1
+    - _CometsRotationSpeed: -0.1
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DARKCLOUDSENABLED: 0
+    - _DarkCloudsEdgesGlowClamp: 4
+    - _DarkCloudsEdgesGlowExp: 1
+    - _DarkCloudsEdgesGlowGB: 0
+    - _DarkCloudsEdgesGlowPower: 2
+    - _DarkCloudsEdgesGlowStyle: 0
+    - _DarkCloudsEnabled: 0
+    - _DarkCloudsLighten: 1.25
+    - _DarkCloudsRotationSpeed: -0.04
+    - _DarkCloudsThicker: 0.75
+    - _DetailNormalMapScale: 1
+    - _DistortionAmount: 0.5
+    - _DistortionBlend: 0.5
+    - _DistortionEnabled: 0
+    - _DistortionExp: 1
+    - _DistortionExp2: 1
+    - _DistortionStrength: 1
+    - _DistortionStrengthScaled: 0.1
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _Eta: -0.1
+    - _EtaAAEdgesFix: 0
+    - _EtaEdgesFix: 0
+    - _EtaFresnelExp: 3
+    - _EtaFresnelExp2: 1
+    - _Exp: 4
+    - _FinalPower: 1
+    - _FixMaybe: 0
+    - _FlipbookBlending: 0
+    - _FlipbookMode: 0
+    - _Float0: -1
+    - _Float0df: 0.5
+    - _Float1: 1
+    - _Float12: 0.54
+    - _Float13: 20
+    - _Float14: 2
+    - _Float15: 6
+    - _Float2: 8
+    - _Float28: 10
+    - _Float29: -0.25
+    - _Float3: 1
+    - _Float30: 6
+    - _Float33: 6
+    - _Float34: 0.5
+    - _Float35: 6
+    - _Float36: 20
+    - _Float37: 0.75
+    - _Float4: -0.75
+    - _Float5: 0.5
+    - _Float6: 1
+    - _Float7: -0.5
+    - _Float8: 1
+    - _Float9: 2
+    - _FresnelGlowExp: 4
+    - _FresnelGlowExp2: 2
+    - _FresnelGlowPower: 2
+    - _FresnelMaskExp: 4
+    - _FresnelMaskExp2: 4
+    - _FresnelModeAddOrMultiply: 0
+    - _GalaxyRotationSpeed: 0
+    - _GalaxyTilingU: 1
+    - _GalaxyTilingV: 1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _IOR: 1.5
+    - _Keyword0: 1
+    - _MZXCloudsBound: 1
+    - _MZXDarkCloudsBound: 1
+    - _MZXNormalBound: 0
+    - _MZXTime: 0
+    - _MZXTimeOverride: 0
+    - _Metallic: 0
+    - _Mode: 0
+    - _NormalAmount: 0
+    - _NormalSpherize: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.02
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RIMENABLED: 0
+    - _RIMNOISECAENABLED: 0
+    - _RefractionCA: 0
+    - _RefractionExp: 1
+    - _RefractionExp2: 1
+    - _RefractionIOR: 1.5
+    - _RefrectionCASecondMode: 1
+    - _RimAddOrMultiply: 1
+    - _RimEmissionPower: 2
+    - _RimEnabled: 1
+    - _RimExp: 4
+    - _RimExp2: 2
+    - _RimNoiseAmount: 0.75
+    - _RimNoiseCAAmount: 0.05
+    - _RimNoiseCAEnabled: 1
+    - _RimNoiseCARimMaskExp: 4
+    - _RimNoiseCAU: 1
+    - _RimNoiseCAV: 0
+    - _RimNoiseDistortionAmount: 0.5
+    - _RimNoiseDistortionScaleU: 2
+    - _RimNoiseDistortionScaleV: 4
+    - _RimNoiseDistortionScrollSpeed: 0.05
+    - _RimNoiseDistortionTilingU: 2
+    - _RimNoiseDistortionTilingV: 4
+    - _RimNoiseNormalSpherize: 0
+    - _RimNoiseRefraction: 0
+    - _RimNoiseScrollSpeed: 0.05
+    - _RimNoiseSpherize: 0
+    - _RimNoiseTiling: 0.1
+    - _RimNoiseTilingU: 0.1
+    - _RimNoiseTilingV: 1
+    - _RimNoiseToRefraction: 0
+    - _RimNoiseTwistAmount: 0.25
+    - _RimRampOffsetExp2: 1
+    - _RotationClouds: 0
+    - _RotationDarkClouds: 0
+    - _RotationStars: -2.36
+    - _Scale: 1
+    - _SmoothnessTextureChannel: 0
+    - _SoftParticlesEnabled: 0
+    - _SoftParticlesFarFadeDistance: 1
+    - _SoftParticlesNearFadeDistance: 0
+    - _SpecularHighlights: 1
+    - _SphericalDistortionAmount: 0
+    - _SphericalDistortionExp: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _StarsEmissionPower: 11.18
+    - _StarsExp: 1.6
+    - _StarsExpNegate: 0
+    - _StarsHueShift: 0
+    - _StarsRotationSpeed: -0.01
+    - _SunDistortionPower: -0.25
+    - _SunDistortionScrollSpeed: -0.75
+    - _SunDistortionTilingU: 3
+    - _SunDistortionTilingV: 0.1
+    - _SunEnabled: 0
+    - _SunIOR: 0.5
+    - _SunOpacityPower: 1
+    - _SunPower: 7.5
+    - _SunRampEnabled: 0
+    - _SunRampOffsetExp2: 1
+    - _SunRefractionExp: 1
+    - _SunRefractionExp2: 1
+    - _SunRefractionIOR: 0.5
+    - _SunScale: 1
+    - _Surface: 0
+    - _TestIOR: 0.5
+    - _TestPower: 7.5
+    - _ToggleSwitch0: 0
+    - _UVSec: 0
+    - _ZWrite: 1
+    - __dirty: 0
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+    - _CameraFadeParams: {r: 0, g: 0, b: 0, a: 0}
+    - _CloudsRampColorTint: {r: 0.2905661, g: 0.2905661, b: 0.2905661, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FresnelGlowColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimEmissionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _RimNoiseSpherizeCenter: {r: 0, g: 0, b: 0, a: 0}
+    - _RimNoiseSpherizePosition: {r: 0, g: 0, b: 0, a: 0}
+    - _RotationAxis: {r: 4.2, g: 1, b: 1, a: 0}
+    - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+    - _StarsColorTint: {r: 0.4339623, g: 0.4339623, b: 0.4339623, a: 1}
+    - _SunColor: {r: 1, g: 0, b: 0, a: 1}
+    - _SunLocalPosition: {r: 0, g: 0, b: 0, a: 0}
+    - _SunRampColorTint: {r: 1, g: 1, b: 1, a: 1}
+    - _TestColor: {r: 1, g: 0, b: 0, a: 1}
+    - _Vector0: {r: 2, g: 4, b: 0, a: 0}
+    - _Vector2: {r: 0, g: 0, b: 0, a: 0}
+    - _Vector4: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

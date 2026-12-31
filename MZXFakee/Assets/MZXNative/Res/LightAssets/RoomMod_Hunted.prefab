@@ -1,0 +1,213 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: RoomMod_Hunted
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 559670428, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  isMain: 1
+  mainColor: {r: 0.5299465, g: 0.5650856, b: 0.81886786, a: 1}
+  mapSprite: {fileID: 0}
+  mapSpriteScale: 1
+  visibilityOnWorld: 2
+  hiddenOnVisitedNode: 0
+  roomOverride:
+  removeModifierWhenOverrideOverwritten: 1
+  excludeFromPool: 0
+  spawnType: 0
+  chance: -1
+  difficultyScaling: 0
+  allowedZones: []
+  zoneIndexRange: {x: 0, y: 2147483647}
+  spawnOncePerLoop: 0
+  disallowOtherModifiers: 0
+  modifiesRewards: 0
+  fxLoop: {fileID: 0}
+  disableOtherEnvParticles: 1
+  enableInnerDecorations: 1
+  innerDecorations:
+    decoDensity: 0.015
+    decorations:
+    - {fileID: 0}
+    decoPositionRandomMag: 1.5
+    uniformScale: 0
+    decoScaleMin: {x: 0.8, y: 0.8, z: 0.8}
+    decoScaleMax: {x: 1.2, y: 1.2, z: 1.2}
+    decoRotationMin: {x: 0, y: 0, z: 0}
+    decoRotationMax: {x: 0, y: 360, z: 0}
+  enableOuterDecorations: 1
+  outerDecorations:
+    decoDensity: 0.1
+    decorations:
+    - {fileID: 0}
+    decoPositionRandomMag: 1.5
+    uniformScale: 0
+    decoScaleMin: {x: 0.8, y: 0.8, z: 0.8}
+    decoScaleMax: {x: 1.2, y: 1.2, z: 1.2}
+    decoRotationMin: {x: 0, y: 0, z: 0}
+    decoRotationMax: {x: 0, y: 360, z: 0}
+  addedMirageChance:
+    formula: Clamp01(0.1*(x-3))
+  addedHunterChance:
+    formula: Clamp01(0.2+0.125*x)
+  spawnedPopMultiplier:
+    formula: Clamp(1+0.075*x, 1, 2)
+  hunterDamageAmp:
+    formula: Clamp(0.2+0.06*x, 0, 2.5)
+  hunterHealthAmp:
+    formula: Clamp(0.2+0.035*x, 0, 2)
+  hunterSizeMultiplier:
+    formula: Clamp(1+0.065*x, 1, 1.35)
+  smartMonsterRatio:
+    formula: Clamp(0.1*(x-1), 0, 0.6)
+  enableArtillery: 1
+  endWhenRiftOpen: 1
+  initDelay: {x: 5, y: 7}
+  intervalMinByHuntLevel:
+    formula: Clamp(6-x, 2, 6)
+  intervalMaxByHuntLevel:
+    formula: 'Clamp(11-x*1, 7, 10) '
+  intervalMultiplierByNormalizedHealth:
+    formula: 1.25-0.5*x
+  bigArtilleryRandomMag: 4
+  bigArtilleryChanceByHuntLevel:
+    formula: Clamp01((x-2)*0.3)
+  bigArtilleryChanceMultiplierByArea:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 200
+      value: 0
+      inSlope: 0.00046788296
+      outSlope: 0.00046788296
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.31428573
+    - serializedVersion: 3
+      time: 444
+      value: 0.5264282
+      inSlope: 0.0059121987
+      outSlope: 0.0059121987
+      weightedMode: 0
+      inWeight: 0.1619048
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 536
+      value: 0.9
+      inSlope: 0.002564103
+      outSlope: 0.002564103
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 600
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  smallArtilleryCount: {x: 7, y: 9}
+  smallArtilleryCountMultiplierByHuntLevel:
+    formula: Clamp(0.666+0.222*x, 0, 2)
+  smallArtilleryInterval: {x: 0.05, y: 0.05}
+  smallArtilleryRandomMag: 7
+  smallArtilleryCountMultiplierByArea:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 100
+      value: 0.25
+      inSlope: 0.0047425237
+      outSlope: 0.0047425237
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.11554622
+    - serializedVersion: 3
+      time: 258.6667
+      value: 0.67389256
+      inSlope: 0.0013636363
+      outSlope: 0.0013636363
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 650
+      value: 1
+      inSlope: 0.0006254116
+      outSlope: 0.0006254116
+      weightedMode: 0
+      inWeight: 0.2340971
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  artilleryStrengthByPlayers:
+    formula: 0.8+0.2*x
+  artilleryStrengthByHuntLevel:
+    formula: Clamp(0.9+0.1*x, 1, 5)
+  artillerySpeedMultiplierByHuntLevel:
+    formula: Clamp(0.9+0.09*x, 1, 1.4)
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 2698512536
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

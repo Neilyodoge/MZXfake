@@ -1,0 +1,658 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: Ai_Mon_Despair_BossAzurak_StompGlobal
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1349210547, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  startEffectNoStop: {fileID: 0}
+  startEffect: {fileID: 0}
+  endEffect: {fileID: 0}
+  budgetCost: 0
+  range: {fileID: 0}
+  arcTelegraphTemplate: {fileID: 0}
+  waves:
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 8
+    - baseAngle: 0
+      arc: 360
+      innerRad: 10
+      outerRad: 14
+    - baseAngle: 0
+      arc: 360
+      innerRad: 16
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 0
+      arc: 360
+      innerRad: 12
+      outerRad: 17
+    - baseAngle: 0
+      arc: 360
+      innerRad: 29
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 8
+      outerRad: 12
+    - baseAngle: 0
+      arc: 360
+      innerRad: 14
+      outerRad: 18
+    - baseAngle: 0
+      arc: 360
+      innerRad: 20
+      outerRad: 24
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 6
+    - baseAngle: 0
+      arc: 360
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 0
+      arc: 360
+      innerRad: 15
+      outerRad: 18
+    - baseAngle: 0
+      arc: 360
+      innerRad: 21
+      outerRad: 24
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 8
+    - baseAngle: 45
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 135
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 225
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 315
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 8
+    - baseAngle: 0
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 90
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 180
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+    - baseAngle: 270
+      arc: 45
+      innerRad: 8
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 14
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 6
+    - baseAngle: 0
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 60
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 120
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 180
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 240
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 300
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 30
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 90
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 150
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 210
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 270
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 330
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 0
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 60
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 120
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 180
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 240
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 300
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 0
+      arc: 360
+      innerRad: 18
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 6
+    - baseAngle: 20
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 80
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 140
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 200
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 260
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 320
+      arc: 30
+      innerRad: 6
+      outerRad: 9
+    - baseAngle: 50
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 110
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 170
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 230
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 290
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 350
+      arc: 30
+      innerRad: 9
+      outerRad: 12
+    - baseAngle: 20
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 80
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 140
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 200
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 260
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 320
+      arc: 30
+      innerRad: 12
+      outerRad: 18
+    - baseAngle: 0
+      arc: 360
+      innerRad: 18
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 8
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 4
+    - baseAngle: 0
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+    - baseAngle: 120
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+    - baseAngle: 240
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 4
+    - baseAngle: 60
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+    - baseAngle: 180
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+    - baseAngle: 300
+      arc: 100
+      innerRad: 4
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 4
+    - baseAngle: 0
+      arc: 40
+      innerRad: 4
+      outerRad: 6
+    - baseAngle: 60
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 120
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 180
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 240
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 300
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 10
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 70
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 130
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 190
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 250
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 310
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 20
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 80
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 140
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 200
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 260
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 320
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 30
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 90
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 150
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 210
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 270
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 330
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 40
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 100
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 160
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 220
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 280
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 340
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 0
+      arc: 360
+      innerRad: 20
+      outerRad: 23
+  - patterns:
+    - baseAngle: 0
+      arc: 360
+      innerRad: 0
+      outerRad: 4
+    - baseAngle: 45
+      arc: 40
+      innerRad: 4
+      outerRad: 6
+    - baseAngle: 105
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 165
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 225
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 285
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 345
+      arc: 40
+      innerRad: 4
+      outerRad: 7
+    - baseAngle: 55
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 115
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 175
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 235
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 295
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 355
+      arc: 40
+      innerRad: 7
+      outerRad: 10
+    - baseAngle: 65
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 125
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 185
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 245
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 305
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 5
+      arc: 40
+      innerRad: 10
+      outerRad: 13
+    - baseAngle: 75
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 135
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 195
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 255
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 315
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 15
+      arc: 40
+      innerRad: 13
+      outerRad: 17
+    - baseAngle: 85
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 145
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 205
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 265
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 325
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 25
+      arc: 40
+      innerRad: 17
+      outerRad: 20
+    - baseAngle: 0
+      arc: 360
+      innerRad: 20
+      outerRad: 23
+  fxStompGroundPrepare: {fileID: 0}
+  fxStompGroundCast: {fileID: 0}
+  fxTelegraph: {fileID: 0}
+  fxExplode: {fileID: 0}
+  fxChunk: {fileID: 0}
+  chunkDistance: 2
+  hitDamage:
+    leveling: 0
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0
+    apFactor: 2
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  fxHit: {fileID: 0}
+  telegraphTime: 1.2
+  perWavePostDelay: 0.45
+  waveCount: 6
+  waveCountMagnitude: 2
+  postDelay: 2
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 1733129594
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

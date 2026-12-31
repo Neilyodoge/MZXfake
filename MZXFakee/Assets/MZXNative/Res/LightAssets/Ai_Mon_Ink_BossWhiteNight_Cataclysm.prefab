@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  m_Layer: 0
+  m_Name: Ai_Mon_Ink_BossWhiteNight_Cataclysm
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 324575527, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  startEffectNoStop: {fileID: 0}
+  startEffect: {fileID: 0}
+  endEffect: {fileID: 0}
+  budgetCost: 0
+  startDelay: 0.5
+  startTeleportDuration: 0.5
+  startDaze: 1
+  postDelay: 1
+  fxTeleportStart: {fileID: 0}
+  fxTeleportEnd: {fileID: 0}
+  cCastDelay: 3.5
+  cInterval: 1
+  cPostDelay: 1.5
+  cWaveCount: 4
+  globalSafeZoneRange: {x: 17, y: 25}
+  heroSafeZoneDeviation: 12
+  safeZoneRadius: 4
+  safeZoneReduceRatio: 0.15
+  safeZoneBaseCount: 8
+  cCastClip: {fileID: 11400000, guid: 7e657f71804e5a1484839bc8d1429fd6, type: 2}
+  cStartClip: {fileID: 11400000, guid: bbe84df42bf557b78b89c129c8f94605, type: 2}
+  cEndClip: {fileID: 11400000, guid: c8634cacd6d258b8bc0f1a9a4acc93ae, type: 2}
+  cFxStart: {fileID: 0}
+  cFxCharging: {fileID: 0}
+  cFxTelegraph: {fileID: 0}
+  cFxEnd: {fileID: 0}
+  eStartDelay: 2
+  eCastDelay: 2.5
+  eDuration: 14
+  ePostDelay: 1
+  eFxStart: {fileID: 0}
+  eFxCharging: {fileID: 0}
+  eFxChargeEnd: {fileID: 0}
+  eFxEnd: {fileID: 0}
+  eStartClip: {fileID: 11400000, guid: f863eed199a75ed48193374ecccd6ece, type: 2}
+  eCastClip: {fileID: 11400000, guid: 5d36d5b4f8eb544da151291e4cb5574e, type: 2}
+  eLoopClip: {fileID: 11400000, guid: bb3b1257d3a25e28b96d599634103bba, type: 2}
+  eEndClip: {fileID: 11400000, guid: 3dd2631e215c561c8aec72822c4e3f97, type: 2}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 2047744235
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

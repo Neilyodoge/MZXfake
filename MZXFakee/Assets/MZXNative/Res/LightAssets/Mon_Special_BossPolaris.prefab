@@ -1,0 +1,546 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 136044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  m_Layer: 0
+  m_Name: Mon_Special_BossPolaris
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 159771249, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  type: 3
+  chaseRandomness: 0.5
+  chasePredictiveness: 0.5
+  <populationCost>k__BackingField: 1
+  abilityPools: []
+  isHiddenBoss: 0
+  playBossKillFeedback: 1
+  monsterFormModel: {fileID: 114633296557590524, guid: 2d797c14697f5d5fb6849d599eaba0cc, type: 2}
+  adaptiveDamageMaxHp: 0.04
+  adaptiveDamageCurrentHealth: 0.08
+  adaptiveDamageCurrentShield: 0.2
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1612866112, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  disableAI: 0
+  excludeFromAutoTargeting: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1319329969, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  attackAbilityPreset:
+    guid: af1bff27c0cf987409643f583c6e71ba
+    typeName: At_Mon_Special_BossPolaris_Holy_Atk
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_Atk, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  abilityPreset:
+  - guid: bb79b9d6da2ef0346a4bb81c98d9f27f
+    typeName: At_Mon_Special_BossPolaris_Holy_CounterSpell
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_CounterSpell, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: fd4b05cdb9c5f1d4da00d28d3bf6df90
+    typeName: At_Mon_Special_BossPolaris_Holy_Dash
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_Dash, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: c5c52950d3366a64fbabf17311d49374
+    typeName: At_Mon_Special_BossPolaris_Holy_GoldenSpear
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_GoldenSpear, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: e22ed14dbc484c74ba0df9b90f4ab51f
+    typeName: At_Mon_Special_BossPolaris_Holy_RainFire
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_RainFire, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: fc6690fd73419fb4dbfe41b809f4b3b9
+    typeName: At_Mon_Special_BossPolaris_Holy_SelfCleanse
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_SelfCleanse, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: a90e64fb71555f047ba0a10277ebbe0c
+    typeName: At_Mon_Special_BossPolaris_Holy_Purgatory
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_Purgatory, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: b1fd3baad5ed96548933dc29847de54a
+    typeName: At_Mon_Special_BossPolaris_Holy_ScatterFire
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_ScatterFire, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 7f54c1d7d5eed22438628ad91d5cf6f9
+    typeName: At_Mon_Special_BossPolaris_Holy_ShortInvul
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_ShortInvul, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: eea9e4e6cbbbe5049a6c5ca50d42ec9e
+    typeName: At_Mon_Special_BossPolaris_Holy_Summon
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Holy_Summon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 2886b17dc2de8604c96916c000578ce7
+    typeName: At_Mon_Special_BossPolaris_Monster_CircularSwipe
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_CircularSwipe, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 55562c21aa5ae7940b96eddc13a13c58
+    typeName: At_Mon_Special_BossPolaris_Monster_Dash
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_Dash, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 37c67fb69428ac548b90bb0c1e04bad8
+    typeName: At_Mon_Special_BossPolaris_Monster_JumpStomp
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_JumpStomp, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: f64b9d6ce26717c4dabd4021fa7467ae
+    typeName: At_Mon_Special_BossPolaris_Monster_Smite
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_Smite, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 6b75677470751dc43adc3180086fc8c6
+    typeName: At_Mon_Special_BossPolaris_Monster_PizzaLightning
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_PizzaLightning, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 17663dd97d2ba5d47ba8e7178e025f0c
+    typeName: At_Mon_Special_BossPolaris_Monster_Dash
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_Dash, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: e98a58edfcd105f4da374b792cc49a7b
+    typeName: At_Mon_Special_BossPolaris_Monster_Scream
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_Scream, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 2110ba2cf451f1c4b8d8ffb8a053364d
+    typeName: At_Mon_Special_BossPolaris_Monster_CursedDive
+    typeAssemblyQualifiedName: At_Mon_Special_BossPolaris_Monster_CursedDive, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 117121261, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _level: 0
+  manaTypeKey:
+  baseStats:
+    attackDamage: 44
+    abilityPower: 44
+    maxHealth: 18000
+    maxMana: 0
+    healthRegen: 0
+    manaRegen: 0
+    critAmp: 1
+    critChance: 0
+    abilityHaste: 0
+    tenacity: 0
+    fireEffectAmp: 0
+    coldEffectAmp: 0
+    lightEffectAmp: 0
+    darkEffectAmp: 0
+    armor: 0
+  scalingStats:
+    attackDamageFlat: 0
+    attackDamagePercentage: 0
+    abilityPowerFlat: 0
+    abilityPowerPercentage: 0
+    maxHealthFlat: 0
+    maxHealthPercentage: 0
+    maxManaFlat: 0
+    maxManaPercentage: 0
+    healthRegenFlat: 0
+    healthRegenPercentage: 0
+    manaRegenFlat: 0
+    manaRegenPercentage: 0
+    attackSpeedPercentage: 0
+    critAmpFlat: 0
+    critAmpPercentage: 0
+    critChanceFlat: 0
+    critChancePercentage: 0
+    abilityHasteFlat: 0
+    abilityHastePercentage: 0
+    tenacityFlat: 0
+    tenacityPercentage: 0
+    attackRangeFlat: 0
+    attackRangePercentage: 0
+    movementSpeedPercentage: 0
+    fireEffectAmpFlat: 0
+    coldEffectAmpFlat: 0
+    lightEffectAmpFlat: 0
+    darkEffectAmpFlat: 0
+    armorFlat: 0
+    armorPercentage: 0
+    everyFourAttackStartIndexFlat: 0
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -945240451, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1904762587, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _outerRadius: 0.7
+  _innerRadius: 0.5
+  _freeMovement: 0
+  obstacleAvoidance: 1
+  baseAgentSpeed: 5
+  rotationSmoothTime: 0.1
+  normalizedAcceleration: 1
+  rotateSpeed: 720
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1535165061, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  spawnDuration: 5.5
+  invulnerableWhileSpawning: 1
+  dazeAfterSpawnDuration: 2
+  doPositionOffset: 1
+  spawnXOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 8
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  doScaling: 0
+  useSeparateAxis: 0
+  spawnXScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnAnim: {fileID: 11400000, guid: a249b567fc9a51fbbbd716508069ada7, type: 2}
+  delayLoopEffectTilSpawned: 0
+  spawnEffect: {fileID: 0}
+  delaySpawnEffectUntilSpawned: 0
+  spawnEffectOnGround: {fileID: 0}
+  delaySpawnEffectOnGroundTilSpawned: 0
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1636099571, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  voiceStart: {fileID: 0}
+  voiceIdle: {fileID: 0}
+  voiceIdleInterval: {x: 5, y: 10}
+  voiceDeath: {fileID: 0}
+  conversationStart: {fileID: 0}
+  conversationClick: {fileID: 0}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -9114802, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!136 &136044625135789424
+CapsuleCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  m_Radius: 0.29
+  m_Height: 1.96
+  m_Direction: 1
+  m_Center: {x: 0, y: 0.89, z: 0}
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 3990402357
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1754650942, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  disableHighlight: 0

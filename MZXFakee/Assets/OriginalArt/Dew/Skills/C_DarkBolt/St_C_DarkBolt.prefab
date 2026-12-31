@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  m_Layer: 0
+  m_Name: St_C_DarkBolt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!1 &1730242686860875
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4884547391421755}
+  - component: {fileID: 114099118695303065}
+  m_Layer: 0
+  m_Name: Shoot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4724804207875695
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 4884547391421755}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c71fed5d7a8f8b6e1320e2a0bd077704, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0.1
+  configs:
+  - triggerIcon: {fileID: 21300000, guid: cb0090f59248ba744addf4e099300b4f, type: 2}
+    isActive: 1
+    _manaCost: 0
+    _maxCharges: 1
+    startCharges: -1
+    _addedCharges: 1
+    _cooldownTime: 4.5
+    _minimumDelay: 0
+    spawnedInstanceRef:
+      guid: a1d76362f788a0448afa62858b5ee17e
+      typeName: Ai_C_DarkBolt
+      typeAssemblyQualifiedName: Ai_C_DarkBolt, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    lockCooldownUntilKilled: 0
+    lockCastUntilKilled: 0
+    setFillAmount: 1
+    destroyExistingEffect: 0
+    appliedStatusEffectRef: {fileID: 0}
+    startAnim: {fileID: 11400000, guid: 3f69c8fc762f80d4bb20c172240b6c04, type: 2}
+    endAnim: {fileID: 0}
+    castVoice: {fileID: 0}
+    effectOnCast: {fileID: 1730242686860875}
+    victim: 0
+    channel:
+      duration: 0.05
+      blockedActions: 15
+    postDelay: 0
+    selfValidator:
+      isMovementAbility: 0
+      allowWhileDashing: 0
+      allowWhileDodging: 1
+      allowWhileDisabled: 0
+    ignoreBlock: 0
+    ignoreAbilityLock: 0
+    faceForward: 1
+    overrideRotation: 1
+    overrideRotationDuration: 0.75
+    canReceiveCooldownReduction: 1
+    postponeBasicCommand: 1
+    moveTowardsCastDirection: 0
+    canConsumeCastBonus: 1
+    alwaysCastImmediately: 0
+    castByMoveDirectionByDefault: 0
+    castByMoveDirectionGamepad: 0
+    ignoreAimDirectionGamepad: 0
+    unstoppableWhileCasting: 0
+    targetValidator:
+      targets: 6
+    castMethod:
+      type: 2
+      _angle: 0
+      _length: 12
+      _width: 2
+      _range: 0
+      _radius: 0
+      _isClamping: 0
+    predictionSettings:
+      type: 0
+      useCustomParameters: 0
+      delay: 0
+      initSpeed: 0
+      targetSpeed: 0
+      acceleration: 0
+      frontDistance: 0
+  rarity: 0
+  type: 0
+  tags: 260
+  isLevelUpEnabled: 1
+  useCustomSkillHastePerLevel: 0
+  customSkillHastePerLevel: 10
+  startEffect: {fileID: 0}
+  endEffect: {fileID: 0}
+  excludeFromPool: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f7430131da3c985a87416c68458081a, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 1427696570
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0
+--- !u!4 &4884547391421755
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4724804207875695}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1730242686860875}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f22d08e6b0bed144c75128ae3447f421, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  type: 2
+  space: 0
+  rolloff: 0
+  clip: {fileID: 11400000, guid: 3aacb945750885f40bbc0f1743c1c24c, type: 2}
+  rawClip: {fileID: 0}
+  isLoop: 0
+  stopWhenEffectStop: 0
+  forceHighestPriority: 0
+  delay: 0
+  fadeInTime: 0
+  fadeOutTime: 0.1
+  volumeMultiplier: 1
+  pitchMultiplier: 1
+  playOnEnable: 0
+  ignoreTimescale: 0

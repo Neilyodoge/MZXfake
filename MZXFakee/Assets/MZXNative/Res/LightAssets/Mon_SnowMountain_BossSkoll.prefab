@@ -1,0 +1,615 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  - component: {fileID: 114884547391421755}
+  - component: {fileID: 114099118695303065}
+  - component: {fileID: 114243736805655561}
+  - component: {fileID: 114061268324235159}
+  - component: {fileID: 114587765826080250}
+  - component: {fileID: 114709867586078768}
+  - component: {fileID: 136044625135789424}
+  - component: {fileID: 114589667821646929}
+  - component: {fileID: 114372920208702427}
+  m_Layer: 0
+  m_Name: Mon_SnowMountain_BossSkoll
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1269389164, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  type: 3
+  chaseRandomness: 0.5
+  chasePredictiveness: 0.5
+  <populationCost>k__BackingField: 3
+  abilityPools:
+  - abilities:
+    - triggerPrefab:
+        guid: 8b4b70aaa022462439c7ad74bc6d6e94
+        typeName: At_Mon_SnowMountain_BossSkoll_Swipe
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Swipe, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 1
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: c6d599a7001efff49a61f401a06a72a2
+        typeName: At_Mon_SnowMountain_BossSkoll_AuraBlade
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraBlade, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 0.4
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: b413d2e0ac150014ab8648e767c1e51a
+        typeName: At_Mon_SnowMountain_BossSkoll_SummonSword
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_SummonSword, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 0.3
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: d9d3949e4e08da14386760cbe8c57138
+        typeName: At_Mon_SnowMountain_BossSkoll_DeathFromAbove
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_DeathFromAbove, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 1
+      healthConditionEnable: 1
+      normalizedHealthRange: {x: 0, y: 0.6666667}
+    - triggerPrefab:
+        guid: 967f499353a2f2b4cb949f1425873db0
+        typeName: At_Mon_SnowMountain_BossSkoll_Whirlwind
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Whirlwind, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 1
+      healthConditionEnable: 1
+      normalizedHealthRange: {x: 0, y: 0.3333334}
+    attackTriggerPrefab:
+      guid:
+      typeName:
+      typeAssemblyQualifiedName:
+      isMonoBehaviour: 0
+      isActor: 0
+  - abilities:
+    - triggerPrefab:
+        guid: 8b4b70aaa022462439c7ad74bc6d6e94
+        typeName: At_Mon_SnowMountain_BossSkoll_Swipe
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Swipe, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 1
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: 486503f40aa44564697cac5eef0285c9
+        typeName: At_Mon_SnowMountain_BossSkoll_AuraSlice
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraSlice, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 0.45
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: f092da607f6dda141b0c799021b36e73
+        typeName: At_Mon_SnowMountain_BossSkoll_SummonArrow
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_SummonArrow, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 0.35
+      healthConditionEnable: 0
+      normalizedHealthRange: {x: 0, y: 1}
+    - triggerPrefab:
+        guid: 9ed10b4810c61c0469cbb1ffde12ce3a
+        typeName: At_Mon_SnowMountain_BossSkoll_AuraExplosion
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraExplosion, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 0.4
+      healthConditionEnable: 1
+      normalizedHealthRange: {x: 0, y: 0.4444}
+    - triggerPrefab:
+        guid: eb1909106d3f8aa419377d3f52b21ab7
+        typeName: At_Mon_SnowMountain_BossSkoll_AuraBladeRain
+        typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraBladeRain, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 1
+        isActor: 1
+      chance: 1
+      healthConditionEnable: 1
+      normalizedHealthRange: {x: 0, y: 0.66667}
+    attackTriggerPrefab:
+      guid:
+      typeName:
+      typeAssemblyQualifiedName:
+      isMonoBehaviour: 0
+      isActor: 0
+  isHiddenBoss: 0
+  playBossKillFeedback: 1
+  allowSwipeTimeout: 0.8
+  cutSceneAnimationClip: {fileID: 11400000, guid: 5b4ada11bb6650e7b4bf489ae4dc00e6, type: 2}
+  cutSceneAnimationDelay: 1.55
+  cutSceneEffect: {fileID: 0}
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1612866112, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  disableAI: 0
+  excludeFromAutoTargeting: 0
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1319329969, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  attackAbilityPreset:
+    guid: d95d6cfbc1ae430498626bbd68379306
+    typeName: At_Mon_SnowMountain_BossSkoll_Atk
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Atk, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  abilityPreset:
+  - guid: 160b880102820624786e0deaced7d963
+    typeName: At_Mon_SnowMountain_BossSkoll_Capture
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Capture, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 967f499353a2f2b4cb949f1425873db0
+    typeName: At_Mon_SnowMountain_BossSkoll_Whirlwind
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Whirlwind, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: d9d3949e4e08da14386760cbe8c57138
+    typeName: At_Mon_SnowMountain_BossSkoll_DeathFromAbove
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_DeathFromAbove, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: b413d2e0ac150014ab8648e767c1e51a
+    typeName: At_Mon_SnowMountain_BossSkoll_SummonSword
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_SummonSword, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 8b4b70aaa022462439c7ad74bc6d6e94
+    typeName: At_Mon_SnowMountain_BossSkoll_Swipe
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_Swipe, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: c6d599a7001efff49a61f401a06a72a2
+    typeName: At_Mon_SnowMountain_BossSkoll_AuraBlade
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraBlade, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 486503f40aa44564697cac5eef0285c9
+    typeName: At_Mon_SnowMountain_BossSkoll_AuraSlice
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraSlice, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: f092da607f6dda141b0c799021b36e73
+    typeName: At_Mon_SnowMountain_BossSkoll_SummonArrow
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_SummonArrow, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: 9ed10b4810c61c0469cbb1ffde12ce3a
+    typeName: At_Mon_SnowMountain_BossSkoll_AuraExplosion
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraExplosion, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+  - guid: eb1909106d3f8aa419377d3f52b21ab7
+    typeName: At_Mon_SnowMountain_BossSkoll_AuraBladeRain
+    typeAssemblyQualifiedName: At_Mon_SnowMountain_BossSkoll_AuraBladeRain, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 1
+--- !u!114 &114884547391421755
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 117121261, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _level: 0
+  manaTypeKey:
+  baseStats:
+    attackDamage: 45
+    abilityPower: 45
+    maxHealth: 9200
+    maxMana: 100
+    healthRegen: 0
+    manaRegen: 0
+    critAmp: 1
+    critChance: 0
+    abilityHaste: 0
+    tenacity: 0
+    fireEffectAmp: 0
+    coldEffectAmp: 0
+    lightEffectAmp: 0
+    darkEffectAmp: 0
+    armor: 0
+  scalingStats:
+    attackDamageFlat: 0
+    attackDamagePercentage: 0
+    abilityPowerFlat: 0
+    abilityPowerPercentage: 0
+    maxHealthFlat: 0
+    maxHealthPercentage: 0
+    maxManaFlat: 0
+    maxManaPercentage: 0
+    healthRegenFlat: 0
+    healthRegenPercentage: 0
+    manaRegenFlat: 0
+    manaRegenPercentage: 0
+    attackSpeedPercentage: 0
+    critAmpFlat: 0
+    critAmpPercentage: 0
+    critChanceFlat: 0
+    critChancePercentage: 0
+    abilityHasteFlat: 0
+    abilityHastePercentage: 0
+    tenacityFlat: 0
+    tenacityPercentage: 0
+    attackRangeFlat: 0
+    attackRangePercentage: 0
+    movementSpeedPercentage: 0
+    fireEffectAmpFlat: 0
+    coldEffectAmpFlat: 0
+    lightEffectAmpFlat: 0
+    darkEffectAmpFlat: 0
+    armorFlat: 0
+    armorPercentage: 0
+    everyFourAttackStartIndexFlat: 0
+--- !u!114 &114099118695303065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -945240451, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!114 &114243736805655561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1904762587, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  _outerRadius: 0.85
+  _innerRadius: 0.6
+  _freeMovement: 0
+  obstacleAvoidance: 1
+  baseAgentSpeed: 4.4
+  rotationSmoothTime: 0.05
+  normalizedAcceleration: 4
+  rotateSpeed: 720
+--- !u!114 &114061268324235159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1535165061, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  spawnDuration: 1
+  invulnerableWhileSpawning: 1
+  dazeAfterSpawnDuration: 2
+  doPositionOffset: 1
+  spawnXOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0.5
+      value: 40
+      inSlope: -80
+      outSlope: -80
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: -79.037575
+      outSlope: -79.037575
+      weightedMode: 0
+      inWeight: 0.14166665
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZOffset:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  doScaling: 1
+  useSeparateAxis: 0
+  spawnXScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.5
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnYScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnZScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spawnAnim: {fileID: 11400000, guid: 65c8c5b676055fe6ba9928ed965b6da0, type: 2}
+  delayLoopEffectTilSpawned: 0
+  spawnEffect: {fileID: 0}
+  delaySpawnEffectUntilSpawned: 0
+  spawnEffectOnGround: {fileID: 0}
+  delaySpawnEffectOnGroundTilSpawned: 1
+--- !u!114 &114587765826080250
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1636099571, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  voiceStart: {fileID: 0}
+  voiceIdle: {fileID: 0}
+  voiceIdleInterval: {x: 5, y: 10}
+  voiceDeath: {fileID: 0}
+  conversationStart: {fileID: 0}
+  conversationClick: {fileID: 0}
+--- !u!114 &114709867586078768
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -9114802, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+--- !u!136 &136044625135789424
+CapsuleCollider:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  m_Radius: 0.53
+  m_Height: 3.43
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.76, z: 0}
+--- !u!114 &114589667821646929
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 1232606740
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0
+--- !u!114 &114372920208702427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1754650942, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  disableHighlight: 0

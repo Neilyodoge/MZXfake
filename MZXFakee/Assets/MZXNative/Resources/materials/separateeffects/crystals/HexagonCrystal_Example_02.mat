@@ -1,0 +1,154 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HexagonCrystal_Example_02
+  m_Shader: {fileID: 4800000, guid: c21535eb296059549f194b029d3f909e, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _EMISSION
+  - _PARALLAXENABLED_ON
+  - _PARALLAXNOISEENABLED_ON
+  - _RAMPENABLED_ON
+  - _VERTICALGRADIENTENABLED_ON
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlbedoTransparency:
+        m_Texture: {fileID: 2800000, guid: 3b37e01b41eb567c99f1617cc5659248, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _InnerRimMask:
+        m_Texture: {fileID: 2800000, guid: 1e9949d5a8a155c3b3ec0ebeae0046ae, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _InnerRimProfile:
+        m_Texture: {fileID: 2800000, guid: fdbd12f8908d5de5a4b477f057e83a48, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicSmoothness:
+        m_Texture: {fileID: 2800000, guid: 55d599143bc65bcca9896c8cff54918b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normal:
+        m_Texture: {fileID: 2800000, guid: e3524c74bbce51e180fbc44355ff85b4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxNoise:
+        m_Texture: {fileID: 2800000, guid: 6b2c462337725be5b20e2369313c28e3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Ramp:
+        m_Texture: {fileID: 2800000, guid: 3c0b665ba3d15db490f7b8e92ead6099, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowMain:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowNoise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowNormal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SnowRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _APPEARGRADIENTENABLED: 0
+    - _AppearGradientAbsSwitch: 1
+    - _AppearGradientExp: 4
+    - _AppearGradientFlipSwitch: 1
+    - _AppearGradientOffset: 1.25
+    - _AppearGradientPower: 1
+    - _AppearGradientRemapMax: 4
+    - _AppearVertexYOffset: 0
+    - _EmissionVSSwitch: 0
+    - _FinalPower: 30
+    - _Float0: 0.175
+    - _Float1: 4
+    - _Float2: 0.49
+    - _INNERRIMENABLED: 0
+    - _INNERRIMMASKFLIP: 0
+    - _INNERRIMPROFILEENABLED: 0
+    - _InnedRimExp: 4
+    - _InnedRimHackedExp: 4
+    - _InnerRimExp: 16
+    - _InnerRimHackNormals: 1
+    - _InnerRimMaskExp: 1
+    - _InnerRimMaskNegate: 0.15
+    - _InnerRimPower: 24
+    - _MaskExp: 4
+    - _MaskNegate: 0.75
+    - _Metallic: 1
+    - _PARALLAXNOISEENABLED: 1
+    - _ParallaxEnabled: 1
+    - _ParallaxNegate: 0
+    - _ParallaxNoiseDepth: 0.175
+    - _ParallaxNoiseNegate: 0.05
+    - _ParallaxNoisePower: 0.175
+    - _ParallaxNoiseScaleU: 4
+    - _ParallaxNoiseScaleV: 4
+    - _ParallaxPower: 0.175
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RAMPENABLED: 1
+    - _RampOffsetExp: 1
+    - _RampRemapMax: 0.175
+    - _RimEmissionNormal: 1
+    - _Smoothness: 1
+    - _SnowEmission: 0
+    - _SnowMode: 0
+    - _SnowNormalStrength: 0
+    - _SnowOpacity: 1
+    - _SnowRefraction: 0
+    - _SnowSmoothness: 0.5
+    - _SnowSpeed: 0.1
+    - _VERTICALGRADIENTENABLED: 1
+    - _VERTICALGRADIENTWORLDPOSITION: 0
+    - _VerticalGradientExp: 4
+    - _VerticalGradientFlipSwitch: 0
+    - _VerticalGradientOffset: 0.1515
+    - _VerticalGradientRemapMax: 3.49
+    - __dirty: 0
+    m_Colors:
+    - _AlbedoColorTint: {r: 1, g: 1, b: 1, a: 1}
+    - _FinalColor: {r: 1, g: 0, b: 0, a: 1}
+    - _InnerRimColor: {r: 1, g: 0, b: 0, a: 1}
+    - _RampColorTint: {r: 1, g: 1, b: 1, a: 1}
+    - _SnowTint: {r: 1, g: 1, b: 1, a: 1}
+    - _Vector0: {r: 1, g: 1, b: 1, a: 0}
+  m_BuildTextureStacks: []

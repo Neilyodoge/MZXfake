@@ -1,0 +1,177 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1709254077376921
+GameObject:
+  serializedVersion: 6
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Component:
+  - component: {fileID: 4730242686860875}
+  - component: {fileID: 114724804207875695}
+  - component: {fileID: 114618682377417806}
+  - component: {fileID: 114703437598541787}
+  m_Layer: 0
+  m_Name: Ai_R_DancingBlades
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4730242686860875
+Transform:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -0, z: -0}
+--- !u!114 &114724804207875695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1044293441, guid: 493764dbfdfc58b5b6eeef9e59c99b69, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  startEffectNoStop: {fileID: 0}
+  startEffect: {fileID: 0}
+  endEffect: {fileID: 0}
+  budgetCost: 0
+  hitEffect: {fileID: 0}
+  mainEffect: {fileID: 0}
+  range: {fileID: 0}
+  hittable:
+    targets: 6
+  duplicateCheck: -1
+  cooldownTime: 0.25
+  cancelIfCasterDead: 1
+  destroyWhenDone: 1
+  type: 0
+  dmgFactor:
+    leveling: 0
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 1
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  multiplyDamageByMaxHp: 0
+  procCoefficient: 1
+  origin: 1
+  isDamageOverTime: 1
+  forceMergeNumbers: 0
+  attackEffect: 0
+  attackEffectType: 2
+  useChannel: 0
+  destroyIfChannelCanceled: 0
+  channelData:
+    duration: 0.25
+    blockedActions: 15
+    uncancellableTime: 0
+    selfValidator:
+      isMovementAbility: 0
+      allowWhileDashing: 0
+      allowWhileDodging: 1
+      allowWhileDisabled: 0
+  knockupAmount: 0
+  applyElemental: 0
+  elementalChance: 1
+  elemental: 0
+  doKnockback: 0
+  useDirectionOfCast: 0
+  closeEnemyMultiplier: 1
+  closeEnemyDistanceThreshold: 4
+  knockbackSettings:
+    distance: 1.25
+    duration: 0.25
+    ignoreTenacity: 0
+  heroDamageMultiplier: 1
+  monsterDamageMultiplier: 1
+  affectedByAttackSpeed: 0
+  strengthMultiplier: 1
+  delay: 0.04
+  tickInterval: 0.5
+  ticks: 8
+  fxTelegraph: {fileID: 0}
+  fxLoop: {fileID: 0}
+  fxPerTick: {fileID: 0}
+  apDamage:
+    leveling: 1
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0
+    apFactor: 0.85
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  adDamage:
+    leveling: 1
+    scalingMultiplier: 1
+    baseValue: 0
+    adFactor: 0.85
+    apFactor: 0
+    lvlFactor: 0
+    armorFactor: 0
+    addedHpFactor: 0
+    critPercentageFactor: 0
+  attractSpeed: 5.5
+--- !u!114 &114618682377417806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1786772182, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  syncDirection: 0
+  syncMode: 0
+  syncInterval: 0
+  syncPosition: 1
+  syncRotation: 0
+  syncScale: 0
+  syncFixWarpDistance: 5
+  syncFixWarpAngle: 90
+  syncFixWarpScale: 2
+  syncFixSmoothTime: 0.1
+  extrapolateMaxTime: 0.15
+  velocityLifetime: 1
+--- !u!114 &114703437598541787
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1709254077376921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 860895539, guid: a4f5f600abe75b8b9b401625399c6f7c, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  sceneId: 0
+  _assetId: 1633627115
+  serverOnly: 0
+  visible: 0
+  hasSpawned: 0

@@ -1,0 +1,216 @@
+Shader "Shader Graphs/URP_Blend_TwoSides"{
+Properties{
+
+
+
+
+
+		_Cutoff ("Mask Clip Value", Float) = 0.5
+		_MainTex ("MainTex", 2D) = "white" {}
+		_Mask ("Mask", 2D) = "white" {}
+		_Noise ("Noise", 2D) = "white" {}
+		_SpeedMainTexUVNoiseZW ("Speed MainTex U/V + Noise Z/W", Vector) = (0,0,0,0)
+		_Emission ("Emission", Float) = 1
+		[ToggleUI] _UseFresnel ("Use Fresnel?", Float) = 0
+		[ToggleUI] _Usesmoothcorners ("Use smooth corners?", Float) = 0
+		_Fresnel ("Fresnel", Float) = 1
+		_FresnelEmission ("Fresnel Emission", Float) = 1
+		[ToggleUI] _SeparateFresnel ("SeparateFresnel", Float) = 0
+		_SeparateEmission ("Separate Emission", Float) = 2
+		_FresnelColor ("Fresnel Color", Vector) = (1,1,1,1)
+		_FrontFacesColor ("Front Faces Color", Vector) = (0,0.2313726,1,1)
+		_BackFacesColor ("Back Faces Color", Vector) = (0.1098039,0.4235294,1,1)
+		_BackFresnelColor ("Back Fresnel Color", Vector) = (1,1,1,1)
+		[ToggleUI] _UseBackFresnel ("Use Back Fresnel?", Float) = 1
+		_BackFresnel ("Back Fresnel", Float) = -4
+		_BackFresnelEmission ("Back Fresnel Emission", Float) = 1
+		[ToggleUI] _UseCustomData ("Use Custom Data?", Float) = 0
+		[ToggleUI] _Sideopacity ("Side opacity", Float) = 0
+		[HideInInspector] _QueueOffset ("_QueueOffset", Float) = 0
+		[HideInInspector] _QueueControl ("_QueueControl", Float) = -1
+		[HideInInspector] [NoScaleOffset] unity_Lightmaps ("unity_Lightmaps", 2DArray) = "" {}
+		[HideInInspector] [NoScaleOffset] unity_LightmapsInd ("unity_LightmapsInd", 2DArray) = "" {}
+		[HideInInspector] [NoScaleOffset] unity_ShadowMasks ("unity_ShadowMasks", 2DArray) = "" {}
+	
+        [MainTexture] _BaseMap("Base Map", 2D) = "white" {}
+        [MainColor] _BaseColor("Base Color", Color) = (1,1,1,1)
+        _BumpMap("Normal Map", 2D) = "bump" {}
+        [HDR] _EmissionColor("Color", Color) = (0,0,0)
+        _EmissionMap("Emission", 2D) = "white" {}
+        _SoftParticlesNearFadeDistance("Soft Particles Near Fade", Float) = 0.0
+        _SoftParticlesFarFadeDistance("Soft Particles Far Fade", Float) = 1.0
+        _CameraNearFadeDistance("Camera Near Fade", Float) = 1.0
+        _CameraFarFadeDistance("Camera Far Fade", Float) = 2.0
+        _DistortionBlend("Distortion Blend", Range(0.0, 1.0)) = 0.5
+        _DistortionStrength("Distortion Strength", Float) = 1.0
+        _Surface("__surface", Float) = 0.0
+        _Blend("__mode", Float) = 0.0
+        _Cull("__cull", Float) = 2.0
+        [ToggleUI] _AlphaClip("__clip", Float) = 0.0
+        [HideInInspector] _BlendOp("__blendop", Float) = 0.0
+        [HideInInspector] _SrcBlend("__src", Float) = 1.0
+        [HideInInspector] _DstBlend("__dst", Float) = 0.0
+        [HideInInspector] _SrcBlendAlpha("__srcA", Float) = 1.0
+        [HideInInspector] _DstBlendAlpha("__dstA", Float) = 0.0
+        [HideInInspector] _ZWrite("__zw", Float) = 1.0
+        [HideInInspector] _AlphaToMask("__alphaToMask", Float) = 0.0
+        _ColorMode("_ColorMode", Float) = 0.0
+        [HideInInspector] _BaseColorAddSubDiff("_ColorMode", Vector) = (0,0,0,0)
+        [ToggleOff] _FlipbookBlending("__flipbookblending", Float) = 0.0
+        [ToggleUI] _SoftParticlesEnabled("__softparticlesenabled", Float) = 0.0
+        [ToggleUI] _CameraFadingEnabled("__camerafadingenabled", Float) = 0.0
+        [ToggleUI] _DistortionEnabled("__distortionenabled", Float) = 0.0
+        [HideInInspector] _SoftParticleFadeParams("__softparticlefadeparams", Vector) = (0,0,0,0)
+        [HideInInspector] _CameraFadeParams("__camerafadeparams", Vector) = (0,0,0,0)
+        [HideInInspector] _DistortionStrengthScaled("Distortion Strength Scaled", Float) = 0.1
+        [HideInInspector] _FlipbookMode("flipbook", Float) = 0
+        [HideInInspector] _Mode("mode", Float) = 0
+        [HideInInspector] _Color("color", Color) = (1,1,1,1)
+
+_MZXHasUV2("Custom stream packing",Float)=0
+_MZXTwoMainBound("Original family compatibility",Float)=0
+_MZXUseCustom1("Original family compatibility",Float)=0
+_MZXDissolve("Dissolve threshold",Range(0,1))=0
+_MZXSecondMaskBound("Second mask bound",Float)=0
+_MZXMaskBound("Mask bound",Float)=0
+_MZXNoiseBound("Noise bound",Float)=0
+_MZXDistortionBound("Distortion bound",Float)=0
+_MZXMainTex("Recovered primary texture",2D)="white"{}
+_MZXMaskTex("Recovered opacity mask",2D)="white"{}
+_MZXNoiseTex("Recovered noise texture",2D)="white"{}
+_MZXFlowTex("Recovered flow texture",2D)="gray"{}
+_MZXColor("Recovered HDR tint",Color)=(1,1,1,1)
+_MZXEmission("Recovered emission",Float)=1
+_MZXMaskChannel("Recovered mask channel",Vector)=(1,0,0,0)
+_MZXUVSpeed("Recovered UV speeds",Vector)=(0,0,0,0)
+_MZXDistortionPower("Recovered distortion power",Float)=0
+_MZXSoftDistance("Recovered soft distance",Float)=0
+_MZXZTest("Depth test",Float)=4
+
+_MZXScreenDistortion("Screen distortion",Float)=0
+_MZXRamp("Recovered color ramp",2D)="white"{}
+_MZXRampEnabled("Color ramp enabled",Float)=0
+
+
+
+
+}
+// Reconstructed sampling and blending from original material fields. Original graph arithmetic is unavailable.
+SubShader {Tags {"RenderPipeline"="UniversalPipeline" "RenderType"="Transparent" "Queue"="Transparent"}
+Pass {Name "ForwardLit" Tags {"LightMode"="UniversalForward"}
+Blend [_SrcBlend] [_DstBlend]
+ZWrite [_ZWrite]
+Cull [_Cull]
+ZTest [_MZXZTest]
+HLSLPROGRAM
+#pragma vertex Vertex
+#pragma fragment Fragment
+#pragma multi_compile_fog
+#pragma multi_compile_instancing
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+TEXTURE2D(_MainTex);SAMPLER(sampler_MainTex);
+TEXTURE2D(_Mask);SAMPLER(sampler_Mask);
+TEXTURE2D(_Noise);SAMPLER(sampler_Noise);
+TEXTURE2D(_BaseMap);SAMPLER(sampler_BaseMap);
+TEXTURE2D(_BumpMap);SAMPLER(sampler_BumpMap);
+TEXTURE2D(_EmissionMap);SAMPLER(sampler_EmissionMap);
+TEXTURE2D(_MZXMainTex);SAMPLER(sampler_MZXMainTex);
+TEXTURE2D(_MZXMaskTex);SAMPLER(sampler_MZXMaskTex);
+TEXTURE2D(_MZXNoiseTex);SAMPLER(sampler_MZXNoiseTex);
+TEXTURE2D(_MZXFlowTex);SAMPLER(sampler_MZXFlowTex);
+TEXTURE2D(_MZXRamp);SAMPLER(sampler_MZXRamp);
+CBUFFER_START(UnityPerMaterial)
+float _Cutoff;
+float4 _MainTex_ST;
+float4 _Mask_ST;
+float4 _Noise_ST;
+float4 _SpeedMainTexUVNoiseZW;
+float _Emission;
+float _UseFresnel;
+float _Usesmoothcorners;
+float _Fresnel;
+float _FresnelEmission;
+float _SeparateFresnel;
+float _SeparateEmission;
+float4 _FresnelColor;
+float4 _FrontFacesColor;
+float4 _BackFacesColor;
+float4 _BackFresnelColor;
+float _UseBackFresnel;
+float _BackFresnel;
+float _BackFresnelEmission;
+float _UseCustomData;
+float _Sideopacity;
+float _QueueOffset;
+float _QueueControl;
+float4 _BaseMap_ST;
+float4 _BaseColor;
+float4 _BumpMap_ST;
+float4 _EmissionColor;
+float4 _EmissionMap_ST;
+float _SoftParticlesNearFadeDistance;
+float _SoftParticlesFarFadeDistance;
+float _CameraNearFadeDistance;
+float _CameraFarFadeDistance;
+float _DistortionBlend;
+float _DistortionStrength;
+float _Surface;
+float _Blend;
+float _Cull;
+float _AlphaClip;
+float _BlendOp;
+float _SrcBlend;
+float _DstBlend;
+float _SrcBlendAlpha;
+float _DstBlendAlpha;
+float _ZWrite;
+float _AlphaToMask;
+float _ColorMode;
+float4 _BaseColorAddSubDiff;
+float _FlipbookBlending;
+float _SoftParticlesEnabled;
+float _CameraFadingEnabled;
+float _DistortionEnabled;
+float4 _SoftParticleFadeParams;
+float4 _CameraFadeParams;
+float _DistortionStrengthScaled;
+float _FlipbookMode;
+float _Mode;
+float4 _Color;
+float _MZXHasUV2;
+float _MZXTwoMainBound;
+float _MZXUseCustom1;
+float _MZXDissolve;
+float _MZXSecondMaskBound;
+float _MZXMaskBound;
+float _MZXNoiseBound;
+float _MZXDistortionBound;
+float4 _MZXMainTex_ST;
+float4 _MZXMaskTex_ST;
+float4 _MZXNoiseTex_ST;
+float4 _MZXFlowTex_ST;
+float4 _MZXColor;
+float _MZXEmission;
+float4 _MZXMaskChannel;
+float4 _MZXUVSpeed;
+float _MZXDistortionPower;
+float _MZXSoftDistance;
+float _MZXZTest;
+float _MZXScreenDistortion;
+float4 _MZXRamp_ST;
+float _MZXRampEnabled;
+CBUFFER_END
+
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareOpaqueTexture.hlsl"
+struct Attributes {float4 positionOS:POSITION;float3 normalOS:NORMAL;float4 color:COLOR;float4 uv:TEXCOORD0;float4 uv1:TEXCOORD1;float4 uv2:TEXCOORD2;UNITY_VERTEX_INPUT_INSTANCE_ID};
+struct Varyings {float4 positionCS:SV_POSITION;float4 color:COLOR;float2 uv:TEXCOORD0;float4 screen:TEXCOORD1;float3 positionWS:TEXCOORD2;float4 custom:TEXCOORD3;float fog:TEXCOORD4;float4 custom2:TEXCOORD5;float3 normalWS:TEXCOORD6;UNITY_VERTEX_OUTPUT_STEREO};
+Varyings Vertex(Attributes i){Varyings o;UNITY_SETUP_INSTANCE_ID(i);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);o.positionWS=TransformObjectToWorld(i.positionOS.xyz);o.positionCS=TransformWorldToHClip(o.positionWS);o.screen=ComputeScreenPos(o.positionCS);o.uv=i.uv.xy;o.color=i.color;o.fog=ComputeFogFactor(o.positionCS.z);o.custom=lerp(float4(i.uv.zw,i.uv1.xy),i.uv1,step(.5,_MZXHasUV2));o.normalWS=TransformObjectToWorldNormal(i.normalOS);o.custom2=lerp(float4(i.uv1.zw,i.uv2.xy),i.uv2,step(.5,_MZXHasUV2));return o;}
+float FadeDepth(Varyings i,float distance){float2 uv=i.screen.xy/max(i.screen.w,.0001);float raw=SampleSceneDepth(uv);float depth=IsPerspectiveProjection()?LinearEyeDepth(raw,_ZBufferParams):LinearDepthToEyeDepth(raw);float particle=-TransformWorldToView(i.positionWS).z;return saturate((depth-particle)/max(distance,.001));}
+
+#include "Assets/MZX/Rendering/Shaders/OriginalTwoSidedParticle.hlsl"
+
+ENDHLSL
+}}
+}

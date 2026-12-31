@@ -1,0 +1,344 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: matSnowMountainIceOnlyGround
+  m_Shader: {fileID: 4800000, guid: 67c9989722725c59806b9e845a039b68, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - DEW_CAMERA_ROT
+  - DEW_EMISSIVE_1
+  - DEW_ENABLED_1
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2000
+  stringTagMap:
+    RenderType: Opaque
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Control:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L0MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L0Noise:
+        m_Texture: {fileID: 2800000, guid: e4b8192f946f569985063f68c0276631, type: 3}
+        m_Scale: {x: 3, y: 3}
+        m_Offset: {x: 0, y: 0}
+    - _L0Normal:
+        m_Texture: {fileID: 2800000, guid: 202bf22e95465f8990620199f2a76496, type: 3}
+        m_Scale: {x: 0.5, y: 0.5}
+        m_Offset: {x: 0, y: 0}
+    - _L1MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L1Noise:
+        m_Texture: {fileID: 2800000, guid: 558f9f31548f5857ac79291ca9c7b42c, type: 3}
+        m_Scale: {x: 4, y: 4}
+        m_Offset: {x: 1.94, y: 1}
+    - _L1Normal:
+        m_Texture: {fileID: 2800000, guid: 2f95bc4814745c36b82c32d580bf851b, type: 3}
+        m_Scale: {x: 0.5, y: 0.5}
+        m_Offset: {x: 0, y: 0}
+    - _L2MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L2Noise:
+        m_Texture: {fileID: 2800000, guid: bd0bab6a43235617b153a07281fe5317, type: 3}
+        m_Scale: {x: 4, y: 5}
+        m_Offset: {x: 0, y: 0}
+    - _L2Normal:
+        m_Texture: {fileID: 2800000, guid: cac3ce0ec17e56dc81d5d01a7c091e01, type: 3}
+        m_Scale: {x: 0.3, y: 0.3}
+        m_Offset: {x: 0, y: 0}
+    - _L3MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L3Noise:
+        m_Texture: {fileID: 2800000, guid: 5a48c80b4b5a52fe877034acb0d69978, type: 3}
+        m_Scale: {x: 3, y: 3}
+        m_Offset: {x: 0, y: 0}
+    - _L3Normal:
+        m_Texture: {fileID: 2800000, guid: 5169a2fdd20c5ff18bcb7e4fd23ad0db, type: 3}
+        m_Scale: {x: 0.1, y: 0.1}
+        m_Offset: {x: 0, y: 0}
+    - _L4MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L4Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L4Normal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L5MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L5Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L5Normal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L6MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L6Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L6Normal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L7MetallicSmoothnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L7Noise:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _L7Normal:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DitherFade: 1
+    - _DoFloat: 0
+    - _DoOcclusionTest: 0
+    - _DstBlend: 0
+    - _DstBlendAlpha: 0
+    - _EnvironmentReflections: 1
+    - _FloatFrequencyX: 0.03
+    - _FloatFrequencyZ: 0.08
+    - _FloatMagnitude: 0.5
+    - _FloatSpeed: 0.7
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _L0AlbedoWeight: 3.39
+    - _L0AngleWeight: -908.4
+    - _L0ColorSteps: 5.29
+    - _L0Emissive: 0
+    - _L0Invert: 0
+    - _L0Metallic: 0.152
+    - _L0NoiseWeight: 1020.69
+    - _L0NormalScale: 0
+    - _L0Smoothness: 1
+    - _L0Threshold: 1
+    - _L1AlbedoWeight: 3.39
+    - _L1AngleWeight: -908.4
+    - _L1ColorSteps: 100
+    - _L1Emissive: 1
+    - _L1Enabled: 1
+    - _L1Invert: 0
+    - _L1Metallic: 0
+    - _L1NoiseWeight: 1020.69
+    - _L1NormalScale: 0.45
+    - _L1Smoothness: 0.855
+    - _L1Threshold: -1000
+    - _L2AlbedoWeight: -16.94
+    - _L2AngleWeight: -3.17
+    - _L2ColorSteps: 6
+    - _L2Emissive: 0
+    - _L2Enabled: 0
+    - _L2Invert: 0
+    - _L2Metallic: 0
+    - _L2NoiseWeight: 10.94122
+    - _L2NormalScale: 0.19
+    - _L2Smoothness: 0
+    - _L2Threshold: -6.94
+    - _L3AlbedoWeight: 3.39
+    - _L3AngleWeight: -908.4
+    - _L3ColorSteps: 5.29
+    - _L3Emissive: 0
+    - _L3Enabled: 0
+    - _L3Invert: 0
+    - _L3Metallic: 0
+    - _L3NoiseWeight: 1020.69
+    - _L3NormalScale: 1
+    - _L3Smoothness: 0.866
+    - _L3Threshold: 1
+    - _L4AlbedoWeight: 1
+    - _L4AngleWeight: 1
+    - _L4ColorSteps: 6
+    - _L4Emissive: 0
+    - _L4Enabled: 0
+    - _L4Invert: 0
+    - _L4Metallic: 0
+    - _L4NoiseWeight: 1
+    - _L4NormalScale: 1
+    - _L4Smoothness: 0
+    - _L4Threshold: 1
+    - _L5AlbedoWeight: 1
+    - _L5AngleWeight: 1
+    - _L5ColorSteps: 6
+    - _L5Emissive: 0
+    - _L5Enabled: 0
+    - _L5Invert: 0
+    - _L5Metallic: 0
+    - _L5NoiseWeight: 1
+    - _L5NormalScale: 1
+    - _L5Smoothness: 0
+    - _L5Threshold: 1
+    - _L6AlbedoWeight: 1
+    - _L6AngleWeight: 1
+    - _L6ColorSteps: 6
+    - _L6Emissive: 0
+    - _L6Enabled: 0
+    - _L6Invert: 0
+    - _L6Metallic: 0
+    - _L6NoiseWeight: 1
+    - _L6NormalScale: 1
+    - _L6Smoothness: 0
+    - _L6Threshold: 1
+    - _L7AlbedoWeight: 1
+    - _L7AngleWeight: 1
+    - _L7ColorSteps: 6
+    - _L7Emissive: 0
+    - _L7Enabled: 0
+    - _L7Invert: 0
+    - _L7Metallic: 0
+    - _L7NoiseWeight: 1
+    - _L7NormalScale: 1
+    - _L7Smoothness: 0
+    - _L7Threshold: 1
+    - _MZXTerrain: 0
+    - _Metallic: 0
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Smoothness: 0.5
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 0
+    - _UseCameraRot: 1
+    - _WorkflowMode: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _L0Color0: {r: 0, g: 0, b: 0, a: 1}
+    - _L0Color1: {r: 0.1410395, g: 0.1604454, b: 0.2679245, a: 1}
+    - _L0NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L1Color0: {r: 0, g: 0.0022298428, b: 0.04905659, a: 1}
+    - _L1Color1: {r: 0, g: 0.24447085, b: 0.54509807, a: 1}
+    - _L1NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L2Color0: {r: 0.7226415, g: 0.7719496, b: 1, a: 1}
+    - _L2Color1: {r: 0.4453043, g: 0.5505658, b: 0.8339623, a: 1}
+    - _L2NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L3Color0: {r: 0.09622639, g: 0.695796, b: 1, a: 1}
+    - _L3Color1: {r: 0, g: 0.1018154, b: 0.6679245, a: 1}
+    - _L3NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L4Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _L4Color1: {r: 1, g: 0, b: 1, a: 1}
+    - _L4NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L5Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _L5Color1: {r: 1, g: 0, b: 1, a: 1}
+    - _L5NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L6Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _L6Color1: {r: 1, g: 0, b: 1, a: 1}
+    - _L6NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _L7Color0: {r: 1, g: 0, b: 0, a: 1}
+    - _L7Color1: {r: 1, g: 0, b: 1, a: 1}
+    - _L7NoiseScales: {r: 5, g: 5, b: 1, a: 1}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []

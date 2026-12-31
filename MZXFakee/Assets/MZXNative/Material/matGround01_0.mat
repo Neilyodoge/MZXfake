@@ -1,0 +1,290 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: matGround01
+  m_Shader: {fileID: 4800000, guid: e12a7f482705516aa3f362940a78e3e6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _CRACKSENABLED_ON
+  - _DISSOLVETEXTUREFLIP1_ON
+  - _DISSOLVETEXTUREFLIP_ON
+  - _EMISSION
+  - _FLIPBOOKBLENDING_OFF
+  - _KEYWORD0_ON
+  - _SECONDMASKPROFILEENABLED_ON
+  - _SURFACENOISEENABLED_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  - _TEST_ON
+  - _VALLEYSEMISSIONBOOSTENABLED_ON
+  m_LightmapFlags: 2
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cracks:
+        m_Texture: {fileID: 2800000, guid: 4bb93bc04de05914ad50c110e99badff, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissolveTexture:
+        m_Texture: {fileID: 2800000, guid: 496cffd3423b54658c11c24fb9de7830, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LavaAppearMask:
+        m_Texture: {fileID: 2800000, guid: 5929e6966bee5ece93b9949528a89857, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LavaNoise:
+        m_Texture: {fileID: 2800000, guid: 079e0f101e1052ad8f39285b2f60af14, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LavaNoiseDistortion:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXFlowTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXMainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXMaskTex:
+        m_Texture: {fileID: 2800000, guid: 2486456afb5e54868ae29b172fabbc7c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 496cffd3423b54658c11c24fb9de7830, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXRamp:
+        m_Texture: {fileID: 2800000, guid: 3051aaac6f855b79a3a9e2ef1bf197aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OpacityMask:
+        m_Texture: {fileID: 2800000, guid: 2486456afb5e54868ae29b172fabbc7c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _PackedTex:
+        m_Texture: {fileID: 2800000, guid: 167c0b15aab1578c8fba3b223e7c7eeb, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Ramp:
+        m_Texture: {fileID: 2800000, guid: 3051aaac6f855b79a3a9e2ef1bf197aa, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SecondMask:
+        m_Texture: {fileID: 2800000, guid: 5929e6966bee5ece93b9949528a89857, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SecondMaskProfile:
+        m_Texture: {fileID: 2800000, guid: fbb1af7f46195d57ac29ec991c8f6b6d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SurfaceNoise:
+        m_Texture: {fileID: 2800000, guid: 6423e382bec05747a8aef8d508dfdd2c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AMe: 0
+    - _AlbedoAffectedByHeight: 1
+    - _AlbedoMapAffectedByHeight: 1
+    - _AlbedoMapEnabled: 0
+    - _AlbedoMapExp: 0.8
+    - _AlbedoNoise: 10
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendOp: 0
+    - _CRACKSENABLED: 1
+    - _CameraFadingEnabled: 0
+    - _CameraFarFadeDistance: 2
+    - _CameraNearFadeDistance: 1
+    - _ColorMode: 0
+    - _CracksNegate: 0
+    - _CracksNegateSlope: 0
+    - _CracksNegateSoft: 0
+    - _CracksScaleU: 1
+    - _CracksScaleV: 1
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DISSOLVETEXTUREFLIP: 1
+    - _DISSOLVETEXTUREFLIP1: 1
+    - _DISSOLVETEXTURERADIAL: 0
+    - _DISSOLVETEXTURERADIAL1: 0
+    - _DISSOLVETEXTURERADIALScaleU: 0.1
+    - _DISSOLVETEXTURERADIALScaleU1: 0.1
+    - _DISSOLVETEXTURERADIALScaleV: 1
+    - _DISSOLVETEXTURERADIALScaleV1: 1
+    - _DissolveExp: 4
+    - _DissolveExp1: 4
+    - _DissolveExpReversed: 4
+    - _DissolveExpReversed1: 4
+    - _DissolveMaskScale: 4
+    - _DissolveMaskScale1: 1
+    - _DissolveTextureRandomMax: 1.1
+    - _DissolveTextureRandomMax1: 1.1
+    - _DissolveTextureRandomMin: 0.9
+    - _DissolveTextureRandomMin1: 0.9
+    - _DissolveTextureScaleU: 0.66
+    - _DissolveTextureScaleU1: 0.5
+    - _DissolveTextureScaleV: 0.66
+    - _DissolveTextureScaleV1: 0.5
+    - _DissolveVSEmilationTEST: -1
+    - _DistortionAmount: 0.33
+    - _DistortionBlend: 0.5
+    - _DistortionEnabled: 0
+    - _DistortionStrength: 1
+    - _DistortionStrengthScaled: 0.1
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
+    - _FinalOpacityExp: 1
+    - _FinalOpacityPower: 1
+    - _FinalPower: 4
+    - _FlipbookBlending: 0
+    - _FlipbookMode: 0
+    - _Float1: 0.5
+    - _Float10: 0.98
+    - _Float1556: 8
+    - _Float156: 0.3
+    - _Float2: 0
+    - _Float5: 0
+    - _Float6: 0.12
+    - _Float9: 100
+    - _HeightBoost: 1
+    - _HeightMapNegate: 0.5
+    - _HeightSlopeControl: 0.25
+    - _Keyword0: 1
+    - _LAVANOISEENABLED: 0
+    - _LavaAppearMaskExp: 0.75
+    - _LavaAppearMaskScaleU: 1
+    - _LavaAppearMaskScaleV: 1
+    - _LavaAppearProgress: 0.15
+    - _LavaDistortionSlopeNegate: 0
+    - _LavaDistortionSlopeStyle: 0.5
+    - _LavaFlowNoiseAmount: 1
+    - _LavaNoiseAmount: 0.125
+    - _LavaNoiseDistortionAmount: 0.2
+    - _LavaNoiseDistortionScaleU: 1
+    - _LavaNoiseDistortionScaleV: 1
+    - _LavaNoiseDistortionScrollSpeed: 0.02
+    - _LavaNoiseNegate: 0.5
+    - _LavaNoiseScaleU: 2
+    - _LavaNoiseScaleV: 2
+    - _LavaNoiseScrollSpeed: 0.125
+    - _LavaOnlyInValleys: 1
+    - _LavaOnlyInValleysExp: 1
+    - _LavaOnlyInValleysNegate: 0
+    - _MZXDissolve: 0
+    - _MZXDistortionBound: 0
+    - _MZXDistortionPower: 0.1
+    - _MZXEmission: 4
+    - _MZXHasUV2: 0
+    - _MZXMaskBound: 1
+    - _MZXNoiseBound: 1
+    - _MZXRampEnabled: 1
+    - _MZXScreenDistortion: 0
+    - _MZXSecondMaskBound: 1
+    - _MZXSoftDistance: 0
+    - _MZXZTest: 4
+    - _Mode: 0
+    - _NoiseAmount: 0
+    - _NoiseNegate: 1
+    - _OpacityMaskExp: 4
+    - _OpacityMaskNegate: 0
+    - _OpacityMaskPower: 6
+    - _OpacityMaskProfileEnabled: 0
+    - _OpacityMaskScaler: 1
+    - _OpacityMaskVSEmilationTEST: -0.103
+    - _Progress: -0.35
+    - _QueueControl: 1
+    - _QueueOffset: 0
+    - _RampOffsetExp: 0.5
+    - _RampOffsetMultiply: 1
+    - _RampSmoothstepMax: 0.5
+    - _RampSmoothstepMin: 0.25
+    - _SS1: 0.25
+    - _SS2: 0.5
+    - _SURFACENOISEENABLED: 1
+    - _SecondMaskEdgeGlow: 0
+    - _SecondMaskExp: 1
+    - _SecondMaskProfileEnabled: 1
+    - _SecondMaskScaleU: 1
+    - _SecondMaskScaleV: 1
+    - _SecondMaskVSEmilationTEST: 1
+    - _SlopeControl: 0.25
+    - _SoftParticlesEnabled: 0
+    - _SoftParticlesFarFadeDistance: 1
+    - _SoftParticlesNearFadeDistance: 0
+    - _SrcBlend: 5
+    - _SrcBlendAlpha: 1
+    - _Surface: 1
+    - _SurfaceNoiseAdd: 1
+    - _SurfaceNoiseExp: 1
+    - _SurfaceNoiseScaleU: 1
+    - _SurfaceNoiseScaleV: 1
+    - _Test: 1
+    - _Tiling: 2
+    - _VALLEYSEMISSIONBOOSTENABLED: 1
+    - _VSLavaAppearProgress: 0.31
+    - _VSvsGLOBALControlSwitch: 0
+    - _ValleysEmissionBoostAmount: 100
+    - _ValleysEmissionBoostBloom: 1
+    - _ZWrite: 0
+    - __dirty: 0
+    - _dgdg: 4
+    m_Colors:
+    - _AlbedoColor: {r: 0.4716981, g: 0.43039674, b: 0.41162336, a: 1}
+    - _AlbedoColor2: {r: 0.05882353, g: 0.05882353, b: 0.05882353, a: 1}
+    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColorAddSubDiff: {r: 0, g: 0, b: 0, a: 0}
+    - _CameraFadeParams: {r: 0, g: 0, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Color0: {r: 1, g: 0, b: 0.08737848, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _MZXColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MZXMaskChannel: {r: 1, g: 0, b: 0, a: 0}
+    - _MZXUVSpeed: {r: 0, g: 0, b: 0, a: 0}
+    - _RampColorTint: {r: 1, g: 1, b: 1, a: 1}
+    - _SoftParticleFadeParams: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
