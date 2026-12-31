@@ -1,0 +1,1057 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+  m_Name: fontBody-KR
+  m_EditorClassIdentifier: 
+  hashCode: -2027931753
+  material: {fileID: 2100000, guid: 220dd21b68ffc524b9c86108fff77263, type: 2}
+  materialHashCode: 194423255
+  m_Version: 1.1.0
+  m_SourceFontFileGUID: c4cf17cc74124174b939b6b47afc07b4
+  m_SourceFontFile_EditorRef: {fileID: 0}
+  m_SourceFontFile: {fileID: 12800000, guid: 6eefe8c9ccca6bb4c9f65bdea0e1878d, type: 3}
+  m_AtlasPopulationMode: 1
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: Noto Serif KR
+    m_StyleName: Regular
+    m_PointSize: 66
+    m_Scale: 1
+    m_UnitsPerEM: 1000
+    m_LineHeight: 94.842
+    m_AscentLine: 75.966
+    m_CapLine: 48
+    m_MeanLine: 34
+    m_Baseline: 6
+    m_DescentLine: -18.876
+    m_SuperscriptOffset: 75.966
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -18.876
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -9.9
+    m_UnderlineThickness: 3.3
+    m_StrikethroughOffset: 25
+    m_StrikethroughThickness: 3.3
+    m_TabWidth: 17
+  m_GlyphTable:
+  - m_Index: 17134
+    m_Metrics:
+      m_Width: 62
+      m_Height: 65
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 11
+      m_Width: 62
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 18290
+    m_Metrics:
+      m_Width: 62
+      m_Height: 66
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 97
+      m_Width: 62
+      m_Height: 66
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 18401
+    m_Metrics:
+      m_Width: 52
+      m_Height: 65
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 184
+      m_Width: 52
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 18849
+    m_Metrics:
+      m_Width: 50
+      m_Height: 65
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 270
+      m_Width: 50
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 20645
+    m_Metrics:
+      m_Width: 63
+      m_Height: 63
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 356
+      m_Width: 63
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 10365
+    m_Metrics:
+      m_Width: 53
+      m_Height: 65
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 82
+      m_Y: 270
+      m_Width: 53
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13957
+    m_Metrics:
+      m_Width: 62
+      m_Height: 60
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 54
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 84
+      m_Y: 184
+      m_Width: 62
+      m_Height: 60
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 17241
+    m_Metrics:
+      m_Width: 51
+      m_Height: 65
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 94
+      m_Y: 11
+      m_Width: 51
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 14145
+    m_Metrics:
+      m_Width: 50
+      m_Height: 65
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 94
+      m_Y: 97
+      m_Width: 50
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 18853
+    m_Metrics:
+      m_Width: 55
+      m_Height: 62
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 165
+      m_Y: 97
+      m_Width: 55
+      m_Height: 62
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 12045
+    m_Metrics:
+      m_Width: 62
+      m_Height: 47
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 49
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 166
+      m_Y: 11
+      m_Width: 62
+      m_Height: 47
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13585
+    m_Metrics:
+      m_Width: 61
+      m_Height: 65
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 440
+      m_Width: 61
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 14217
+    m_Metrics:
+      m_Width: 54
+      m_Height: 64
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 526
+      m_Width: 54
+      m_Height: 64
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 12997
+    m_Metrics:
+      m_Width: 61
+      m_Height: 65
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 611
+      m_Width: 61
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 15489
+    m_Metrics:
+      m_Width: 55
+      m_Height: 65
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 697
+      m_Width: 55
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13501
+    m_Metrics:
+      m_Width: 62
+      m_Height: 49
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 51
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 526
+      m_Width: 62
+      m_Height: 49
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 19465
+    m_Metrics:
+      m_Width: 61
+      m_Height: 65
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 93
+      m_Y: 440
+      m_Width: 61
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 19017
+    m_Metrics:
+      m_Width: 55
+      m_Height: 65
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 156
+      m_Y: 265
+      m_Width: 55
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 19829
+    m_Metrics:
+      m_Width: 62
+      m_Height: 60
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 52
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 95
+      m_Y: 356
+      m_Width: 62
+      m_Height: 60
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 15853
+    m_Metrics:
+      m_Width: 62
+      m_Height: 49
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 51
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 167
+      m_Y: 180
+      m_Width: 62
+      m_Height: 49
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 10057
+    m_Metrics:
+      m_Width: 62
+      m_Height: 65
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 241
+      m_Y: 79
+      m_Width: 62
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 14349
+    m_Metrics:
+      m_Width: 54
+      m_Height: 63
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 783
+      m_Width: 54
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 16655
+    m_Metrics:
+      m_Width: 53
+      m_Height: 66
+      m_HorizontalBearingX: 6
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 867
+      m_Width: 53
+      m_Height: 66
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 11741
+    m_Metrics:
+      m_Width: 62
+      m_Height: 57
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 53
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 11
+      m_Y: 954
+      m_Width: 62
+      m_Height: 57
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 10625
+    m_Metrics:
+      m_Width: 55
+      m_Height: 63
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 85
+      m_Y: 867
+      m_Width: 55
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 16665
+    m_Metrics:
+      m_Width: 53
+      m_Height: 65
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 87
+      m_Y: 697
+      m_Width: 53
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 11829
+    m_Metrics:
+      m_Width: 61
+      m_Height: 63
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 86
+      m_Y: 783
+      m_Width: 61
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 20689
+    m_Metrics:
+      m_Width: 58
+      m_Height: 66
+      m_HorizontalBearingX: 2
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 93
+      m_Y: 596
+      m_Width: 58
+      m_Height: 66
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 15870
+    m_Metrics:
+      m_Width: 62
+      m_Height: 63
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 55
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 161
+      m_Y: 683
+      m_Width: 62
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 11793
+    m_Metrics:
+      m_Width: 49
+      m_Height: 65
+      m_HorizontalBearingX: 5
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 172
+      m_Y: 526
+      m_Width: 49
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 11821
+    m_Metrics:
+      m_Width: 61
+      m_Height: 65
+      m_HorizontalBearingX: 3
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 175
+      m_Y: 437
+      m_Width: 61
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 17481
+    m_Metrics:
+      m_Width: 62
+      m_Height: 59
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 53
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 178
+      m_Y: 351
+      m_Width: 62
+      m_Height: 59
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 14733
+    m_Metrics:
+      m_Width: 50
+      m_Height: 65
+      m_HorizontalBearingX: 4
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 232
+      m_Y: 250
+      m_Width: 50
+      m_Height: 65
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 16781
+    m_Metrics:
+      m_Width: 63
+      m_Height: 63
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 57
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 250
+      m_Y: 165
+      m_Width: 63
+      m_Height: 63
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  - m_Index: 13333
+    m_Metrics:
+      m_Width: 62
+      m_Height: 50
+      m_HorizontalBearingX: 1
+      m_HorizontalBearingY: 51
+      m_HorizontalAdvance: 64
+    m_GlyphRect:
+      m_X: 172
+      m_Y: 612
+      m_Width: 62
+      m_Height: 50
+    m_Scale: 1
+    m_AtlasIndex: 0
+    m_ClassDefinitionType: 0
+  m_CharacterTable:
+  - m_ElementType: 1
+    m_Unicode: 51109
+    m_GlyphIndex: 17134
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52265
+    m_GlyphIndex: 18290
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52376
+    m_GlyphIndex: 18401
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52824
+    m_GlyphIndex: 18849
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 54620
+    m_GlyphIndex: 20645
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 44340
+    m_GlyphIndex: 10365
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47932
+    m_GlyphIndex: 13957
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 51216
+    m_GlyphIndex: 17241
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48120
+    m_GlyphIndex: 14145
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52828
+    m_GlyphIndex: 18853
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 46020
+    m_GlyphIndex: 12045
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47560
+    m_GlyphIndex: 13585
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48192
+    m_GlyphIndex: 14217
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 46972
+    m_GlyphIndex: 12997
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 49464
+    m_GlyphIndex: 15489
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47476
+    m_GlyphIndex: 13501
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 53440
+    m_GlyphIndex: 19465
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 52992
+    m_GlyphIndex: 19017
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 53804
+    m_GlyphIndex: 19829
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 49828
+    m_GlyphIndex: 15853
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 44032
+    m_GlyphIndex: 10057
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48324
+    m_GlyphIndex: 14349
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 50630
+    m_GlyphIndex: 16655
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45716
+    m_GlyphIndex: 11741
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 44600
+    m_GlyphIndex: 10625
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 50640
+    m_GlyphIndex: 16665
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45804
+    m_GlyphIndex: 11829
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 54664
+    m_GlyphIndex: 20689
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 49845
+    m_GlyphIndex: 15870
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45768
+    m_GlyphIndex: 11793
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 45796
+    m_GlyphIndex: 11821
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 51456
+    m_GlyphIndex: 17481
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 48708
+    m_GlyphIndex: 14733
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 50756
+    m_GlyphIndex: 16781
+    m_Scale: 1
+  - m_ElementType: 1
+    m_Unicode: 47308
+    m_GlyphIndex: 13333
+    m_Scale: 1
+  m_AtlasTextures:
+  - {fileID: 2800000, guid: 831b13f7447dae348958fcb949e33b67, type: 3}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 1
+  m_ClearDynamicDataOnBuild: 0
+  m_UsedGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 83
+    m_Height: 86
+  - m_X: 0
+    m_Y: 86
+    m_Width: 83
+    m_Height: 87
+  - m_X: 0
+    m_Y: 173
+    m_Width: 73
+    m_Height: 86
+  - m_X: 0
+    m_Y: 259
+    m_Width: 71
+    m_Height: 86
+  - m_X: 0
+    m_Y: 345
+    m_Width: 84
+    m_Height: 84
+  - m_X: 71
+    m_Y: 259
+    m_Width: 74
+    m_Height: 86
+  - m_X: 73
+    m_Y: 173
+    m_Width: 83
+    m_Height: 81
+  - m_X: 83
+    m_Y: 0
+    m_Width: 72
+    m_Height: 86
+  - m_X: 83
+    m_Y: 86
+    m_Width: 71
+    m_Height: 86
+  - m_X: 154
+    m_Y: 86
+    m_Width: 76
+    m_Height: 83
+  - m_X: 155
+    m_Y: 0
+    m_Width: 83
+    m_Height: 68
+  - m_X: 0
+    m_Y: 429
+    m_Width: 82
+    m_Height: 86
+  - m_X: 0
+    m_Y: 515
+    m_Width: 75
+    m_Height: 85
+  - m_X: 0
+    m_Y: 600
+    m_Width: 82
+    m_Height: 86
+  - m_X: 0
+    m_Y: 686
+    m_Width: 76
+    m_Height: 86
+  - m_X: 75
+    m_Y: 515
+    m_Width: 83
+    m_Height: 70
+  - m_X: 82
+    m_Y: 429
+    m_Width: 82
+    m_Height: 86
+  - m_X: 145
+    m_Y: 254
+    m_Width: 76
+    m_Height: 86
+  - m_X: 84
+    m_Y: 345
+    m_Width: 83
+    m_Height: 81
+  - m_X: 156
+    m_Y: 169
+    m_Width: 83
+    m_Height: 70
+  - m_X: 230
+    m_Y: 68
+    m_Width: 83
+    m_Height: 86
+  - m_X: 0
+    m_Y: 772
+    m_Width: 75
+    m_Height: 84
+  - m_X: 0
+    m_Y: 856
+    m_Width: 74
+    m_Height: 87
+  - m_X: 0
+    m_Y: 943
+    m_Width: 83
+    m_Height: 78
+  - m_X: 74
+    m_Y: 856
+    m_Width: 76
+    m_Height: 84
+  - m_X: 76
+    m_Y: 686
+    m_Width: 74
+    m_Height: 86
+  - m_X: 75
+    m_Y: 772
+    m_Width: 82
+    m_Height: 84
+  - m_X: 82
+    m_Y: 585
+    m_Width: 79
+    m_Height: 87
+  - m_X: 150
+    m_Y: 672
+    m_Width: 83
+    m_Height: 84
+  - m_X: 161
+    m_Y: 515
+    m_Width: 70
+    m_Height: 86
+  - m_X: 164
+    m_Y: 426
+    m_Width: 82
+    m_Height: 86
+  - m_X: 167
+    m_Y: 340
+    m_Width: 83
+    m_Height: 80
+  - m_X: 221
+    m_Y: 239
+    m_Width: 71
+    m_Height: 86
+  - m_X: 239
+    m_Y: 154
+    m_Width: 84
+    m_Height: 84
+  - m_X: 161
+    m_Y: 601
+    m_Width: 83
+    m_Height: 71
+  m_FreeGlyphRects:
+  - m_X: 73
+    m_Y: 254
+    m_Width: 72
+    m_Height: 5
+  - m_X: 83
+    m_Y: 172
+    m_Width: 73
+    m_Height: 1
+  - m_X: 154
+    m_Y: 169
+    m_Width: 2
+    m_Height: 4
+  - m_X: 155
+    m_Y: 68
+    m_Width: 75
+    m_Height: 18
+  - m_X: 238
+    m_Y: 0
+    m_Width: 3857
+    m_Height: 68
+  - m_X: 0
+    m_Y: 1021
+    m_Width: 4095
+    m_Height: 3074
+  - m_X: 83
+    m_Y: 940
+    m_Width: 4012
+    m_Height: 3155
+  - m_X: 74
+    m_Y: 940
+    m_Width: 4021
+    m_Height: 3
+  - m_X: 150
+    m_Y: 856
+    m_Width: 3945
+    m_Height: 3239
+  - m_X: 75
+    m_Y: 585
+    m_Width: 7
+    m_Height: 15
+  - m_X: 82
+    m_Y: 672
+    m_Width: 68
+    m_Height: 14
+  - m_X: 150
+    m_Y: 756
+    m_Width: 3945
+    m_Height: 16
+  - m_X: 157
+    m_Y: 756
+    m_Width: 3938
+    m_Height: 3339
+  - m_X: 158
+    m_Y: 515
+    m_Width: 3
+    m_Height: 70
+  - m_X: 84
+    m_Y: 426
+    m_Width: 80
+    m_Height: 3
+  - m_X: 164
+    m_Y: 512
+    m_Width: 3931
+    m_Height: 3
+  - m_X: 145
+    m_Y: 340
+    m_Width: 22
+    m_Height: 5
+  - m_X: 246
+    m_Y: 420
+    m_Width: 3849
+    m_Height: 3675
+  - m_X: 167
+    m_Y: 420
+    m_Width: 3928
+    m_Height: 6
+  - m_X: 156
+    m_Y: 239
+    m_Width: 65
+    m_Height: 15
+  - m_X: 250
+    m_Y: 325
+    m_Width: 3845
+    m_Height: 3770
+  - m_X: 221
+    m_Y: 325
+    m_Width: 3874
+    m_Height: 15
+  - m_X: 230
+    m_Y: 154
+    m_Width: 9
+    m_Height: 15
+  - m_X: 313
+    m_Y: 0
+    m_Width: 3782
+    m_Height: 154
+  - m_X: 323
+    m_Y: 0
+    m_Width: 3772
+    m_Height: 4095
+  - m_X: 239
+    m_Y: 238
+    m_Width: 3856
+    m_Height: 1
+  - m_X: 292
+    m_Y: 238
+    m_Width: 3803
+    m_Height: 3857
+  - m_X: 233
+    m_Y: 672
+    m_Width: 3862
+    m_Height: 3423
+  - m_X: 244
+    m_Y: 512
+    m_Width: 3851
+    m_Height: 3583
+  - m_X: 231
+    m_Y: 512
+    m_Width: 3864
+    m_Height: 89
+  m_fontInfo:
+    Name: 
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  atlas: {fileID: 0}
+  m_AtlasWidth: 4096
+  m_AtlasHeight: 4096
+  m_AtlasPadding: 10
+  m_AtlasRenderMode: 4169
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  m_FontFeatureTable:
+    m_GlyphPairAdjustmentRecords: []
+  fallbackFontAssets: []
+  m_FallbackFontAssetTable: []
+  m_CreationSettings:
+    sourceFontFileName: 
+    sourceFontFileGUID: c4cf17cc74124174b939b6b47afc07b4
+    pointSizeSamplingMode: 0
+    pointSize: 66
+    padding: 10
+    packingMode: 0
+    atlasWidth: 4096
+    atlasHeight: 4096
+    characterSetSelectionMode: 0
+    characterSequence: 32 - 126, 160, 8203, 8230, 9633
+    referencedFontAssetGUID: 47fa4225db6cadf4bba3afe2cf48128e
+    referencedTextAssetGUID: 
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4169
+    includeFontFeatures: 0
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10
