@@ -1,0 +1,2562 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 212a34c99907ed8479fc0f65fcb08580, type: 3}
+  m_Name: MemoryCatalog
+  m_EditorClassIdentifier: 
+  memories:
+  - kind: 0
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u6697\u5F71\u4E4B\u7BAD"
+    description: "\u53D1\u5C04\u6697\u5F71\u7BAD\uFF0C\u9020\u6210 245% AD \u6697\u4F24\u5BB3\u5E76\u9644\u52A0\u6697\u5143\u7D20\uFF1B\u6BCF\u5C42\u6697\u5143\u7D20\u63D0\u9AD8\u540E\u7EED\u6697\u4F24\u5BB3
+      5%\uFF0C\u6700\u591A 5 \u5C42\u3002\u5F3A\u5316\u7BAD\u989D\u5916\u589E\u4F24
+      80%\uFF0C\u8FD4\u8FD8\u4E00\u534A\u51B7\u5374\u3002"
+    source: Dew/Skills/C_DarkBolt/St_C_DarkBolt.prefab
+    icon: {fileID: 21300000, guid: cb0090f59248ba744addf4e099300b4f, type: 2}
+    flight: {fileID: 5920893816837711956, guid: 7d8415d4716e2b841ad253aeb03359d6, type: 3}
+    impact: {fileID: 715843704014204115, guid: bd25c5ac2278f5048942506a0571af43, type: 3}
+    empoweredFlight: {fileID: 2909005359824566209, guid: 4ad0750515f8c5446a437fe3edc2273a, type: 3}
+    empoweredImpact: {fileID: 2685178910620091602, guid: 37d28a95b4cda5448acbbfeb4e3eb530, type: 3}
+    castEffect: {fileID: 0}
+    animation: {fileID: 7400000, guid: bc4c418b98b586746bfd7427a0145c54, type: 2}
+    animationTrim: {x: 3.339503, y: 3.7182088}
+    animationSpeed: 0.7574116
+    cooldown: 4.5
+    windup: 0.05
+    range: 12
+    speed: 40
+    targetSpeed: 20
+    acceleration: 30
+    collisionRadius: 1
+    adFactor: 2.45
+    apFactor: 0
+    collideTerrain: 0
+    hitCount: 3
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.09166667
+        value: 0.17119448
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.23154458
+        value: -0.22425331
+        inSlope: -0.008559813
+        outSlope: -0.008559813
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.4361527
+        value: 0.23158549
+        inSlope: 0.02918639
+        outSlope: 0.02918639
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.61250305
+        value: -0.112494275
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.7410282
+        value: 0.19711062
+        inSlope: 0.009688995
+        outSlope: 0.009688995
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.8561864
+        value: -0.07084017
+        inSlope: -0.020021845
+        outSlope: -0.020021845
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 8
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 0
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 1
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u9752\u7EFF\u4E4B\u5251"
+    description: "\u5411\u524D\u6325\u5251\u5E76\u7A81\u8FDB\uFF0C\u9020\u6210\u653B\u51FB\u529B\u4E0E\u6280\u80FD\u5F3A\u5EA6\u4E2D\u8F83\u9AD8\u503C\u7684
+      200% \u4F24\u5BB3\u3002"
+    source: Dew/Skills/C_MagicSword/St_C_MagicSword.prefab
+    icon: {fileID: 21300000, guid: 823b6f8590a5caa499bf44f1b0675f63, type: 2}
+    flight: {fileID: 0}
+    impact: {fileID: 2909476810971943424, guid: 013a187282edf184f9d994e7ab222bf7, type: 3}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 4314514942826794420, guid: d034b116fcd38ff46b9b585e2f1243a0, type: 3}
+    animation: {fileID: 7400000, guid: 90465011c7439a647843230818f392d6, type: 2}
+    animationTrim: {x: 0.6294241, y: 0.764865}
+    animationSpeed: 0.22573483
+    cooldown: 5.5
+    windup: 0.05
+    range: 5
+    speed: 0
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 2
+    apFactor: 2
+    collideTerrain: 0
+    hitCount: 1
+    polygon:
+    - {x: -5, y: -0.00000021855695}
+    - {x: -4.698463, y: 1.7101008}
+    - {x: -3.8302221, y: 3.2139382}
+    - {x: -2.4999998, y: 4.3301272}
+    - {x: -0.8682409, y: 4.924039}
+    - {x: 0.8682413, y: 4.924039}
+    - {x: 2.5000002, y: 4.330127}
+    - {x: 3.8302226, y: 3.2139378}
+    - {x: 4.6984634, y: 1.7101002}
+    - {x: 5, y: -0.00000021855695}
+    - {x: 0, y: 0}
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 8
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 0
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 2
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u51B0\u4E4B\u76FE"
+    description: "\u65BD\u52A0\u6301\u7EED 3 \u79D2\u7684 130% AP \u62A4\u76FE\u3002\u62A4\u76FE\u7834\u788E\u6216\u5230\u671F\u65F6\uFF0C\u5BF9
+      3.5 \u7C73\u5185\u654C\u4EBA\u9020\u6210 160% AP \u51B0\u4F24\u5BB3\u5E76\u51FB\u9000\uFF0C\u6BCF\u547D\u4E2D\u4E00\u540D\u654C\u4EBA\u56DE\u590D
+      60% AP \u4F53\u529B\u3002\u62A4\u76FE\u7ED3\u675F\u540E\u5F00\u59CB 6 \u79D2\u51B7\u5374\u3002"
+    source: Dew/Skills/C_IceBlock/St_C_IceBlock.prefab
+    icon: {fileID: 21300000, guid: 745e1ff277e48844ca341074bb91d5e4, type: 2}
+    flight: {fileID: 0}
+    impact: {fileID: 1076204728071470716, guid: 603bf4cc65574554fa1bd3698ab74436, type: 3}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 0}
+    animation: {fileID: 7400000, guid: d33d84aa9ce453e4b85d520fee81eaad, type: 2}
+    animationTrim: {x: 0.7548644, y: 3.6010733}
+    animationSpeed: 5.6924176
+    cooldown: 6
+    windup: 0
+    range: 3.5
+    speed: 0
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 0
+    apFactor: 1.6
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 7861579993160645731, guid: 1022eca908ba882409ae927c3e177882, type: 3}
+    endEffect: {fileID: 1979291229495762339, guid: 49e8bade07ccac943a389ddc860cfc14, type: 3}
+    shootEffect: {fileID: 0}
+    castRange: 0
+    damageScaling: 1
+    shieldFactor: 1.3
+    shieldScaling: 0.75
+    healFactor: 0.6
+    healScaling: 0.75
+    duration: 3
+    knockbackDistance: 1.25
+    knockbackDuration: 0.25
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 0
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 3
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u6D41\u661F"
+    description: "\u5468\u56F4 8 \u7C73\u6709\u654C\u4EBA\u65F6\u65BD\u653E\uFF0C\u5728
+      9.5 \u7C73\u5185\u6309\u654C\u4EBA\u4F53\u529B\u4E0A\u9650\u52A0\u6743\u9009\u62E9\u76EE\u6807\u3002Lv.1
+      \u843D\u4E0B 4 \u9897\u661F\uFF0C\u6BCF\u9897\u9020\u6210 70% AP \u5149\u4F24\u5BB3\u5E76\u53E0\u52A0\u5149\u5143\u7D20\uFF1B\u51B7\u5374
+      8 \u79D2\u3002"
+    source: Dew/Skills/C_Starfall/St_C_Starfall.prefab
+    icon: {fileID: 21300000, guid: 681eed970c099254eb7fabe29c41b8cb, type: 2}
+    flight: {fileID: 4334059230668227182, guid: f1f54da196d45604aa0982c1ae7d5743, type: 3}
+    impact: {fileID: 4279820832806441866, guid: 46cb2efdb93cc374ea8e9b6b5966fab0, type: 3}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 7570812338936548097, guid: 9bf6ca0e6cbf75b4b8e8d48203259ba1, type: 3}
+    animation: {fileID: 0}
+    animationTrim: {x: 0, y: 0}
+    animationSpeed: 1
+    cooldown: 8
+    windup: 0
+    range: 9.5
+    speed: 30
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 0
+    apFactor: 0.7
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 6521606659148020041, guid: d5c965aee2b4b384ebe2595ff729fc06, type: 3}
+    shootEffect: {fileID: 6665082488054168702, guid: f131359beefd5d24587c49a52dd388b6, type: 3}
+    castRange: 8
+    damageScaling: 0.45
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 3.15
+    countPerLevel: 0.4
+    interval: 0.075
+    startHeight: 20
+    procCoefficient: 0.7
+    minStartPos: 0.15
+    maxStartPos: 0.25
+    randomCurveMagnitude: 1.5
+    maxCharges: 1
+    shape: 1
+    element: 0
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 4
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u9ED1\u8272\u957F\u77DB"
+    description: "\u5411\u524D\u65B9 2.5\xD76.5 \u7C73\u533A\u57DF\u523A\u51FB\uFF0C\u9020\u6210
+      230% AD \u6697\u4F24\u5BB3\u5E76\u7729\u6655 0.45 \u79D2\uFF0C\u5C06\u654C\u4EBA\u5411\u523A\u51FB\u4E2D\u7EBF\u62C9\u62E2\u3002\u6309\u66B4\u51FB\u7387\u89E6\u53D1\u5F3A\u5316\uFF0C\u589E\u4F24
+      100% \u4E14\u6BCF\u547D\u4E2D\u4E00\u4E2A\u654C\u4EBA\u56DE\u590D 20% AD\uFF1B\u5BF9\u62A4\u76FE\u989D\u5916\u9020\u6210
+      100% \u4F24\u5BB3\u3002\u51B7\u5374 5 \u79D2\u3002"
+    source: Dew/Skills/C_DarkSpear/St_C_DarkSpear.prefab
+    icon: {fileID: 21300000, guid: 065e432b710b9584daef05056ce88c76, type: 2}
+    flight: {fileID: 0}
+    impact: {fileID: 7054254479210084834, guid: bff88cfb6c2d984458883144e38c4d13, type: 3}
+    empoweredFlight: {fileID: 5861855596221899344, guid: 44afa4e51ca8cb145afac287daafb704, type: 3}
+    empoweredImpact: {fileID: 7575355807369584355, guid: b5e85fa344133b54f818aca4c0431fc6, type: 3}
+    castEffect: {fileID: 5468509542003327649, guid: c19046d119740fe4a8dc0a4e424519b7, type: 3}
+    animation: {fileID: 7400000, guid: 78a0bd191c8216043a7581c53305de01, type: 2}
+    animationTrim: {x: 0, y: 0.80635655}
+    animationSpeed: 1.6127131
+    cooldown: 5
+    windup: 0.175
+    range: 0
+    speed: 0
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 2.3
+    apFactor: 0
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 0
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 2
+    boxSize: {x: 2.5, y: 6.5}
+    boxOffset: {x: 0, y: 3.25}
+    postDelay: 0.125
+    stunDuration: 0.45
+    shieldDamageAmp: 1
+    empoweredAmp: 1
+    empowerHealAD: 0.2
+    empowerHealScaling: 0.5
+    attackEffectStrength: 1
+    displaceToCenter: 1
+    centerShiftDuration: 0.075
+    centerRandomMagnitude: 0.35
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 5
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u654F\u6377\u65A9\u51FB"
+    description: "\u5411\u524D\u7A81\u8FDB 5.5 \u7C73\uFF0C\u5728 0.22 \u79D2\u5185\u6CBF\u9014\u9020\u6210
+      220% AD \u4F24\u5BB3\uFF0C\u540C\u4E00\u654C\u4EBA\u6BCF\u6B21\u65BD\u653E\u53EA\u547D\u4E2D\u4E00\u6B21\u3002\u9996\u6B21\u547D\u4E2D\u8FD4\u8FD8\u5269\u4F59\u51B7\u5374\u7684
+      40%\uFF0C\u7A81\u8FDB\u65F6\u4E0D\u53EF\u963B\u6321\u3002\u51B7\u5374 7 \u79D2\u3002"
+    source: Dew/Skills/C_SwiftSlash/St_C_SwiftSlash.prefab
+    icon: {fileID: 21300000, guid: f08818264ea239340be6b6cfe3682b83, type: 2}
+    flight: {fileID: 0}
+    impact: {fileID: 8642001712249061114, guid: 9e3926857fa853a42b5baa4e0f575f82, type: 3}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 5890901308120104553, guid: 46a7355b4ad8552408c182889853bc3e, type: 3}
+    animation: {fileID: 7400000, guid: d9402f1b376d20f4a8357393c130f6cb, type: 2}
+    animationTrim: {x: 0.5719501, y: 0.9368555}
+    animationSpeed: 1.0425868
+    cooldown: 7
+    windup: 0
+    range: 0
+    speed: 0
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 2.2
+    apFactor: 0
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 0
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 0
+    boxSize: {x: 1.5, y: 2.5}
+    boxOffset: {x: 0, y: 0.61}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 5.5
+    dashDuration: 0.22
+    cooldownRefundRatio: 0.4
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 6
+    rarity: 0
+    hysteria: {fileID: 0}
+    title: "\u6C81\u723D\u6C34\u67AA"
+    description: "\u53D1\u5C04\u6C34\u5F39\uFF0C\u547D\u4E2D\u654C\u4EBA\u9020\u6210
+      1 \u70B9\u7EAF\u4F24\u5BB3\u5E76\u7729\u6655 1.5 \u79D2\uFF1B\u547D\u4E2D\u53CB\u519B\u56DE\u590D
+      70% AP \u5E76\u6E05\u9664\u71C3\u70E7\uFF0C\u53EC\u5524\u7269\u989D\u5916\u56DE\u590D
+      40%\u3002\u62E5\u6709 3 \u6B21\u5145\u80FD\uFF0C\u6BCF\u6B21\u56DE\u590D\u5145\u80FD\u9700
+      4 \u79D2\u3002"
+    source: Dew/Skills/C_SparklingWaterGun/St_C_SparklingWaterGun.prefab
+    icon: {fileID: 21300000, guid: 8fefa23e6c284bb4ba9729e06c76b669, type: 2}
+    flight: {fileID: 266877851227845548, guid: 84d8118ad62113846babc53b9fccd691, type: 3}
+    impact: {fileID: 2483349626556518679, guid: d115e22bf4d1e4540bcb3c93d32a24c3, type: 3}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 0}
+    animation: {fileID: 7400000, guid: bc4c418b98b586746bfd7427a0145c54, type: 2}
+    animationTrim: {x: 3.4930077, y: 3.6117365}
+    animationSpeed: 0.2374576
+    cooldown: 4
+    windup: 0.05
+    range: 12
+    speed: 30
+    targetSpeed: 30
+    acceleration: 0
+    collisionRadius: 1
+    adFactor: 0
+    apFactor: 0
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 0.5
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 0
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0
+    healScaling: 0
+    duration: 0
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 1
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 3
+    shape: 1
+    element: 0
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 1.5
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 1.25
+    friendlyHealAP: 0.7
+    literalDamage: 1
+    summonHealAmp: 0.4
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0.37604564
+        outSlope: 0.37604564
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: -0.5
+        inSlope: -1.2166201
+        outSlope: -1.2166201
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  - kind: 7
+    rarity: 10
+    hysteria: {fileID: 11400000, guid: a1acdf024b2761a4887d67af74df0d82, type: 2}
+    title: "\u6B47\u65AF\u5E95\u91CC"
+    description: "6 \u79D2\u5185\u9677\u5165\u72C2\u6012\uFF0C\u6301\u7EED\u4EA4\u66FF\u6325\u821E\u5229\u722A\u9020\u6210\u6697\u5F71\u4F24\u5BB3\uFF0C\u6BCF\u6B21\u547D\u4E2D\u6062\u590D\u751F\u547D\u3002\u751F\u547D\u4F4E\u4E8E
+      40% \u65F6\uFF0C\u6CBB\u7597\u63D0\u9AD8 150%\u3002\u671F\u95F4\u65E0\u6CD5\u65BD\u653E\u5176\u4ED6\u8BB0\u5FC6\uFF0C\u53EF\u79FB\u52A8\u548C\u95EA\u907F\uFF0C\u79FB\u52A8\u901F\u5EA6\u964D\u4F4E
+      50%\u3002"
+    source: Dew/Skills/U_Hysteria/St_U_Hysteria.prefab
+    icon: {fileID: 21300000, guid: a6e64ca43491c794e9aa2c266fe3481b, type: 2}
+    flight: {fileID: 0}
+    impact: {fileID: 0}
+    empoweredFlight: {fileID: 0}
+    empoweredImpact: {fileID: 0}
+    castEffect: {fileID: 0}
+    animation: {fileID: 0}
+    animationTrim: {x: 0, y: 0}
+    animationSpeed: 1
+    cooldown: 15
+    windup: 0.5
+    range: 0
+    speed: 0
+    targetSpeed: 0
+    acceleration: 0
+    collisionRadius: 0
+    adFactor: 1
+    apFactor: 0
+    collideTerrain: 0
+    hitCount: 1
+    polygon: []
+    horizontalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    startEffect: {fileID: 0}
+    endEffect: {fileID: 0}
+    shootEffect: {fileID: 0}
+    castRange: 8
+    damageScaling: 1
+    shieldFactor: 0
+    shieldScaling: 0
+    healFactor: 0.125
+    healScaling: 0.35
+    duration: 6
+    knockbackDistance: 0
+    knockbackDuration: 0
+    countBase: 0
+    countPerLevel: 0
+    interval: 0
+    startHeight: 0
+    procCoefficient: 0.6
+    minStartPos: 0
+    maxStartPos: 0
+    randomCurveMagnitude: 0
+    maxCharges: 1
+    shape: 1
+    element: 2
+    boxSize: {x: 0, y: 0}
+    boxOffset: {x: 0, y: 0}
+    postDelay: 0
+    stunDuration: 0
+    shieldDamageAmp: 0
+    empoweredAmp: 0
+    empowerHealAD: 0
+    empowerHealScaling: 0
+    attackEffectStrength: 0
+    displaceToCenter: 0
+    centerShiftDuration: 0
+    centerRandomMagnitude: 0
+    dashDistance: 0
+    dashDuration: 0
+    cooldownRefundRatio: 0
+    startInFrontDistance: 0
+    friendlyHealAP: 0
+    literalDamage: 0
+    summonHealAmp: 0
+    verticalCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  gems:
+  - kind: 0
+    title: "\u9AD8\u6548\u7CBE\u7CB9"
+    description: "\u51CF\u5C11\u6240\u9576\u5D4C\u6280\u80FD\u7684\u51B7\u5374\uFF0C\u57FA\u7840\u8BB0\u5FC6\u52A0\u901F
+      18\uFF0C\u968F\u54C1\u8D28\u63D0\u9AD8\u3002"
+    source: Dew/Gems/Gem_C_Efficiency/Gem_C_Efficiency.prefab
+    icon: {fileID: 21300000, guid: cb4316112d7dda843812fd92d675bec2, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 18
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters: []
+    constants: []
+    visuals: []
+  - kind: 1
+    title: "\u81EA\u4FE1\u7CBE\u7CB9"
+    description: "\u6280\u80FD\u5BF9\u8EAB\u65C1 3.5 \u7C73\u5185\u7684\u654C\u4EBA\u9020\u6210\u989D\u5916\u4F24\u5BB3\uFF0C\u57FA\u7840\u589E\u5E45
+      20%\u3002"
+    source: Dew/Gems/Gem_C_Confidence/Gem_C_Confidence.prefab
+    icon: {fileID: 21300000, guid: 6f69e63d9ea99cc48a5e1ca3bd8f270f, type: 2}
+    rangeEffect: {fileID: 1060694645172405632, guid: 8d309dd038680454592b0a01ff5aa025, type: 3}
+    impact: {fileID: 5333654026772661930, guid: 70b97fc03a1a35a4fad7f8ea1b12ffe7, type: 3}
+    value: 0.2
+    radius: 3.5
+    healthThreshold: 0
+    rarity: 0
+    parameters: []
+    constants: []
+    visuals: []
+  - kind: 2
+    title: "\u81F4\u547D\u7CBE\u7CB9"
+    description: "\u6280\u80FD\u5BF9\u4F53\u529B\u4E0D\u5C11\u4E8E 70% \u7684\u654C\u4EBA\u9020\u6210\u989D\u5916\u4F24\u5BB3\uFF0C\u57FA\u7840\u589E\u5E45
+      30%\u3002"
+    source: Dew/Gems/Gem_C_Lethality/Gem_C_Lethality.prefab
+    icon: {fileID: 21300000, guid: 95cc754cdd1181c41b8d573e062dffb2, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0.3
+    radius: 0
+    healthThreshold: 0.7
+    rarity: 0
+    parameters: []
+    constants: []
+    visuals: []
+  - kind: 3
+    title: "\u786B\u78FA\u7CBE\u7CB9"
+    description: "\u6240\u9576\u5D4C\u8BB0\u5FC6\u7684\u4F24\u5BB3\u8F6C\u4E3A\u706B\u7130\u5E76\u589E\u52A0
+      7.5%\uFF0C\u5168\u8EAB\u706B\u5143\u7D20\u6548\u679C\u63D0\u9AD8 25%\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Sulfur/Gem_C_Sulfur.prefab
+    icon: {fileID: 21300000, guid: 9739b03fc0b20184da1b14488242e50e, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: ampAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.075
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: fireAmpBonus
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.25
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: hitEffect
+      prefab: {fileID: 2887493305009914826, guid: 8131403520d0c074b8dcfb0773bebcad, type: 3}
+  - kind: 4
+    title: "\u98CE\u4E4B\u7CBE\u7CB9"
+    description: "\u65BD\u653E\u6B64\u8BB0\u5FC6\u540E\uFF0C\u83B7\u5F97 22 \u653B\u901F\uFF0C\u6301\u7EED
+      5 \u79D2\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Wind/Gem_C_Wind.prefab
+    icon: {fileID: 21300000, guid: c87672c12bf018741a6b643a0a6240de, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: hasteAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 0.5
+        baseValue: 22
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: duration
+      value: 5
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 8999308176257236590, guid: 9e92f66f5d45ee54793c6e8a1a446cee, type: 3}
+  - kind: 5
+    title: "\u6C34\u94F6\u7CBE\u7CB9"
+    description: "\u65BD\u653E\u6B64\u8BB0\u5FC6\u6216\u6B64\u8BB0\u5FC6\u9020\u6210\u706B\u7130\u4F24\u5BB3\u540E\uFF0C\u83B7\u5F97
+      20% \u79FB\u901F\uFF0C\u6301\u7EED 2.5 \u79D2\u5E76\u9010\u6E10\u8870\u51CF\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Quicksilver/Gem_C_Quicksilver.prefab
+    icon: {fileID: 21300000, guid: a6a3464b159cff54bba65e5071648b58, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: speedAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 0.5
+        baseValue: 20
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: isDecay
+      value: 1
+    - name: duration
+      value: 2.5
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 8941910776073933128, guid: f4280e5aedc249c4696a2cdc1df087d2, type: 3}
+  - kind: 6
+    title: "\u518D\u751F\u7CBE\u7CB9"
+    description: "\u6218\u6597\u4E2D\u65BD\u653E\u6B64\u8BB0\u5FC6\u540E\uFF0C\u6BCF\u7EA6
+      0.357 \u79D2\u56DE\u590D 2.5 \u4F53\u529B\uFF0C\u5171 14 \u6B21\uFF1B\u518D\u6B21\u65BD\u653E\u91CD\u65B0\u5F00\u59CB\uFF0C\u56DE\u590D\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Regeneration/Gem_C_Regeneration.prefab
+    icon: {fileID: 21300000, guid: 442e0c6ff54e1ec4a91e16b5e6ebcfb2, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healPerTick
+      value:
+        leveling: 2
+        scalingMultiplier: 0.45
+        baseValue: 2.5
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: totalTicks
+      value: 14
+    - name: tickInterval
+      value: 0.35714287
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 9047134820922924815, guid: 97a4bae3f260a4042abda75a98a193ca, type: 3}
+  - kind: 7
+    title: "\u631A\u7231\u7CBE\u7CB9"
+    description: "\u6B64\u8BB0\u5FC6\u6CBB\u7597\u6216\u7ED9\u4E88\u62A4\u76FE\u65F6\uFF0C\u76EE\u6807\u83B7\u5F97
+      8 \u653B\u901F\u548C 8% \u79FB\u901F\uFF0C\u6301\u7EED 2 \u79D2\uFF1B\u81EA\u8EAB\u6548\u679C\u51CF\u534A\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Love/Gem_C_Love.prefab
+    icon: {fileID: 21300000, guid: f5e02b36d1174cc4aa392df243e7938d, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: bonusAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 8
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 0
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: duration
+      value: 2
+    - name: selfReduction
+      value: 0.5
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 6050716498509051813, guid: 25ebb2aaf41d8ae4e9badfe8d57ca260, type: 3}
+  - kind: 8
+    title: "\u5F15\u5BFC\u7CBE\u7CB9"
+    description: "\u6B64\u8BB0\u5FC6\u6CBB\u7597\u91CF\u589E\u52A0 20%\uFF0C\u6EA2\u51FA\u7684\u6CBB\u7597\u91CF\u6709
+      30% \u8F6C\u4E3A\u81EA\u8EAB\u62A4\u76FE\uFF0C\u6301\u7EED 2 \u79D2\uFF1B\u6CBB\u7597\u589E\u5E45\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Guidance/Gem_C_Guidance.prefab
+    icon: {fileID: 21300000, guid: 2765c364a37933e42b28a5ba33294b34, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healAmp
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.2
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: shieldRatio
+      value: 0.3
+    - name: shieldDuration
+      value: 2
+    visuals: []
+  - kind: 9
+    title: "\u7834\u788E\u7CBE\u7CB9"
+    description: "\u6BCF 8 \u79D2\u5F3A\u5316\u4E00\u6B21\u65BD\u653E\uFF0C\u6B64\u6B21\u8BB0\u5FC6\u4F24\u5BB3\u589E\u52A0
+      20%\uFF0C\u5149\u5C5E\u6027\u4F24\u5BB3\u589E\u52A0 36%\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Shatter/Gem_C_Shatter.prefab
+    icon: {fileID: 21300000, guid: d5cbf26086334874186e870c63c81c6d, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 8
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: dmgAmp
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.2
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: dmgAmpLight
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.36
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: castEffect
+      prefab: {fileID: 94865407392653212, guid: a6c5ab2db6fae414aad33f3ead6d0f41, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 2713320686400323873, guid: 31f7bb63482342b40951fbc434df5ac2, type: 3}
+  - kind: 10
+    title: "\u6ED1\u77F3\u7CBE\u7CB9"
+    description: "\u6BCF 8 \u79D2\u5F3A\u5316\u4E00\u6B21\u65BD\u653E\uFF0C\u5BF9\u6BCF\u4E2A\u76EE\u6807\u7684\u9996\u6B21\u547D\u4E2D\u989D\u5916\u9020\u6210
+      200% AP \u4F24\u5BB3\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_C_Talc/Gem_C_Talc.prefab
+    icon: {fileID: 21300000, guid: ba17a398ec0d0e44680ae85838a2e2cb, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 0
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 8
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: addedDamage
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 2
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: castEffect
+      prefab: {fileID: 75902950952342462, guid: 347711f8516b0614994863c5ebf2ad6f, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 3386682745999424129, guid: 7d686d3447f868f4f9523d5f0d529fcb, type: 3}
+  - kind: 11
+    title: "\u50B2\u89C6\u7CBE\u7CB9"
+    description: "\u76EE\u6807\u4F53\u529B\u8D8A\u4F4E\uFF0C\u6B64\u8BB0\u5FC6\u4F24\u5BB3\u8D8A\u9AD8\uFF1B\u5728\u4F53\u529B\u4E0D\u9AD8\u4E8E
+      20% \u65F6\u8FBE\u5230\u6700\u5927 25% \u589E\u4F24\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Contempt/Gem_R_Contempt.prefab
+    icon: {fileID: 21300000, guid: 8602b819a76380340a6d9943b38ec312, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: amp
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.25
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: maxAmpThreshold
+      value: 0.2
+    - name: critStrengthThreshold
+      value: 0.6
+    visuals: []
+  - kind: 12
+    title: "\u8352\u829C\u7CBE\u7CB9"
+    description: "\u6B64\u8BB0\u5FC6\u5BF9\u53D7\u5BD2\u6C14\u6216\u7729\u6655\u5F71\u54CD\u7684\u76EE\u6807\u589E\u4F24
+      25%\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Bleak/Gem_R_Bleak.prefab
+    icon: {fileID: 21300000, guid: fe288d585983c5947acda6b4be9c266d, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: dmgAmp
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.25
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: hitEffect
+      prefab: {fileID: 8403588954126158282, guid: 21f876836edc5f047955baca0b56df1e, type: 3}
+  - kind: 13
+    title: "\u7EEF\u73E0\u7CBE\u7CB9"
+    description: "\u53D7\u5230\u4F24\u5BB3\u540E\u4F53\u529B\u4E0D\u9AD8\u4E8E 40%
+      \u65F6\uFF0C\u6D88\u8017\u6700\u591A 80 \u54C1\u8D28\uFF0C\u56DE\u590D\u6700\u591A
+      40% \u4F53\u529B\u4E0A\u9650\uFF1B\u81F3\u5C11\u4FDD\u7559 10 \u54C1\u8D28\uFF0C\u51B7\u5374
+      4 \u79D2\u3002"
+    source: Dew/Gems/Gem_R_Blood/Gem_R_Blood.prefab
+    icon: {fileID: 21300000, guid: ce7959dfc6dc7bc4d82db6bcb54cd7cd, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 4
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: activateHealthThreshold
+      value: 0.4
+    - name: sacrificedQuality
+      value: 80
+    - name: healMaxHpRatio
+      value: 0.4
+    visuals:
+    - name: fxActivate
+      prefab: {fileID: 4154145850571844355, guid: a33fe3dd2ab0738419255631143fb930, type: 3}
+  - kind: 14
+    title: "\u7EAF\u51C0\u7CBE\u7CB9"
+    description: "\u65BD\u653E\u6B64\u8BB0\u5FC6\u65F6\u6E05\u9664\u81EA\u8EAB\u5404\u7C7B\u5143\u7D20\u72B6\u6001\uFF0C\u6BCF\u6E05\u9664\u4E00\u79CD\u56DE\u590D
+      100% AP \u4F53\u529B\uFF1B\u51B7\u5374 4 \u79D2\uFF0C\u56DE\u590D\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Purity/Gem_R_Purity.prefab
+    icon: {fileID: 21300000, guid: 4bd8e373e3e79d542863bcb60006a214, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 4
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healPerElemental
+      value:
+        leveling: 2
+        scalingMultiplier: 0.5
+        baseValue: 0
+        adFactor: 0
+        apFactor: 1
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: fxHealEffect
+      prefab: {fileID: 3457680301463469312, guid: fab5743cdbe77254da50230ef18a492c, type: 3}
+  - kind: 15
+    title: "\u56DE\u6625\u7CBE\u7CB9"
+    description: "\u6BCF 15 \u79D2\u5F3A\u5316\u4E00\u6B21\u65BD\u653E\uFF0C1.5 \u79D2\u5185\u6B64\u8BB0\u5FC6\u9020\u6210\u4F24\u5BB3\u7684
+      12% \u56DE\u590D\u81EA\u8EAB\uFF0C\u6BD4\u4F8B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Rejuvenation/Gem_R_Rejuvenation.prefab
+    icon: {fileID: 21300000, guid: 45d0bc0e20454ce43bbbc665712feffd, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 15
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: conversionRatio
+      value:
+        leveling: 2
+        scalingMultiplier: 0.2
+        baseValue: 0.12
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: duration
+      value: 1.5
+    visuals:
+    - name: healEffect
+      prefab: {fileID: 6251415089194497771, guid: 7255ac9fa783f3c49a2e302aedade5e6, type: 3}
+    - name: statusEffect
+      prefab: {fileID: 8611184863383489490, guid: 4b3ad2a06b709d74889ea037bb1cbd3c, type: 3}
+  - kind: 16
+    title: "\u575A\u6BC5\u7CBE\u7CB9"
+    description: "\u6B64\u8BB0\u5FC6\u6BCF\u6B21\u547D\u4E2D\u7ED9\u4E88 5 \u62A4\u76FE\uFF0C\u6301\u7EED
+      2 \u79D2\uFF0C\u5BD2\u6C14\u547D\u4E2D\u500D\u7387 1.8\uFF1B\u6309\u547D\u4E2D\u7CFB\u6570\u7F29\u653E\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Rigidity/Gem_R_Rigidity.prefab
+    icon: {fileID: 21300000, guid: 457aec832e0907d498af15a3353b0f9f, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 2
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 8
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: shieldAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 0.75
+        baseValue: 5
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: shieldDuration
+      value: 2
+    - name: coldDamageMultiplier
+      value: 1.8
+    - name: procCoefficientPower
+      value: 1
+    visuals:
+    - name: giveShieldEffect
+      prefab: {fileID: 7677119543535512895, guid: 373e8a3003613e0408e40fce9699cfdc, type: 3}
+  - kind: 17
+    title: "\u73BB\u7483\u7CBE\u7CB9"
+    description: "\u6218\u6597\u4E2D\u83B7\u5F97\u62A4\u76FE\u65F6\uFF0C\u62A4\u76FE\u91CF\u7684
+      10% \u8F6C\u4E3A\u4F53\u529B\uFF1B\u6B64\u8BB0\u5FC6\u7684\u6CBB\u7597\u91CF\u6309\u5DF2\u88C5\u5907\u5BD2\u6C14\u8BB0\u5FC6\u6570\u989D\u5916\u589E\u52A0
+      15%\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Glass/Gem_R_Glass.prefab
+    icon: {fileID: 21300000, guid: 6c30e0ad4b0cf56499b9dbed86054669, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healByShieldRatio
+      value:
+        leveling: 2
+        scalingMultiplier: 0.2
+        baseValue: 0.1
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healAmpPerColdSkill
+      value:
+        leveling: 2
+        scalingMultiplier: 0.2
+        baseValue: 0.15
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: coldSkillCacheInterval
+      value: 2
+    visuals:
+    - name: fxHeal
+      prefab: {fileID: 8187466884627082377, guid: b92b35cc703ff7442a864a35b69a0450, type: 3}
+  - kind: 18
+    title: "\u6C89\u7740\u7CBE\u7CB9"
+    description: "\u65BD\u653E\u6B64\u8BB0\u5FC6\u540E\u66B4\u51FB\u7387\u589E\u52A0
+      15%\uFF0C\u6301\u7EED 5 \u79D2\uFF1B\u53D7\u5230\u654C\u4EBA\u4F24\u5BB3\u540E\u7ED3\u675F\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Composure/Gem_R_Composure.prefab
+    icon: {fileID: 21300000, guid: 8457dc36d5494924080e08fc4a8bc403, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: critBonus
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 0.15
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: duration
+      value: 5
+    visuals:
+    - name: startEffect
+      prefab: {fileID: 2541973205357412300, guid: 83b13e9d1a9faf043a26bebfe67cf7ef, type: 3}
+    - name: endEffect
+      prefab: {fileID: 1252569098893700457, guid: 7e6889e996951d54ab94268ca2be5ed9, type: 3}
+  - kind: 19
+    title: "\u8D2A\u6B32\u7CBE\u7CB9"
+    description: "\u65BD\u653E\u6B64\u8BB0\u5FC6\u540E\u653B\u51FB\u529B\u589E\u52A0
+      10%\uFF0C\u653B\u51FB\u6548\u679C\u89E6\u53D1\u65F6\u56DE\u590D 4 \u4F53\u529B\uFF0C\u6301\u7EED
+      5 \u79D2\uFF1B\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Insatiable/Gem_R_Insatiable.prefab
+    icon: {fileID: 21300000, guid: 935267889672bde4d94de10f649342aa, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: healAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 0.6
+        baseValue: 4
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: bonusAttackDamagePercentage
+      value:
+        leveling: 2
+        scalingMultiplier: 0.5
+        baseValue: 10
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: duration
+      value: 5
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 7322665556979873721, guid: 50b3ce0c35edee44394c9d8ffa0b4ca5, type: 3}
+    - name: healEffect
+      prefab: {fileID: 130487597101270419, guid: 764f99c0f118a124db4571a704604d02, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 5750751083249425157, guid: 038ac1bc67d01f94e8aafc3881e60d86, type: 3}
+  - kind: 20
+    title: "\u5192\u9669\u7CBE\u7CB9"
+    description: "\u9996\u6B21\u8FDB\u5165\u65B0\u623F\u95F4\u65F6\uFF0C\u968F\u673A\u63D0\u5347\u540C\u8BB0\u5FC6\u69FD\u53E6\u4E00\u7CBE\u7CB9
+      10 \u54C1\u8D28\u5E76\u83B7\u5F97 15 \u91D1\u5E01\uFF1B\u91D1\u5E01\u968F\u54C1\u8D28\u6210\u957F\uFF0C\u8FD4\u56DE\u65E7\u623F\u95F4\u4E0D\u91CD\u590D\u89E6\u53D1\u3002"
+    source: Dew/Gems/Gem_R_Adventure/Gem_R_Adventure.prefab
+    icon: {fileID: 21300000, guid: 689f7d4a7c885ca42a1745acc30c46ea, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: upgradeGemAmount
+      value:
+        leveling: 0
+        scalingMultiplier: 0.5
+        baseValue: 10
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: goldAmount
+      value:
+        leveling: 2
+        scalingMultiplier: 0.25
+        baseValue: 15
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    visuals:
+    - name: fxReward
+      prefab: {fileID: 5008984272573200495, guid: 68961a54ce5d2a049a2bdebed124abfc, type: 3}
+  - kind: 21
+    title: "\u6D41\u52A8\u7CBE\u7CB9"
+    description: "\u81EA\u8EAB\u5149\u5C5E\u6027\u547D\u4E2D\u6309\u547D\u4E2D\u7CFB\u6570\u8FD4\u8FD8\u6B64\u8BB0\u5FC6
+      4% \u5269\u4F59\u51B7\u5374\uFF0C\u7EC8\u6781\u69FD\u6548\u679C\u4E3A 40%\uFF1B\u540C\u65F6\u8FD4\u8FD8\u69FD\u5185\u7CBE\u7CB9\u51B7\u5374\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_Flow/Gem_R_Flow.prefab
+    icon: {fileID: 21300000, guid: 534376cefd7a0b14f8b3d67d7125fd40, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 0
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: reduceRatio
+      value:
+        leveling: 2
+        scalingMultiplier: 0.5
+        baseValue: 0.04
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 0
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: ultRatio
+      value: 0.4
+    visuals:
+    - name: reduceCooldownEffect
+      prefab: {fileID: 8728125364020722732, guid: 5ddda0073a4c8c94d9a565a28911c60f, type: 3}
+  - kind: 22
+    title: "\u591C\u7A7A\u7CBE\u7CB9"
+    description: "\u6B64\u8BB0\u5FC6\u6BCF\u6B21\u547D\u4E2D\u83B7\u5F97 5 \u653B\u901F\uFF0C\u666E\u901A\u547D\u4E2D\u6700\u591A
+      10\uFF0C\u6697\u547D\u4E2D\u6700\u591A 20\uFF1B\u6301\u7EED 3 \u79D2\uFF0C\u968F\u54C1\u8D28\u6210\u957F\u3002"
+    source: Dew/Gems/Gem_R_NightSky/Gem_R_NightSky.prefab
+    icon: {fileID: 21300000, guid: daacc74e5593efd49b85227e0d857044, type: 2}
+    rangeEffect: {fileID: 0}
+    impact: {fileID: 0}
+    value: 0
+    radius: 0
+    healthThreshold: 0
+    rarity: 1
+    parameters:
+    - name: cooldownTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 3
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitTime
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 2
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: rateLimitCount
+      value:
+        leveling: 0
+        scalingMultiplier: 1
+        baseValue: 3
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: perHitAtkSpd
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 5
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: maxAtkSpdNormal
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 10
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    - name: maxAtkSpdDark
+      value:
+        leveling: 2
+        scalingMultiplier: 1
+        baseValue: 20
+        adFactor: 0
+        apFactor: 0
+        lvlFactor: 0
+        armorFactor: 0
+        addedHpFactor: 0
+        critPercentageFactor: 0
+    constants:
+    - name: isCooldownEnabled
+      value: 1
+    - name: isRateLimited
+      value: 0
+    - name: setNumberDisplay
+      value: 1
+    - name: enableStatBonus
+      value: 0
+    - name: excludeFromPool
+      value: 0
+    - name: useProcCoefficient
+      value: 0
+    - name: duration
+      value: 3
+    - name: budgetCost
+      value: 0
+    - name: isCleansable
+      value: 0
+    - name: isBeneficialBuff
+      value: 1
+    - name: isKilledByCrowdControlImmunity
+      value: 0
+    - name: scaleDurationByTenacity
+      value: 0
+    - name: _showIcon
+      value: 0
+    - name: iconOrder
+      value: 0
+    - name: hideOnWorldHealthBar
+      value: 0
+    - name: scaleSpeed
+      value: 2
+    visuals:
+    - name: statusEffect
+      prefab: {fileID: 8663154599607767984, guid: 09facbbcc52dce54aa1abac01d37548b, type: 3}
+  identityIcon: {fileID: 21300000, guid: 9e5d072e30e50cf4db4174ba5dda96e0, type: 2}
+  identityExplosion: {fileID: 1166099509941289021, guid: e636a1ad4e73e934b843b1297fc3ae2f, type: 3}
+  identityCharge: {fileID: 6868197466732982174, guid: 0bdd8cbfc723a7441a71994fa08cf436, type: 3}
+  identityFlight: {fileID: 2361889544922061994, guid: 363f08250323e924aa01c366d72f6524, type: 3}
+  identityImpact: {fileID: 6852696040607467969, guid: 22adb301dfa3fc940933038a9402a7a3, type: 3}
+  identityRadius: 5
+  gemQualityCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 3.0331635
+      outSlope: 3.0331635
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

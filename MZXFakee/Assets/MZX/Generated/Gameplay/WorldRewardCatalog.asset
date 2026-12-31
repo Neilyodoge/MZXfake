@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af8e5cd992fca134ba1f5fea64fdc91e, type: 3}
+  m_Name: WorldRewardCatalog
+  m_EditorClassIdentifier: 
+  memoryShrine: {fileID: 612107889675276901, guid: cff59432c6dc2c64b922f9bf2e7e6776, type: 3}
+  gemShrine: {fileID: 6581380611402871998, guid: 212a11a291b0b154bab4fa2dbd79a877, type: 3}
+  memoryModel: {fileID: 4950595877070390991, guid: 1c1e61e2861095942ae0d4ff66d734ec, type: 3}
+  gemModel: {fileID: 5788356221761985300, guid: 0a4abfac9f0b9874a8a542dafc3d742b, type: 3}
+  useDelay: 0.5
+  focusDistance: 3

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_SnowMountain_LivingShardsArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 7517424676686423872, guid: c87901e1de2dd514ab8d14bf575bcd16, type: 3}
+  idle: {fileID: 0}
+  run: {fileID: 0}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 0}
+  dodge: {fileID: 0}
+  hit: {fileID: 0}
+  death: {fileID: 0}
+  deathBehavior: 0
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 0}
+  attackTrim: {x: 0, y: 1}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 1
+  projectile: {fileID: 0}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 7183455768798723978, guid: e4b21f1c249cd9e4f8d43e7f1e3a1f27, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_SnowMountain_LivingShards/Mon_SnowMountain_LivingShards.prefab

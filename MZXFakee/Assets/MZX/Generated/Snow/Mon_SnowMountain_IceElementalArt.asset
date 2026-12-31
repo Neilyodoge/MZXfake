@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_SnowMountain_IceElementalArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 2082468746560230305, guid: 0edcee9eea5864d4f806d84f6a1cf585, type: 3}
+  idle: {fileID: 7400000, guid: 2d07bb7d01dc474428d05cc67c7acb60, type: 2}
+  run: {fileID: 7400000, guid: 745b9d9e657303642b65a36f06b62551, type: 2}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: 20fee832727911d488e59043c54d3cad, type: 2}
+  dodge: {fileID: 0}
+  hit: {fileID: 7400000, guid: 94df48387e794f949ac13220795976ca, type: 2}
+  death: {fileID: 7400000, guid: f93b49b8b73fbba4380c63018532b007, type: 2}
+  deathBehavior: 0
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 0}
+  attackTrim: {x: 0, y: 0.56571704}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 0.6
+  projectile: {fileID: 355572397405931661, guid: 9b3f64b243b94e04a893d36aad844510, type: 3}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 1651435720984500588, guid: 57c2618ca8e43b44b83d6ba96045206b, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_SnowMountain_IceElemental/Mon_SnowMountain_IceElemental.prefab

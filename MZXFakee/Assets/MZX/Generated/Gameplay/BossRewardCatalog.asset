@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3668dcf09227554ebcc02276d352515, type: 3}
+  m_Name: BossRewardCatalog
+  m_EditorClassIdentifier: 
+  soul: {fileID: 5457951942885889956, guid: a55331f93bee17b45be410d5c5979471, type: 3}
+  stardust: {fileID: 7961623413493165437, guid: 8230ffe8082f186419ce7e0e4e57ad7a, type: 3}
+  regen: {fileID: 1133189349104605784, guid: 21762106e0f16a94fb2f13010f2c64a3, type: 3}
+  upgradeProjectile: {fileID: 7418196379615905192, guid: 1565b4e899393f148859ee40d1775c27, type: 3}
+  healProjectile: {fileID: 9029531800905568385, guid: 257ddbc4449050c4f9a58afea61ebcb1, type: 3}
+  healEffect: {fileID: 1851324449452624668, guid: e67ce9d11a338004ebc61d6dd313da42, type: 3}
+  regenMax:
+  - 0.0025
+  - 0.025
+  - 1
+  - 1
+  regenLow:
+  - 0.005
+  - 0.05
+  - 1
+  - 1
+  stardustChance:
+  - 0.0004
+  - 0.001
+  - 0.002
+  - 0
+  deathDelay: 4
+  soulDelay: 0.75
+  upgradeHeight: 2.4
+  rewardDelay: 0
+  stardustDelay: 0.5
+  uniqueDelay: 0.3
+  unlockDelay: 0.4
+  goldMin: 20
+  goldMax: 30
+  dustMin: 30
+  dustMax: 40
+  bossStardust: 18
+  deathStardust: 5
+  addedQuality: 80
+  addedLevel: 1
+  healRatio: 0.125
+  healRange: 10
+  soulName: "\u8D1D\u5C14\u798F\u6885\u7279\u7684\u7075\u9B42"

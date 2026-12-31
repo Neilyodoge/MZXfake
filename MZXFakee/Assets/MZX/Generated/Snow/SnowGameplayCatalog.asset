@@ -1,0 +1,304 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4dc2a0aa8c0245408b41394337e4ebe, type: 3}
+  m_Name: SnowGameplayCatalog
+  m_EditorClassIdentifier: 
+  monsters:
+  - id: Mon_SnowMountain_SnowWolf
+    kind: 6
+    art: {fileID: 11400000, guid: 4e97c14c89552b640a3f9847ec335819, type: 2}
+    prefab: {fileID: 2026901952286536476, guid: 9817a0e622bc39141877c2762bef4802, type: 3}
+    health: 209
+    damage: 21
+    speed: 5.25
+    radius: 0.8
+    population: 1
+    range: 2
+    cooldown: 1.2
+    windup: 0.375
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities:
+    - id: At_Mon_SnowMountain_SnowWolf_Pounce
+      cooldown: 7.5
+      windup: 0.65
+      duration: 0.25
+      distance: 1.25
+      radius: 1
+      damageFactor: 1.5
+      animation: {fileID: 7400000, guid: 9d2a94a6b7767234fb90cd1fa952c65a, type: 2}
+      effect: {fileID: 5128843047599371683, guid: bd30ac4490fdd8d4c94756e92be62320, type: 3}
+  - id: Mon_SnowMountain_Scavenger
+    kind: 7
+    art: {fileID: 11400000, guid: 059d75dc422a49b49869d70471724089, type: 2}
+    prefab: {fileID: 2001016628431355714, guid: 4c8daeaba72657b4986bf0cabf656467, type: 3}
+    health: 250
+    damage: 22
+    speed: 5
+    radius: 0.65
+    population: 1
+    range: 3
+    cooldown: 1.25
+    windup: 0.45
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities:
+    - id: At_Mon_SnowMountain_Scavenger_Jump
+      cooldown: 4
+      windup: 0
+      duration: 0.275
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 7400000, guid: dba572c0460fdc74f9be35fc7a176de1, type: 2}
+      effect: {fileID: 1193734053169553932, guid: 5ec83c87d20084a42a88705ea39b557c, type: 3}
+    - id: At_Mon_SnowMountain_Scavenger_Throw
+      cooldown: 4.5
+      windup: 0.5
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 1
+      animation: {fileID: 7400000, guid: c1ae4410f82329841b10a5ee10fdd631, type: 2}
+      effect: {fileID: 3496660182952386142, guid: bce795c9fc8f79e489b6da776e7e4b1f, type: 3}
+  - id: Mon_SnowMountain_LivingShards
+    kind: 8
+    art: {fileID: 11400000, guid: 01aeff3c2119eea4c90c7863a361cb59, type: 2}
+    prefab: {fileID: 8700951857400464193, guid: 6d2e2eef362940e4eb581de1451e1f99, type: 3}
+    health: 80
+    damage: 20
+    speed: 4.4
+    radius: 0.4
+    population: 0.35
+    range: 12
+    cooldown: 4
+    windup: 1
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities: []
+  - id: Mon_SnowMountain_IceElemental
+    kind: 9
+    art: {fileID: 11400000, guid: 5306c9a2f648fda40b32b733d7dbeae6, type: 2}
+    prefab: {fileID: 2946193734427262933, guid: e091233c97dfc9544b898ec3bbb1520c, type: 3}
+    health: 435
+    damage: 28
+    speed: 5.5
+    radius: 1.15
+    population: 1.25
+    range: 3
+    cooldown: 1.75
+    windup: 0.65
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities:
+    - id: At_Mon_SnowMountain_IceElemental_DoubleSwipe
+      cooldown: 12
+      windup: 0.7
+      duration: 0.15
+      distance: 0
+      radius: 1
+      damageFactor: 1
+      animation: {fileID: 7400000, guid: c5cfa15af22004a448235b7debb93e2f, type: 2}
+      effect: {fileID: 0}
+    - id: At_Mon_SnowMountain_IceElemental_IceBreaker
+      cooldown: 8
+      windup: 0.8
+      duration: 0.25
+      distance: 1.25
+      radius: 2.75
+      damageFactor: 1
+      animation: {fileID: 7400000, guid: dbd35d69d93c3494c84f91f974627314, type: 2}
+      effect: {fileID: 4919872255274342759, guid: 30dc1da32557a2f448905d6ee46b30fd, type: 3}
+  - id: Mon_SnowMountain_VikingWarrior
+    kind: 10
+    art: {fileID: 11400000, guid: 11f12d1e6e0f22a4280e27acb6245c85, type: 2}
+    prefab: {fileID: 7618251975442549643, guid: c516a37b725979f46a04fe9ea87b0fad, type: 3}
+    health: 530
+    damage: 30
+    speed: 3
+    radius: 1.3
+    population: 1.5
+    range: 4
+    cooldown: 4
+    windup: 1.05
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities:
+    - id: At_Mon_SnowMountain_VikingWarrior_SpawnSword
+      cooldown: 10
+      windup: 0
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 0}
+      effect: {fileID: 7761063134846208848, guid: 2279fdbf2ddca5e478aa2c9bb83bd63f, type: 3}
+  - id: Mon_SnowMountain_BossSkoll
+    kind: 11
+    art: {fileID: 11400000, guid: 8a5e9770a6ebacf4a8b6ff229e8bbde7, type: 2}
+    prefab: {fileID: 286621410671609811, guid: 03d7be6db679bee4fb53a8441026adb7, type: 3}
+    health: 9200
+    damage: 45
+    speed: 4.4
+    radius: 0.85
+    population: 3
+    range: 18
+    cooldown: 2
+    windup: 0.01
+    projectileSpeed: 10
+    projectileRange: 20
+    abilities:
+    - id: At_Mon_SnowMountain_BossSkoll_AuraBlade
+      cooldown: 15
+      windup: 0.5
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 7400000, guid: 630a364fbfeecfc48896a38660c9764b, type: 2}
+      effect: {fileID: 391855893455313151, guid: 611f479cd202c8b45ba0c43e862e4302, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraExplosion
+      cooldown: 20
+      windup: 1.45
+      duration: 0.25
+      distance: 2.5
+      radius: 1
+      damageFactor: 4
+      animation: {fileID: 7400000, guid: 9979587530379bd4395b149237e4b54c, type: 2}
+      effect: {fileID: 5905246168818556747, guid: 4093fc790aee0a84180d429e7380b667, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraBladeRain
+      cooldown: 50
+      windup: 0.65
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      effect: {fileID: 6656623270739969609, guid: 64d4421d380d4ef42a70167213a0b86b, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraSlice
+      cooldown: 12
+      windup: 0.01
+      duration: 0.2
+      distance: 2
+      radius: 1
+      damageFactor: 3
+      animation: {fileID: 0}
+      effect: {fileID: 6322030797611862667, guid: b92f44771168a8a4ea47ad4575e41336, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_Capture
+      cooldown: 4
+      windup: 0.25
+      duration: 0.25
+      distance: 1.25
+      radius: 1
+      damageFactor: 1
+      animation: {fileID: 0}
+      effect: {fileID: 3085275004741549791, guid: b86bf2063f09e2f45be093400cd607a0, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_DeathFromAbove
+      cooldown: 50
+      windup: 0.65
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      effect: {fileID: 492712172007294239, guid: 264d48ebbfcf3194781696ee3a454d71, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_SummonArrow
+      cooldown: 20
+      windup: 0.7
+      duration: 0.25
+      distance: 0
+      radius: 0
+      damageFactor: 0
+      animation: {fileID: 7400000, guid: 3ac309452bc5d0b4d91ec6da2f600d35, type: 2}
+      effect: {fileID: 8943858033805602742, guid: 16817d8760eb75d47bc7427de73ef485, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_SummonSword
+      cooldown: 6
+      windup: 0
+      duration: 0.25
+      distance: 1.25
+      radius: 3.3
+      damageFactor: 1.65
+      animation: {fileID: 0}
+      effect: {fileID: 4859131834167783788, guid: 3a26c14756b1438498638c91abf95544, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_Swipe
+      cooldown: 8
+      windup: 0.7
+      duration: 0.25
+      distance: 1.5
+      radius: 1
+      damageFactor: 1.56
+      animation: {fileID: 7400000, guid: 07d2e5a65f2a8c34da9ac7717f6cb044, type: 2}
+      effect: {fileID: 6369188889531234941, guid: 3661a0bc9b723324eb32710089ba1c20, type: 3}
+    - id: At_Mon_SnowMountain_BossSkoll_Whirlwind
+      cooldown: 20
+      windup: 0.95
+      duration: 0.25
+      distance: 1.25
+      radius: 4.35
+      damageFactor: 0.75
+      animation: {fileID: 7400000, guid: 0efd87095e2530f42b78146f75cd7a12, type: 2}
+      effect: {fileID: 3203544466682179767, guid: c037149becc2bd249a7a50c546f7ff5f, type: 3}
+  rules:
+  - id: spawn_SnowMountain_Boss
+    initialDelay: {x: 0.25, y: 0.25}
+    population: {x: 0.1, y: 0.1}
+    threshold: {x: 0, y: 0}
+    wavesMin: 1
+    wavesMax: 1
+    timeoutMin: 12
+    timeoutMax: 16
+    spawnMin: 3
+    spawnMax: 10
+    isBoss: 1
+    entries:
+    - monster: Mon_SnowMountain_BossSkoll
+      chance: 1
+      countMin: 1
+      countMax: 1
+      minCleared: 0
+  - id: spawn_SnowMountain_Default
+    initialDelay: {x: 0, y: 0.5}
+    population: {x: 2.5, y: 3.5}
+    threshold: {x: 1, y: 3}
+    wavesMin: 2
+    wavesMax: 3
+    timeoutMin: 6
+    timeoutMax: 10
+    spawnMin: 3
+    spawnMax: 10
+    isBoss: 0
+    entries:
+    - monster: Mon_SnowMountain_LivingShards
+      chance: 0.5
+      countMin: 2
+      countMax: 4
+      minCleared: 0
+    - monster: Mon_SnowMountain_SnowWolf
+      chance: 0.75
+      countMin: 1
+      countMax: 2
+      minCleared: 0
+    - monster: Mon_SnowMountain_Scavenger
+      chance: 0.75
+      countMin: 1
+      countMax: 2
+      minCleared: 2
+    - monster: Mon_SnowMountain_IceElemental
+      chance: 0.5
+      countMin: 1
+      countMax: 2
+      minCleared: 3
+    - monster: Mon_SnowMountain_VikingWarrior
+      chance: 0.25
+      countMin: 1
+      countMax: 1
+      minCleared: 4

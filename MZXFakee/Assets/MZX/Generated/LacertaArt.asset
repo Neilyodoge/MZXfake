@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: LacertaArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 3905907338282732005, guid: b16c67246d386524988ae44b6514ae28, type: 3}
+  idle: {fileID: 7400000, guid: 56c2d1ed2f9c15240a284397253fe79f, type: 2}
+  run: {fileID: 7400000, guid: a818d3b13798d064cb743dc854f46276, type: 2}
+  runDirections:
+  - {fileID: 7400000, guid: a818d3b13798d064cb743dc854f46276, type: 2}
+  - {fileID: 7400000, guid: 11298ba4d18512647ac3a55832ffd744, type: 2}
+  - {fileID: 7400000, guid: 0414d107bb4b9a84aaf2da1856f6080e, type: 2}
+  - {fileID: 7400000, guid: 7477c26e987b1d14cbe647a19054ea7e, type: 2}
+  - {fileID: 7400000, guid: 650c0f7dc563a5e4687204970c326524, type: 2}
+  - {fileID: 7400000, guid: 0490466603613ab4dacccd572529efde, type: 2}
+  - {fileID: 7400000, guid: cb997d931f515854084d4016bac218e0, type: 2}
+  - {fileID: 7400000, guid: e8619c9c2a992f2418b340916f498051, type: 2}
+  cannonPrepare: {fileID: 7400000, guid: b7b3e1f2fdb277b4796987d08669bd6b, type: 2}
+  cannonFire: {fileID: 7400000, guid: 8db5a2637c8f3fd4f93742466515dc5b, type: 2}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: 15883019744c1b043a0b9a1583df728a, type: 2}
+  dodge: {fileID: 7400000, guid: c2821c320a2d59c40ab15b07662d265a, type: 2}
+  hit: {fileID: 7400000, guid: 09f25164d5efb7b4a8c726262a5d8a19, type: 2}
+  death: {fileID: 7400000, guid: 2f8e7dbc815f3234c876a6f744df9205, type: 2}
+  deathBehavior: 2
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 0}
+  attackTrim: {x: 0.05045045, y: 0.93333334}
+  dodgeTrim: {x: 0.35128573, y: 1.237062}
+  attackAnimationDuration: 1
+  projectile: {fileID: 1515639797125610802, guid: 82e17eed04324b34c8b698c392360303, type: 3}
+  burstProjectile: {fileID: 817591274779871003, guid: a55f5148cf8af4043bbf3ff317bda3ea, type: 3}
+  muzzleFlash: {fileID: 3827647898709152564, guid: 902d6991e46d9484e8e60ccfe20d1f87, type: 3}
+  hitEffect: {fileID: 1625783184095066677, guid: 03aa81bf20af61e4b92fcf8e172fb397, type: 3}
+  handCannonEffect: {fileID: 7848615290855874067, guid: 437b1f21b4a58de4e8287ff340ff5719, type: 3}
+  gunshot: {fileID: 8300000, guid: 9e02ccb214cfa534a890611c510e7ef9, type: 3}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Heroes/Hero_Lacerta/Skins/Skin_Lacerta_Default.prefab

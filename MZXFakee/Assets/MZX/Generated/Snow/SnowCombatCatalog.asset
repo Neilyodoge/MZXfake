@@ -1,0 +1,3330 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9f908e2ffb9374418493a74f61e3d8c, type: 3}
+  m_Name: SnowCombatCatalog
+  m_EditorClassIdentifier: 
+  attacks:
+  - id: At_Mon_SnowMountain_SnowWolf_Atk
+    cooldown: 1.2
+    windup: 0.3
+    delay: 0.075
+    range: 2
+    damageFactor: 0.8
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0.8
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 0
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 0
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.075
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 5861586358720272763, guid: c350674da4a690543bd5de46c4bd25b1, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 5137791011713467162, guid: c672c63f355150d43801a2dbb98c5eab, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 4760d3d1e4ac136448bd99d204b4ea68, type: 2}
+      trim: {x: 0, y: 0.21706206}
+      duration: 0.5
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_SnowWolf_Atk/Range
+      shape: 1
+      radius: 1
+      size: {x: 1, y: 2}
+      offset: {x: 0, y: 1}
+      points: []
+  - id: At_Mon_SnowMountain_SnowWolf_Pounce
+    cooldown: 7.5
+    windup: 0.65
+    delay: 0
+    range: 6.5
+    damageFactor: 1.5
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 1.5
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 0
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 0
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageGracePeriod
+      value: 0
+    - name: isDirectionMode
+      value: 1
+    - name: distance
+      value: 5.5
+    - name: duration
+      value: 0.4
+    - name: ease
+      value: 2
+    - name: rotateForward
+      value: 1
+    - name: affectedByMovementSpeed
+      value: 1
+    - name: useLinearSweep
+      value: 1
+    - name: canGoOverTerrain
+      value: 0
+    effects:
+    - name: startEffect
+      prefab: {fileID: 5931624547565807559, guid: f6445777d478c0e479b1a39e42a4496f, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 5312663116308745678, guid: a05d5e2fda238f54ea175f8aa89444a4, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 9d2a94a6b7767234fb90cd1fa952c65a, type: 2}
+      trim: {x: 0, y: 0.19878505}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_SnowWolf_Pounce/Range
+      shape: 1
+      radius: 1
+      size: {x: 1.25, y: 2.25}
+      offset: {x: 0, y: 1.5}
+      points: []
+  - id: At_Mon_SnowMountain_Scavenger_Atk
+    cooldown: 1.25
+    windup: 0.4
+    delay: 0.05
+    range: 3
+    damageFactor: 1
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 1
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 0
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 0
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 6268923733490137592, guid: 6f61b6ebf00f1164e973dc90817c153b, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 2195761889641526532, guid: 6d886e7791c58614fb4f45bf14566b74, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: d269d5fec67748a47859ef1b1cd29baf, type: 2}
+      trim: {x: 0, y: 0.25081703}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_Scavenger_Atk/Range
+      shape: 1
+      radius: 1
+      size: {x: 1.25, y: 3}
+      offset: {x: 0, y: 1.5}
+      points: []
+  - id: At_Mon_SnowMountain_Scavenger_Jump
+    cooldown: 4
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: duration
+      value: 0.275
+    - name: minRange
+      value: 5
+    - name: afterLandDelay
+      value: 0.2
+    - name: jumpStrength
+      value: 0.5
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 3394213808267310415, guid: 34b2fd4dae7240b449784821fddcd11b, type: 3}
+    - name: fxLand
+      prefab: {fileID: 843905846980116539, guid: 96379e1c3b9fb3a498d7298f3c3f899e, type: 3}
+    clips:
+    - name: animLand
+      clip: {fileID: 7400000, guid: 52b7cc253af18fa4e97f79c04baf11f0, type: 2}
+      trim: {x: 0.09706183, y: 1.0000038}
+      duration: 1
+      speed: 1
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: dba572c0460fdc74f9be35fc7a176de1, type: 2}
+      trim: {x: 0.3035035, y: 0.8333359}
+      duration: 0.5
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_Scavenger_Throw
+    cooldown: 4.5
+    windup: 0.5
+    delay: 0
+    range: 20
+    damageFactor: 1
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: mode
+      value: 1
+    - name: endDistance
+      value: 30
+    - name: start
+      value: 1
+    - name: startInFrontDistance
+      value: 0.75
+    - name: endsWithSameHeight
+      value: 1
+    - name: customEndHeight
+      value: 0
+    - name: rotationType
+      value: 1
+    - name: destroyOnComplete
+      value: 1
+    - name: killOnDissipate
+      value: 1
+    - name: serializedVersion
+      value: 2
+    - name: time
+      value: 0
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: time
+      value: 0.5
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: time
+      value: 1
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: m_PreInfinity
+      value: 2
+    - name: m_PostInfinity
+      value: 2
+    - name: m_RotationOrder
+      value: 4
+    - name: scaleVerticalOffsetOnLength
+      value: 0
+    - name: serializedVersion
+      value: 2
+    - name: time
+      value: 0
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: time
+      value: 0.5
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: time
+      value: 1
+    - name: value
+      value: 0
+    - name: inSlope
+      value: 0
+    - name: outSlope
+      value: 0
+    - name: weightedMode
+      value: 0
+    - name: inWeight
+      value: 0
+    - name: outWeight
+      value: 0
+    - name: m_PreInfinity
+      value: 2
+    - name: m_PostInfinity
+      value: 2
+    - name: m_RotationOrder
+      value: 4
+    - name: scaleHorizontalOffsetOnLength
+      value: 0
+    - name: collisionRadius
+      value: 0.75
+    - name: canCollideMidFlight
+      value: 1
+    - name: dissipateOnTerrain
+      value: 1
+    - name: targets
+      value: 6
+    - name: preserveCompleteEffectPositionAndRotation
+      value: 0
+    - name: use3DVelocity
+      value: 0
+    - name: _initialSpeed
+      value: 11
+    - name: _targetSpeed
+      value: 11
+    - name: _acceleration
+      value: 0
+    - name: enableRandomCurve
+      value: 0
+    - name: randomCurveMagnitude
+      value: 3
+    - name: ensurePositiveY
+      value: 1
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 1
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    effects:
+    - name: effectOnFly
+      prefab: {fileID: 3856606175294901634, guid: 258a92990035c0f448f815fc20a660ad, type: 3}
+    - name: effectOnEntity
+      prefab: {fileID: 6282591118459845200, guid: 83eba202b7b21d94a810380fed86b52c, type: 3}
+    - name: effectOnDissipate
+      prefab: {fileID: 7022953462276060906, guid: 83a76f2e3c0c43c45877b752dc26b7a8, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: c1ae4410f82329841b10a5ee10fdd631, type: 2}
+      trim: {x: 0, y: 0.66370016}
+      duration: 1
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_LivingShards_Atk
+    cooldown: 4
+    windup: 0
+    delay: 1
+    range: 12
+    damageFactor: 1
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: castDelay
+      value: 1
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 1
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    effects:
+    - name: telegraph
+      prefab: {fileID: 5714233324727433323, guid: 7ead7a2da2f39aa409828d6b6d706a59, type: 3}
+    - name: fxAtk
+      prefab: {fileID: 5648685630637813304, guid: a21eb83a2034b464abce408fcc397e77, type: 3}
+    - name: fxHit
+      prefab: {fileID: 7732276979080247352, guid: fe9e53f81239f58429b697bf54b8943b, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 0
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_LivingShards_Atk/Range
+      shape: 0
+      radius: 1.2
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: At_Mon_SnowMountain_IceElemental_Atk
+    cooldown: 1.75
+    windup: 0.6
+    delay: 0.05
+    range: 3
+    damageFactor: 1.1
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1.1
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 0.2
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 4416793702128345841, guid: 81cc937a5a98d2146b241bb61b5f297b, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 1037691802107504002, guid: 0b8977cd7ff02db4089911c4764cbb0d, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 20fee832727911d488e59043c54d3cad, type: 2}
+      trim: {x: 0, y: 0.56571704}
+      duration: 0.6
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_IceElemental_Atk/Range
+      shape: 0
+      radius: 1.3
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 1.48}
+      points: []
+  - id: At_Mon_SnowMountain_IceElemental_DoubleSwipe
+    cooldown: 12
+    windup: 0.7
+    delay: 0
+    range: 7
+    damageFactor: 1
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: swipeCount
+      value: 2
+    - name: duration
+      value: 0.15
+    - name: ease
+      value: 2
+    - name: rotateForward
+      value: 1
+    - name: affectedByMovementSpeed
+      value: 0
+    - name: useLinearSweep
+      value: 1
+    - name: canGoOverTerrain
+      value: 0
+    - name: duration
+      value: 0.2
+    - name: ease
+      value: 2
+    - name: rotateForward
+      value: 1
+    - name: affectedByMovementSpeed
+      value: 0
+    - name: useLinearSweep
+      value: 1
+    - name: canGoOverTerrain
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: coldChance
+      value: 0.2
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 1
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    effects: []
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: c5cfa15af22004a448235b7debb93e2f, type: 2}
+      trim: {x: 0, y: 0.320725}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_IceElemental_DoubleSwipe/Range
+      shape: 2
+      radius: 1
+      size: {x: 2, y: 4.5}
+      offset: {x: 0, y: 2.25}
+      points:
+      - {x: 2, y: 2}
+      - {x: 0, y: 0}
+      - {x: -2, y: 2}
+      - {x: -1.2, y: 5.5}
+      - {x: 1.2, y: 5.5}
+  - id: At_Mon_SnowMountain_IceElemental_IceBreaker
+    cooldown: 8
+    windup: 0.8
+    delay: 0
+    range: 8
+    damageFactor: 1
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 0
+    - name: destroyWhenDone
+      value: 0
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 0.2
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0
+    - name: knockupStrength
+      value: 1.5
+    - name: subExplosionCount
+      value: 5
+    - name: startSubExplosionDistance
+      value: 5
+    - name: perExplosionDistance
+      value: 2.3
+    - name: perExplosionInterval
+      value: 0.22
+    - name: initDelay
+      value: 0.22
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 6316973004799928123, guid: dab4dfbe5233dc242b034710337c71a8, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 1092863576995426883, guid: 286a0cbbc0bd3764284409a2d7807e33, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: dbd35d69d93c3494c84f91f974627314, type: 2}
+      trim: {x: 0, y: 0.75655156}
+      duration: 0.9
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_IceElemental_IceBreaker/Range
+      shape: 0
+      radius: 2.75
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: At_Mon_SnowMountain_VikingWarrior_Atk
+    cooldown: 4
+    windup: 1
+    delay: 0.05
+    range: 4
+    damageFactor: 0.95
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0.95
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 1
+    - name: useDirectionOfCast
+      value: 1
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    - name: stunDuration
+      value: 0.8
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 944719843866554762, guid: 07c5cea5564798d499716c95bdedcc43, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 3115784228129600223, guid: 608543d29c592724cb8aa7ac047bd5c5, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 764fe9ce197a7f1419ddfcdf2b1c13ec, type: 2}
+      trim: {x: 0, y: 0.15631254}
+      duration: 1.5
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_VikingWarrior_Atk/Range
+      shape: 1
+      radius: 1
+      size: {x: 4.5, y: 5.5}
+      offset: {x: 0, y: 2}
+      points: []
+  - id: At_Mon_SnowMountain_VikingWarrior_SpawnSword
+    cooldown: 10
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: delay
+      value: 1.5
+    effects:
+    - name: startEffect
+      prefab: {fileID: 854263552794159860, guid: 69bc90a7984823b478a6a5cdfb812016, type: 3}
+    - name: fxTelegraph
+      prefab: {fileID: 8380412591861869278, guid: ad7abaaf6d101b94a8d114844e6415ff, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 0
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_Atk
+    cooldown: 2
+    windup: 0.01
+    delay: 0
+    range: 18
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: dashMinDistance
+      value: 5
+    - name: dashLengthOffset
+      value: -2.5
+    - name: dashEase
+      value: 2
+    - name: dashSpeed
+      value: 30
+    - name: atkPrepareDuration
+      value: 0.5
+    - name: swipeChance
+      value: 0.7
+    - name: postAttackBeforeSwipeDelay
+      value: 0.25
+    - name: postAttackDelay
+      value: 0.6
+    effects:
+    - name: fxDash
+      prefab: {fileID: 355849454091833719, guid: ba95658ea2877cf46920da1cf2f38127, type: 3}
+    - name: fxAtkPrepareAttached
+      prefab: {fileID: 1711755490022649934, guid: d3ee19dd5e71c6248870aa73af00ce97, type: 3}
+    - name: fxAtkPrepareTelegraph
+      prefab: {fileID: 1360357024124873808, guid: c37f10535c9308f41a9af917d5c3ddd0, type: 3}
+    clips:
+    - name: animDash
+      clip: {fileID: 7400000, guid: 5189a11e946569c42a0364440247fbc5, type: 2}
+      trim: {x: 0, y: 0.10918197}
+      duration: 5
+      speed: 1
+    - name: animAtkPrepare
+      clip: {fileID: 7400000, guid: 5189a11e946569c42a0364440247fbc5, type: 2}
+      trim: {x: 0, y: 0.235073}
+      duration: 1
+      speed: 1
+    - name: animAtkCast
+      clip: {fileID: 7400000, guid: 5189a11e946569c42a0364440247fbc5, type: 2}
+      trim: {x: 0.07484804, y: 0.83019435}
+      duration: 1.5
+      speed: 1
+    animation:
+      name: animDash
+      clip: {fileID: 7400000, guid: 5189a11e946569c42a0364440247fbc5, type: 2}
+      trim: {x: 0, y: 0.10918197}
+      duration: 5
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_AuraBlade
+    cooldown: 15
+    windup: 0.5
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: bladeCount
+      value: 8
+    - name: delay
+      value: 1
+    - name: interval
+      value: 0.05
+    effects:
+    - name: startEffect
+      prefab: {fileID: 3515265670939032167, guid: ad9a173b64675fe4d91b20e854e681b6, type: 3}
+    - name: telegraph
+      prefab: {fileID: 5857896321845786953, guid: b42cbe17fa928864f8793f5939236aef, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 630a364fbfeecfc48896a38660c9764b, type: 2}
+      trim: {x: 0.043494444, y: 0.13324484}
+      duration: 1.5
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_AuraExplosion
+    cooldown: 20
+    windup: 1.45
+    delay: 0.05
+    range: 8
+    damageFactor: 4
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 0
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 4
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 1
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 2
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 1
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 2.5
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    - name: afterAtkCount
+      value: 5
+    - name: distEachAtk
+      value: 3
+    - name: firstDelay
+      value: 0.55
+    - name: interval
+      value: 0.15
+    - name: endAnimDelay
+      value: 0.1
+    - name: postDelay
+      value: 1.75
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 7323012299761311445, guid: 26353c2029a26cc48859fc176993ef90, type: 3}
+    - name: endEffect
+      prefab: {fileID: 4952872621786615819, guid: 395e76b532255674cb8d994ef5049bb8, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 3870245645101095938, guid: 5c4a4b8de3fff3d4781f8488f89dddd4, type: 3}
+    - name: mainEffectAfterDelay
+      prefab: {fileID: 8619746683013595988, guid: 19db3b5fa10faaa4bb34d4e1e9628730, type: 3}
+    - name: fxTelegraph
+      prefab: {fileID: 7079454835369018598, guid: 4d4228f388f68f3458f56f77caacf7dc, type: 3}
+    - name: fxCast
+      prefab: {fileID: 8452640400482530586, guid: fdba518497ca0e04982012077ca08c3e, type: 3}
+    clips:
+    - name: clip
+      clip: {fileID: 7400000, guid: 9979587530379bd4395b149237e4b54c, type: 2}
+      trim: {x: 1.897006, y: 2.7592816}
+      duration: 1
+      speed: 1
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 9979587530379bd4395b149237e4b54c, type: 2}
+      trim: {x: 0, y: 1.120958}
+      duration: 1.5
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_AuraExplosion_Spawner/range
+      shape: 1
+      radius: 1
+      size: {x: 3.8, y: 60}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: At_Mon_SnowMountain_BossSkoll_AuraBladeRain
+    cooldown: 50
+    windup: 0.65
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: startDelay
+      value: 1
+    - name: postDelay
+      value: 1.5
+    - name: ascendTime
+      value: 0.25
+    - name: descendDelay
+      value: 3.5
+    - name: descendTime
+      value: 0.1
+    - name: followStartRandomMag
+      value: 5
+    - name: followDuration
+      value: 1.85
+    - name: followSpeed
+      value: 4
+    - name: bladeCount
+      value: 4
+    - name: bladeCount
+      value: 5
+    - name: bladeCount
+      value: 8
+    - name: bladeCount
+      value: 8
+    - name: bladeCount
+      value: 12
+    - name: bladeCount
+      value: 15
+    - name: bladeCount
+      value: 15
+    - name: bladeCount
+      value: 25
+    effects:
+    - name: startEffect
+      prefab: {fileID: 8317526527999345202, guid: c4d8be39ac3fcef418ba631e22194b77, type: 3}
+    - name: fxAscend
+      prefab: {fileID: 8855806126941558935, guid: f9f0184bd8dcc7c4da5574c7ee782c1f, type: 3}
+    - name: fxDescend
+      prefab: {fileID: 2479709139874842217, guid: 2ed2512c059204d44a7d96cdcc98f7da, type: 3}
+    - name: fxFollowTelegraph
+      prefab: {fileID: 6283785218333613341, guid: 0c08667fdc95b0b4e90ae7d736bd0787, type: 3}
+    clips:
+    - name: ascendClip
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0.21748996, y: 0.5638786}
+      duration: 1.25
+      speed: 1
+    - name: descendClip
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0, y: 0.6666667}
+      duration: 1
+      speed: 1
+    - name: landClip
+      clip: {fileID: 7400000, guid: 3ff005c94f0780e4f9901d8c22fa59a1, type: 2}
+      trim: {x: 0.13265103, y: 0.6666667}
+      duration: 1
+      speed: 1
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0, y: 0.12826866}
+      duration: 0.75
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_AuraSlice
+    cooldown: 12
+    windup: 0.01
+    delay: 0
+    range: 0
+    damageFactor: 3
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: delay
+      value: 0.7
+    - name: postDelay
+      value: 0.25
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 3
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: distance
+      value: 2
+    - name: duration
+      value: 0.2
+    - name: ignoreTenacity
+      value: 0
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 1747040945154200813, guid: 167b224c3d435b04a815d7a170b646a5, type: 3}
+    - name: startEffect
+      prefab: {fileID: 200038928534630280, guid: 4516e2a61fb6a934a905a7022f61f39b, type: 3}
+    - name: fxHit
+      prefab: {fileID: 7712471664180946493, guid: d25e76fd3f015494b8e1d498463f3034, type: 3}
+    - name: fxTelegraph
+      prefab: {fileID: 5691916291502968828, guid: f4ee5521ce1b2db4d98ba20ce5f88231, type: 3}
+    - name: fxInstance
+      prefab: {fileID: 555203715828244097, guid: e0789d60a8b1d1f47b6aaea0a6d8b90e, type: 3}
+    clips:
+    - name: clip
+      clip: {fileID: 7400000, guid: 32d5e9af558c54043a7632cf64a5a857, type: 2}
+      trim: {x: 0.7472262, y: 0.9759689}
+      duration: 0.3
+      speed: 1
+    animation:
+      name: clip
+      clip: {fileID: 7400000, guid: 32d5e9af558c54043a7632cf64a5a857, type: 2}
+      trim: {x: 0.7472262, y: 0.9759689}
+      duration: 0.3
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_AuraSlice/range
+      shape: 1
+      radius: 1
+      size: {x: 23, y: 2.5}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: At_Mon_SnowMountain_BossSkoll_Capture
+    cooldown: 4
+    windup: 0.25
+    delay: 0.05
+    range: 0
+    damageFactor: 1
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 3
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    - name: pullEase
+      value: 2
+    - name: randomMagnitude
+      value: 0.5
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 939395107091321595, guid: 6893682a72395954a989e210694ab4da, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 4063960457276270524, guid: 4eb822511078ac0499d2abfb2250ec85, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 0
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_Capture/Range
+      shape: 2
+      radius: 1
+      size: {x: 2, y: 5}
+      offset: {x: 0, y: 2.5}
+      points:
+      - {x: 3.4, y: 6.292}
+      - {x: 0, y: 7.2600007}
+      - {x: -3.4, y: 6.292}
+      - {x: -2.42, y: 2.42}
+      - {x: 0, y: 0}
+      - {x: 2.42, y: 2.42}
+  - id: At_Mon_SnowMountain_BossSkoll_DeathFromAbove
+    cooldown: 50
+    windup: 0.65
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: ascendTime
+      value: 0.25
+    - name: ascendHeight
+      value: 20
+    - name: delay0
+      value: 0.75
+    - name: patternSwordWaves
+      value: 3
+    - name: atHeroSwordWavesSolo
+      value: 2
+    - name: atHeroSwordWavesMultiplayerPerPlayer
+      value: 1
+    - name: atHeroRandomMag
+      value: 3.5
+    - name: perWaveDelay
+      value: 0.8
+    - name: delay1
+      value: 1.5
+    - name: followDuration
+      value: 1.85
+    - name: followStartRandomMag
+      value: 5
+    - name: followSpeed
+      value: 4
+    - name: descendTime
+      value: 0.1
+    - name: resetWhirlwind
+      value: 1
+    - name: postDaze
+      value: 1
+    effects:
+    - name: startEffect
+      prefab: {fileID: 9215425117748408696, guid: ce011e5ae8695a34f961ae3b7311f8f9, type: 3}
+    - name: fxFollowTelegraph
+      prefab: {fileID: 949202094730109805, guid: a53d91b13d3c91349be74f71429250c9, type: 3}
+    clips:
+    - name: animAscend
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0.21748996, y: 0.5638786}
+      duration: 1.25
+      speed: 1
+    - name: animDescendFalling
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0, y: 0.6666667}
+      duration: 1
+      speed: 1
+    - name: animLand
+      clip: {fileID: 7400000, guid: 3ff005c94f0780e4f9901d8c22fa59a1, type: 2}
+      trim: {x: 0.13265103, y: 0.6666667}
+      duration: 1
+      speed: 1
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 6cbe2d0667342c14d850ea7fa454b715, type: 2}
+      trim: {x: 0, y: 0.12826866}
+      duration: 0.75
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_SummonArrow
+    cooldown: 20
+    windup: 0.7
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0.01
+    - name: budgetCost
+      value: 0
+    - name: spawnCount
+      value: 5
+    - name: interval
+      value: 0.25
+    effects:
+    - name: startEffectNoStop
+      prefab: {fileID: 4464715545908659417, guid: 7ade6426911d1084ca351eaa358e6989, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 3ac309452bc5d0b4d91ec6da2f600d35, type: 2}
+      trim: {x: 0, y: 0.89421165}
+      duration: 1
+      speed: 1
+    shapes: []
+  - id: At_Mon_SnowMountain_BossSkoll_SummonSword
+    cooldown: 6
+    windup: 0
+    delay: 1
+    range: 0
+    damageFactor: 1.65
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1.65
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 1
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 8534449903868665059, guid: 4e854a95e0b666f4c932ac944f71e371, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 3580207846266942595, guid: 5db26e477c005d04fb5ec9f85acdb7b6, type: 3}
+    - name: mainEffectAfterDelay
+      prefab: {fileID: 3332524815827893516, guid: 5104037cd2790b34d927d8fdada6dc9e, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 0
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_Sword/Range
+      shape: 0
+      radius: 3.3
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: At_Mon_SnowMountain_BossSkoll_Swipe
+    cooldown: 8
+    windup: 0.7
+    delay: 0.05
+    range: 12
+    damageFactor: 1.56
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 1
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1.56
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 2
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 1
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.5
+    - name: duration
+      value: 0.35
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 1470168763301069511, guid: 8e96b1681188dcb42aab85fbe113a40d, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 6608807098654488257, guid: 7cc12d8978429754d8e2d0f3e277df51, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 07d2e5a65f2a8c34da9ac7717f6cb044, type: 2}
+      trim: {x: 0.1297497, y: 0.23942101}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_Swipe/Range
+      shape: 2
+      radius: 1
+      size: {x: 1.75, y: 6}
+      offset: {x: 0, y: 2.5}
+      points:
+      - {x: 3.49, y: 1.6}
+      - {x: 2.96, y: 4}
+      - {x: 0, y: 5.52}
+      - {x: -3.01, y: 4.2}
+      - {x: -3.53, y: 1.91}
+      - {x: 0, y: 0.7}
+  - id: At_Mon_SnowMountain_BossSkoll_Whirlwind
+    cooldown: 20
+    windup: 0.95
+    delay: 0
+    range: 0
+    damageFactor: 0.75
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: -1
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 2
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 0.75
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 0.5
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: duration
+      value: 4
+    - name: selfSlowAmount
+      value: 0
+    - name: tickInterval
+      value: 0.25
+    - name: postDelay
+      value: 1
+    - name: spinSpeed
+      value: 1400
+    effects:
+    - name: startEffect
+      prefab: {fileID: 6412641884057790225, guid: 87eee63527506644cb58f3e01322ea0b, type: 3}
+    - name: endEffect
+      prefab: {fileID: 2054304949277605339, guid: be74acb261d96524fad5fc1e070ad780, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 7725420587264489423, guid: a079640e1b251e94f956eea60256f1c8, type: 3}
+    clips:
+    - name: animSpin
+      clip: {fileID: 7400000, guid: 96af15d3f5f23754aa9ce4f22163f0d2, type: 2}
+      trim: {x: 1.7344325, y: 1.7864239}
+      duration: 10
+      speed: 1
+    - name: animSpinEnd
+      clip: {fileID: 7400000, guid: f8bd5d9e58b98f640a37577d56b9b7a5, type: 2}
+      trim: {x: 0.6856387, y: 1.1}
+      duration: 1.5
+      speed: 1
+    animation:
+      name: 
+      clip: {fileID: 7400000, guid: 0efd87095e2530f42b78146f75cd7a12, type: 2}
+      trim: {x: 0, y: 0.16460003}
+      duration: 1.1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_Whirlwind/Range
+      shape: 0
+      radius: 4.35
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_IceElemental_MiniBossAtkFlavour
+    cooldown: 0
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 0
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: subExplosionCount
+      value: 5
+    - name: startSubExplosionDistance
+      value: 5
+    - name: perExplosionDistance
+      value: 2.3
+    - name: perExplosionInterval
+      value: 0.15
+    - name: initDelay
+      value: 0.15
+    effects: []
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes: []
+  - id: Ai_Mon_SnowMountain_IceElemental_IceBreaker_SubExplosion
+    cooldown: 0
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 0.7
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 0
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0.7
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 0.2
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0
+    - name: knockupStrength
+      value: 1.2
+    - name: pullDistance
+      value: 3.5
+    - name: pullDuration
+      value: 0.6
+    - name: pullEase
+      value: 2
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 7564141656236103230, guid: 1e2c67eddf9daf84580b4f4af3b683d8, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 4621403301439695373, guid: 04f783b0d90229640a8812bbb84a9c62, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_IceElemental_IceBreaker_SubExplosion/Range
+      shape: 0
+      radius: 1.5
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_VikingWarrior_Sword
+    cooldown: 0
+    windup: 0
+    delay: 0.1
+    range: 0
+    damageFactor: 1
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 1
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 0
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 0.7
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.1
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 2618445619188396010, guid: fa57b622df6525b40997229f02005e1a, type: 3}
+    - name: mainEffectAfterDelay
+      prefab: {fileID: 5068014295948237497, guid: 7739bcbeea06bf24aa2eb63e1259bf43, type: 3}
+    - name: fxMain
+      prefab: {fileID: 8483368266374555197, guid: 2eb9132921be3634b81820be0a1163ec, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_VikingWarrior_Sword/Range
+      shape: 0
+      radius: 2.8
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_BossSkoll_Atk_Damage
+    cooldown: 0
+    windup: 0
+    delay: 0.05
+    range: 0
+    damageFactor: 1.3
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 1
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1.3
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 2
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 1.5
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 1
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 2.5
+    - name: duration
+      value: 0.5
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 3849175621272944975, guid: c0c6ae774af641347aad13230654443d, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 6728785339841980640, guid: cfa29ab8764116e45ad67187a7b2fa16, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_Atk_Damage/Range
+      shape: 2
+      radius: 1
+      size: {x: 1.75, y: 6}
+      offset: {x: 0, y: 2.5}
+      points:
+      - {x: 0.7, y: 3}
+      - {x: 0.7, y: 5.5}
+      - {x: -0.7, y: 5.5}
+      - {x: -0.7, y: 3}
+      - {x: -0.35, y: 0.2}
+      - {x: 0.35, y: 0.2}
+  - id: Ai_Mon_SnowMountain_BossSkoll_AuraBlade
+    cooldown: 0
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 2.5
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 2.5
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: delay
+      value: 0.1
+    - name: knockUpStrength
+      value: 1
+    effects:
+    - name: cutEffect
+      prefab: {fileID: 4458691172421475638, guid: ba9301325e351fc4186d5328f3ba0211, type: 3}
+    - name: hitEffect
+      prefab: {fileID: 8742187083049967296, guid: 9bdf368c72feaf54384e99c962750c0f, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_AuraBlade/Range
+      shape: 1
+      radius: 1
+      size: {x: 23, y: 2.25}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_BossSkoll_AuraExplosion_AfterAtk
+    cooldown: 0
+    windup: 0
+    delay: 1
+    range: 0
+    damageFactor: 2.7
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 2.7
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 1
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 2
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 1
+    effects:
+    - name: mainEffectAfterDelay
+      prefab: {fileID: 467252265222307080, guid: 11cd8a768ca9cdc45a39c4c4235fc5ac, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_AuraExplosion_AfterAtk/range
+      shape: 1
+      radius: 1
+      size: {x: 2.25, y: 45}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_BossSkoll_AuraBladeRain_Instance
+    cooldown: 0
+    windup: 0
+    delay: 0.9
+    range: 0
+    damageFactor: 2
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 2
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 1
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 1.5
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.9
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 9143458423450512852, guid: edda28ce40681b549a3fdd07fffa87f7, type: 3}
+    - name: mainEffectAfterDelay
+      prefab: {fileID: 400384425141616057, guid: c6f0681695853ad468cbc050be38e6e1, type: 3}
+    - name: fxTelegraph
+      prefab: {fileID: 5511774662099374763, guid: 6e228d3c4d458d74698c82cc09cd5bbe, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_AuraBladeRain_Instance/Range
+      shape: 1
+      radius: 1
+      size: {x: 23, y: 2.25}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_BossSkoll_DeathFromAbove_Land
+    cooldown: 0
+    windup: 0
+    delay: 0.05
+    range: 0
+    damageFactor: 1.65
+    cold: 1
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0
+    - name: budgetCost
+      value: 0
+    - name: targets
+      value: 6
+    - name: duplicateCheck
+      value: 0
+    - name: cooldownTime
+      value: 0.25
+    - name: cancelIfCasterDead
+      value: 1
+    - name: destroyWhenDone
+      value: 1
+    - name: type
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 1.65
+    - name: apFactor
+      value: 0
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: multiplyDamageByMaxHp
+      value: 0
+    - name: procCoefficient
+      value: 1
+    - name: origin
+      value: 0
+    - name: isDamageOverTime
+      value: 0
+    - name: forceMergeNumbers
+      value: 0
+    - name: attackEffect
+      value: 0
+    - name: attackEffectType
+      value: 2
+    - name: useChannel
+      value: 0
+    - name: destroyIfChannelCanceled
+      value: 0
+    - name: duration
+      value: 0.25
+    - name: blockedActions
+      value: 15
+    - name: uncancellableTime
+      value: 0
+    - name: isMovementAbility
+      value: 0
+    - name: allowWhileDashing
+      value: 0
+    - name: allowWhileDodging
+      value: 1
+    - name: allowWhileDisabled
+      value: 0
+    - name: knockupAmount
+      value: 2
+    - name: applyElemental
+      value: 1
+    - name: elementalChance
+      value: 1
+    - name: elemental
+      value: 1
+    - name: doKnockback
+      value: 0
+    - name: useDirectionOfCast
+      value: 0
+    - name: closeEnemyMultiplier
+      value: 1
+    - name: closeEnemyDistanceThreshold
+      value: 4
+    - name: distance
+      value: 1.25
+    - name: duration
+      value: 0.25
+    - name: ignoreTenacity
+      value: 0
+    - name: heroDamageMultiplier
+      value: 1
+    - name: monsterDamageMultiplier
+      value: 1
+    - name: affectedByAttackSpeed
+      value: 0
+    - name: strengthMultiplier
+      value: 1
+    - name: damageDelay
+      value: 0.05
+    - name: stunDuration
+      value: 1.5
+    effects:
+    - name: hitEffect
+      prefab: {fileID: 5427005648517942861, guid: 52f56cb446259ea46aeb97f18c8c8176, type: 3}
+    - name: mainEffect
+      prefab: {fileID: 7905693882592792686, guid: 7ef75af2d1ec8ea4a9d1d05ddc2023f0, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_DeathFromAbove_Land/Range
+      shape: 0
+      radius: 4.5
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  - id: Ai_Mon_SnowMountain_BossSkoll_SummonArrow_Instance
+    cooldown: 0
+    windup: 0
+    delay: 0
+    range: 0
+    damageFactor: 4
+    cold: 0
+    numbers:
+    - name: syncDirection
+      value: 0
+    - name: syncMode
+      value: 0
+    - name: syncInterval
+      value: 0.01
+    - name: budgetCost
+      value: 0
+    - name: delay
+      value: 1.35
+    - name: duration
+      value: 8
+    - name: tickDmgRange
+      value: 4.5
+    - name: tickInterval
+      value: 0.5
+    - name: distance
+      value: 1.5
+    - name: duration
+      value: 0.15
+    - name: ignoreTenacity
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 4
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    - name: leveling
+      value: 0
+    - name: scalingMultiplier
+      value: 1
+    - name: baseValue
+      value: 0
+    - name: adFactor
+      value: 0
+    - name: apFactor
+      value: 0.7
+    - name: lvlFactor
+      value: 0
+    - name: armorFactor
+      value: 0
+    - name: addedHpFactor
+      value: 0
+    - name: critPercentageFactor
+      value: 0
+    effects:
+    - name: fxTelegraph
+      prefab: {fileID: 2381007563040302142, guid: 080f8f7e935464e4f9fb859130eb73f6, type: 3}
+    - name: fxInstance
+      prefab: {fileID: 7580489272263492328, guid: e042b67bfd5080a4a94b559d42ba8202, type: 3}
+    - name: fxHit
+      prefab: {fileID: 62411737549417178, guid: 013a29c815fc6e64481294128642e505, type: 3}
+    - name: fxTickHit
+      prefab: {fileID: 3398102432484391290, guid: cee60a3367351854b92c1021d62558f9, type: 3}
+    clips: []
+    animation:
+      name: 
+      clip: {fileID: 0}
+      trim: {x: 0, y: 1}
+      duration: 1
+      speed: 1
+    shapes:
+    - path: Ai_Mon_SnowMountain_BossSkoll_SummonArrow_Instance/Explosion Range
+      shape: 0
+      radius: 5.5
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+    - path: Ai_Mon_SnowMountain_BossSkoll_SummonArrow_Instance/Tick Range
+      shape: 0
+      radius: 4.5
+      size: {x: 1, y: 1}
+      offset: {x: 0, y: 0}
+      points: []
+  monsters:
+  - id: Mon_SnowMountain_SnowWolf
+    pool: []
+  - id: Mon_SnowMountain_Scavenger
+    pool: []
+  - id: Mon_SnowMountain_LivingShards
+    pool: []
+  - id: Mon_SnowMountain_IceElemental
+    pool: []
+  - id: Mon_SnowMountain_VikingWarrior
+    pool: []
+  - id: Mon_SnowMountain_BossSkoll
+    pool:
+    - id: At_Mon_SnowMountain_BossSkoll_Swipe
+      chance: 1
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraBlade
+      chance: 0.4
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_SummonSword
+      chance: 0.3
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_DeathFromAbove
+      chance: 1
+      conditional: 1
+      health: {x: 0, y: 0.6666667}
+    - id: At_Mon_SnowMountain_BossSkoll_Whirlwind
+      chance: 1
+      conditional: 1
+      health: {x: 0, y: 0.3333334}
+    - id: At_Mon_SnowMountain_BossSkoll_Swipe
+      chance: 1
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraSlice
+      chance: 0.45
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_SummonArrow
+      chance: 0.35
+      conditional: 0
+      health: {x: 0, y: 1}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraExplosion
+      chance: 0.4
+      conditional: 1
+      health: {x: 0, y: 0.4444}
+    - id: At_Mon_SnowMountain_BossSkoll_AuraBladeRain
+      chance: 1
+      conditional: 1
+      health: {x: 0, y: 0.66667}

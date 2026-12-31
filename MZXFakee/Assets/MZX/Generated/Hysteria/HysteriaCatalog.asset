@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 01c26db590e873a4596537547a2293d7, type: 3}
+  m_Name: HysteriaCatalog
+  m_EditorClassIdentifier: 
+  channel: 0.5
+  duration: 6
+  interval: 0.55
+  damageDelay: 0.05
+  adFactor: 1
+  damageScaling: 1
+  healAD: 0.125
+  healScaling: 0.35
+  healThreshold: 0.4
+  healAmp: 1.5
+  procCoefficient: 0.6
+  dashDistance: 1.6
+  dashDuration: 0.125
+  knockbackDistance: 1.25
+  knockbackDuration: 0.25
+  closeKnockbackMultiplier: 2.5
+  closeKnockbackDistance: 2
+  dropChance: 0.1
+  forestLevelMin: 1
+  forestLevelMax: 1
+  range:
+    shape: 2
+    radius: 1
+    size: {x: 1, y: 1}
+    offset: {x: 0, y: 0}
+    points:
+    - {x: 0.09, y: -1.11}
+    - {x: 2.12, y: 0.02}
+    - {x: 3.07, y: 4.12}
+    - {x: 0, y: 5}
+    - {x: -3.07, y: 4.12}
+    - {x: -2.12, y: -0.02}
+  effects:
+  - key: St_U_Hysteria.effectOnCast
+    prefab: {fileID: 4162293781390174679, guid: 07e65a330d9dc504a987c365254c3292, type: 3}
+  - key: Se_U_Hysteria.startEffect
+    prefab: {fileID: 6293430227497971895, guid: 1cb29739884a09d4391a9ce06d1dad1d, type: 3}
+  - key: Se_U_Hysteria.endEffect
+    prefab: {fileID: 3809108774834896063, guid: 18ae0fad29f8ad94b9f7c783185acf7b, type: 3}
+  - key: Se_U_Hysteria.startEffectVictim
+    prefab: {fileID: 8015491043650821715, guid: 16d715914d63dd94eb7591cef7dd7e08, type: 3}
+  - key: Ai_U_Hysteria_Claw.fxLeft
+    prefab: {fileID: 6801593269667839030, guid: 32bc9229358f0c9458b0c622215ea1ef, type: 3}
+  - key: Ai_U_Hysteria_Claw.fxRight
+    prefab: {fileID: 4225277118864138556, guid: 6c32de676f7703c408afb4b95e036861, type: 3}
+  - key: Ai_U_Hysteria_Claw.hitEffect
+    prefab: {fileID: 799909724340517227, guid: b650cefd50cf6d54baf8a1957b18cc34, type: 3}
+  animations:
+  - key: startAnim
+    entries:
+    - clip: {fileID: 7400000, guid: d41374af894f46f4fbee37c37e56a285, type: 2}
+      start: 0
+      end: 0.3516188
+      duration: 2
+      ease: 5
+  - key: endAnim
+    entries:
+    - clip: {fileID: 7400000, guid: d41374af894f46f4fbee37c37e56a285, type: 2}
+      start: 0.31339937
+      end: 2.8333335
+      duration: 1.5
+      ease: 0
+  - key: animLeft
+    entries:
+    - clip: {fileID: 7400000, guid: dcf0613b3a7249c46be84c85a91aa3f8, type: 2}
+      start: 0.72961235
+      end: 1.1954892
+      duration: 0.8
+      ease: 2
+  - key: animRight
+    entries:
+    - clip: {fileID: 7400000, guid: 3279ed5c9e5912d42b99d831312c1562, type: 2}
+      start: 0.73718095
+      end: 1.333835
+      duration: 0.8
+      ease: 2

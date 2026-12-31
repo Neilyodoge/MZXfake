@@ -1,0 +1,147 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: matEndWave
+  m_Shader: {fileID: 4800000, guid: 14b519c3a4660e84fbd6ee2c23f493f4, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _SOFTEDGES_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  - _USEDEPTH_ON
+  - _USEFRESNEL_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    RenderType: Transparent
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Flow:
+        m_Texture: {fileID: 2800000, guid: 7ad529516c06c5d4f81a15e5d662f516, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXFlowTex:
+        m_Texture: {fileID: 2800000, guid: 7ad529516c06c5d4f81a15e5d662f516, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXMainTex:
+        m_Texture: {fileID: 2800000, guid: 06f595542c6f4ed48929056a91db7edc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXMaskTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXNoiseTex:
+        m_Texture: {fileID: 2800000, guid: 7758656162b2cb4448cda675868067d4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MZXRamp:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: 06f595542c6f4ed48929056a91db7edc, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Noise:
+        m_Texture: {fileID: 2800000, guid: 7758656162b2cb4448cda675868067d4, type: 3}
+        m_Scale: {x: 1, y: 2}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 88d98ae0090c4a046a8e19d733ddc704, type: 3}
+        m_Scale: {x: 0.5, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _BumpScale: 1
+    - _Cull: 0
+    - _CullMode: 0
+    - _Cutoff: 0.5
+    - _Depthpower: 1
+    - _DetailNormalMapScale: 1
+    - _Distortionpower: 0.02
+    - _DstBlend: 10
+    - _Emission: 1
+    - _Fresnelclamp: 5
+    - _Fresnelpower: 5
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _MZXDissolve: 0
+    - _MZXDistortionBound: 1
+    - _MZXDistortionPower: 0
+    - _MZXEmission: 1
+    - _MZXHasUV2: 0
+    - _MZXMaskBound: 0
+    - _MZXNoiseBound: 1
+    - _MZXRampEnabled: 0
+    - _MZXScreenDistortion: 0
+    - _MZXSecondMaskBound: 0
+    - _MZXSoftDistance: 1
+    - _MZXZTest: 4
+    - _Metallic: 0
+    - _Mode: 0
+    - _OcclusionStrength: 1
+    - _Opacity: 2
+    - _Parallax: 0.02
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _SmoothnessTextureChannel: 0
+    - _Softedges: 1
+    - _SpecularHighlights: 1
+    - _SrcBlend: 5
+    - _UVSec: 0
+    - _UseNoiseRandomUV: 1
+    - _Usecenterglow: 0
+    - _Usedepth: 1
+    - _Usefresnel: 1
+    - _ZWrite: 0
+    - __dirty: 1
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _DistortionSpeedXYPowerZ: {r: 0.1, g: 0.2, b: -0.2, a: 0}
+    - _DistortionSpeedXYPowerZStrenghtW: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FlowTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _MZXColor: {r: 1, g: 1, b: 1, a: 1}
+    - _MZXMaskChannel: {r: 1, g: 0, b: 0, a: 0}
+    - _MZXUVSpeed: {r: 0, g: 1.5, b: 0, a: 0}
+    - _MainTexTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _MaskTiling: {r: 1, g: 1, b: 0, a: 0}
+    - _NoiseTiling: {r: 1, g: 2, b: 0, a: 0}
+    - _NoisespeedUV: {r: 0, g: 1, b: 0, a: 0}
+    - _NormalMapTiling: {r: 0.5, g: 1, b: 0, a: 0}
+    - _SpeedMainTexUVNoiseUV: {r: 0.1, g: 1, b: 0, a: 0}
+    - _SpeedMainTexUVNoiseZW: {r: 0, g: 1.5, b: 0, a: 0}
+    - _TintColor: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

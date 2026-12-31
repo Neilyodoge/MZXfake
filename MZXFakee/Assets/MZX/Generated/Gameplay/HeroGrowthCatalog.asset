@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c8593bbfff48934dad98286014250a6, type: 3}
+  m_Name: HeroGrowthCatalog
+  m_EditorClassIdentifier: 
+  maxLevel: 30
+  baseHealth: 220
+  baseAD: 43
+  baseAP: 41
+  healthFlat: 0
+  healthPercent: 20
+  adFlat: 1
+  apFlat: 1
+  expDeviation: 0.1
+  goldDeviation: 0.1
+  expGlobalMultiplier: 1
+  monsterTypes: 000000000100000001000000010000000100000003000000010000000100000000000000010000000100000003000000
+  goldByType:
+  - 0.15
+  - 0.8
+  - 30
+  - 0
+  expByType:
+  - 0.25
+  - 1
+  - 8
+  - 16
+  experiencePickups:
+  - {fileID: 4427607289544153590, guid: 502a92c02201f7048bec36b8845ebb48, type: 3}
+  - {fileID: 8546765391996539102, guid: b47fbec9853d7be4aa71fdbc4f13eaed, type: 3}
+  - {fileID: 2034669304527721930, guid: f193ad5b20101f94aa01805b35e7b022, type: 3}
+  goldPickups:
+  - {fileID: 6168957623879271543, guid: 00565505da465e845827b72d16367b27, type: 3}
+  - {fileID: 2406491628683682451, guid: a725df0533830bb4483fadcb88afafa5, type: 3}
+  - {fileID: 742540526635941400, guid: fff4bc8db9a25fe4285ab09cb78a0f34, type: 3}
+  levelUpEffect: {fileID: 7020324839047094022, guid: 3363a4f9cdf6d674b99db975b07c423c, type: 3}

@@ -1,0 +1,178 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a24f6e108b90a4408acd553ac2a995f, type: 3}
+  m_Name: SnowRoomCatalog
+  m_EditorClassIdentifier: 
+  rooms:
+  - id: Room_SnowMountain_Boss_0
+    environment: {fileID: 4796739076938927410, guid: b18537ba599c79a4e8410117ae009c98, type: 3}
+    heroSpawn: {x: 36.1, y: 5.084997, z: -51.3}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+  - id: Room_SnowMountain_Combat_0
+    environment: {fileID: 6073626927971490320, guid: 1a53399607429c6499dad40a182e20de, type: 3}
+    heroSpawn: {x: 6.34, y: 10.105497, z: -27.29}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 100
+    - 230
+    - 320
+  - id: Room_SnowMountain_Combat_0_1
+    environment: {fileID: 1553616195351641770, guid: 50827fa7af686964fafc6ee86bd209ac, type: 3}
+    heroSpawn: {x: 15.8263855, y: 10.083921, z: -55.55524}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 200
+    - 260
+    - 320
+  - id: Room_SnowMountain_Combat_0_2
+    environment: {fileID: 4392946203732927599, guid: b9dbbcbc642bd8d44aee5d53eec6560c, type: 3}
+    heroSpawn: {x: -26.13, y: 10.128218, z: 69.02}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 110
+    - 180
+    - 230
+    - 330
+  - id: Room_SnowMountain_Combat_2
+    environment: {fileID: 8319308201984432123, guid: 96b2c8dcb7c38544cb76be3d8f4f31c8, type: 3}
+    heroSpawn: {x: 44.71, y: 10.150415, z: 57.73}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 190
+  - id: Room_SnowMountain_Combat_2_1
+    environment: {fileID: 6152051643838464895, guid: 5b8f1cf3b67f9ea4d83ef77ef5ea3037, type: 3}
+    heroSpawn: {x: 52.34, y: 10.105497, z: 12.04}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 140
+    - 200
+    - 260
+    - 320
+  - id: Room_SnowMountain_Combat_2_2
+    environment: {fileID: 3940268769477733073, guid: 310e8d70cd62ba545b9d07f698281472, type: 3}
+    heroSpawn: {x: 84.62, y: 10.11009, z: -64.55}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 190
+  - id: Room_SnowMountain_Combat_3
+    environment: {fileID: 7522730672400414750, guid: f33dc88a50962cf4e92f14ce4e0c3399, type: 3}
+    heroSpawn: {x: -1.1, y: 11.584999, z: -45.4}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 180
+  - id: Room_SnowMountain_Combat_3_1
+    environment: {fileID: 1542619579603604504, guid: aa16c1b45af1e1447b9fb971325e8fe6, type: 3}
+    heroSpawn: {x: 23.6, y: 11.584999, z: -12.8}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 250
+    - 320
+  - id: Room_SnowMountain_Combat_3_2
+    environment: {fileID: 5927545437802956212, guid: 76a7ca60eaa500848a8971dfbc26e3d9, type: 3}
+    heroSpawn: {x: 0.16, y: 11.584999, z: -20.55}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 200
+  - id: Room_SnowMountain_Combat_4
+    environment: {fileID: 4532649420503252259, guid: f5766caf37836e046b2b173fe5c982c7, type: 3}
+    heroSpawn: {x: -73.97, y: 13.385, z: -4}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 310
+  - id: Room_SnowMountain_Combat_4_1
+    environment: {fileID: 1835369702797348021, guid: 441fcf657c696ff448e6c73a86bf4081, type: 3}
+    heroSpawn: {x: -70.55, y: 13.385, z: 17.35}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 100
+    - 170
+    - 290
+  - id: Room_SnowMountain_Combat_4_2
+    environment: {fileID: 7228305286490196908, guid: 3492fb23c018f2a44b7a96a519c0b966, type: 3}
+    heroSpawn: {x: -26.16, y: 13.377222, z: -31.53}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 45
+    - 120
+    - 200
+    - 290
+  - id: Room_SnowMountain_Shop_0
+    environment: {fileID: 150543487320154034, guid: 77632a228cc25f04ba998f91496b4a83, type: 3}
+    heroSpawn: {x: 35.6, y: 10.091646, z: 74.22}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 60
+    - 300
+    - 330
+  - id: Room_SnowMountain_Shop_1
+    environment: {fileID: 6832246058088082224, guid: 182eb8b5d8b407245a2eb754f22148a7, type: 3}
+    heroSpawn: {x: 64.04, y: 12.144334, z: 53.63}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 60
+    - 320
+  - id: Room_SnowMountain_Shop_2
+    environment: {fileID: 420597456946817973, guid: 13222dcc1d1b19d4f8c2a96e85be6249, type: 3}
+    heroSpawn: {x: -66.8, y: 10.161006, z: 83.5}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 60
+    - 150
+    - 250
+  - id: Room_SnowMountain_Shop_4
+    environment: {fileID: 8352102524216850041, guid: cac0454b2a3d30c46a184bcd271723b8, type: 3}
+    heroSpawn: {x: -74.12, y: 13.385, z: -45.26}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0
+    - 60
+    - 130
+    - 200
+    - 300
+  - id: Room_SnowMountain_Start_0
+    environment: {fileID: 5073528837005586615, guid: f213184606ffb8548bcbacc2a7e4745f, type: 3}
+    heroSpawn: {x: -3.25, y: 24.000872, z: -48.78}
+    heroRotation: {x: -0, y: -0, z: -0, w: 1}
+    cameraAngles:
+    - 0

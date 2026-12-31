@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_SnowMountain_ScavengerArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 8169422110348969472, guid: 5be00d58e9aa3f94fa7c65b48786244e, type: 3}
+  idle: {fileID: 7400000, guid: abd67f4009e61b844a216d0cc1a4d837, type: 2}
+  run: {fileID: 7400000, guid: 87ce62aaa1d7e3b4a9222a5cee72bfdc, type: 2}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: d269d5fec67748a47859ef1b1cd29baf, type: 2}
+  dodge: {fileID: 0}
+  hit: {fileID: 7400000, guid: e29a48feec0baab40869d803e35f1edd, type: 2}
+  death: {fileID: 7400000, guid: 98091c7492187ab48a1b476af3433d79, type: 2}
+  deathBehavior: 0
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 0}
+  attackTrim: {x: 0, y: 0.25081703}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 1
+  projectile: {fileID: 0}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 496928095351050401, guid: 53bcae8f97b103340b45fdb0f5368f8e, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_SnowMountain_Scavenger/Mon_SnowMountain_Scavenger.prefab

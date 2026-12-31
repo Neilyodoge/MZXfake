@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_SnowMountain_VikingWarriorArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 5615961623342017532, guid: c439def97a0292b4fbf61abc3052a586, type: 3}
+  idle: {fileID: 7400000, guid: c5c538fdfd7704c41aafe8d728a147a0, type: 2}
+  run: {fileID: 7400000, guid: 89a949b3e9137ef45a653c6870a720dc, type: 2}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: 764fe9ce197a7f1419ddfcdf2b1c13ec, type: 2}
+  dodge: {fileID: 0}
+  hit: {fileID: 7400000, guid: cc294323cc823454684f69ed013f65d5, type: 2}
+  death: {fileID: 7400000, guid: 22a6fe56f0858c24b876b9d59e7eba1c, type: 2}
+  deathBehavior: 0
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 0}
+  attackTrim: {x: 0, y: 0.15631254}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 1.5
+  projectile: {fileID: 0}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 1170692572173072304, guid: 899b62d1cdf431942854a8dad0abec3d, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_SnowMountain_VikingWarrior/Mon_SnowMountain_VikingWarrior.prefab

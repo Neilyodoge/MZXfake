@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6ccbc055e97456e4f847b16eea6a1cf8, type: 3}
+  m_Name: MZXAdvancedRenderingVerification
+  m_EditorClassIdentifier: 
+  galaxies:
+  - {fileID: 2100000, guid: 601e1ed0ef8c3384e9c4b0f0a0783dcb, type: 2}
+  - {fileID: 2100000, guid: d4cdfe798c745cc49a191c7b087df070, type: 2}
+  - {fileID: 2100000, guid: 630fa304c93cc8e4cbd426a4ef891510, type: 2}
+  - {fileID: 2100000, guid: 667640fae9cb2c64bbcb7724cb8a3f15, type: 2}
+  - {fileID: 2100000, guid: 9548da8d37041c240af3112d196eaf56, type: 2}
+  - {fileID: 2100000, guid: a9f1f370d6cf6c2419b2ad21c24375a4, type: 2}
+  - {fileID: 2100000, guid: eca6a7707c4530144bd304a92dc78e3c, type: 2}
+  entities:
+  - {fileID: 2100000, guid: 3581eeae79e38794bbfeb69db4185d87, type: 2}
+  - {fileID: 2100000, guid: 13d1f7128069c504c872a30951e06adf, type: 2}
+  forest: {fileID: 11400000, guid: e5b5703791a57fc42abe299ce7ffd006, type: 2}
+  depthProbe: {fileID: 4800000, guid: 2f5ee768ebd18bc4d99c1b2180ae9eb8, type: 3}

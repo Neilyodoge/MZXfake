@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_Forest_SpiderWarriorArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 5949327307861882338, guid: ceb33545a83675843aebd992b117235a, type: 3}
+  idle: {fileID: 7400000, guid: a16bf1b04a45abf40ad7a114de6be6c3, type: 2}
+  run: {fileID: 7400000, guid: a053a0e446db73f4ea0d3b08c5f8d3cc, type: 2}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: 48cd54b609e925644a39efcc8b77a618, type: 2}
+  dodge: {fileID: 0}
+  hit: {fileID: 7400000, guid: 8081ca603d7ec15488f7e1450d213a17, type: 2}
+  death: {fileID: 7400000, guid: 889369f4b3a71404a87f27ca16505a5f, type: 2}
+  deathBehavior: 1
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 8584634923652938002, guid: 6dcfd5c0f4e556349a27f38e1b3cb336, type: 3}
+  attackTrim: {x: 0, y: 0.4100544}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 0.9
+  projectile: {fileID: 5836228752898326616, guid: d0af0e51ca03437469245d775ce8faaf, type: 3}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 2383084400084173255, guid: 1e1adfd9e168bad4094724e6da27cebd, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_Forest_SpiderWarrior/Mon_Forest_SpiderWarrior.prefab

@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad17533bab56bcc44a97efc801496fcf, type: 3}
+  m_Name: Mon_Forest_ScarabArt
+  m_EditorClassIdentifier: 
+  model: {fileID: 621013281456389202, guid: 0ecead14c9a57354e9bbff17ce057585, type: 3}
+  idle: {fileID: 7400000, guid: 04c5e62147c9f654fb50767d2c41d618, type: 2}
+  run: {fileID: 7400000, guid: 65ff5fded9f63574bb54f031676cdc95, type: 2}
+  runDirections: []
+  cannonPrepare: {fileID: 0}
+  cannonFire: {fileID: 0}
+  cannonPrepareTrim: {x: 0, y: 0.9333334}
+  cannonFireTrim: {x: 0.07228459, y: 0.6855806}
+  attack: {fileID: 7400000, guid: 5c1055d2179e1e640ace49a8be8ff0da, type: 2}
+  dodge: {fileID: 0}
+  hit: {fileID: 7400000, guid: c5376cf9942b6d744824067fd8f2d259, type: 2}
+  death: {fileID: 7400000, guid: c396ffa8d9d240547bdcd589cdf133dc, type: 2}
+  deathBehavior: 1
+  deathDelay: 0.2
+  deathDuration: 1
+  deathSpeed: 1
+  goldDissolve: 0
+  deathEffect: {fileID: 7981819886658228802, guid: d63d36030d4e3a14fbc85357188daf0d, type: 3}
+  attackTrim: {x: 0, y: 1}
+  dodgeTrim: {x: 0, y: 1}
+  attackAnimationDuration: 0.7
+  projectile: {fileID: 5674779861977236853, guid: a65872e79989bef44a00aebf26faf264, type: 3}
+  burstProjectile: {fileID: 0}
+  muzzleFlash: {fileID: 0}
+  hitEffect: {fileID: 1501270364487426227, guid: 0f987b2210ed16041b181e2360622b1f, type: 3}
+  handCannonEffect: {fileID: 0}
+  gunshot: {fileID: 0}
+  sourceVersion: r.1.4.1.2_s
+  sourceAssetPath: Dew/Monsters/Mon_Forest_Scarab/Mon_Forest_Scarab.prefab

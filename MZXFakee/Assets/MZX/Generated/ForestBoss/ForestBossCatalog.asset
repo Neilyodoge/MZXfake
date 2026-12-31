@@ -1,0 +1,1034 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5101e2fd5d388ed4f88c5dbfa926777b, type: 3}
+  m_Name: ForestBossCatalog
+  m_EditorClassIdentifier: 
+  startCooldown: 8
+  delayedChance: 0.35
+  attackDamage: 40
+  abilityPower: 40
+  hardVariant: 0
+  abilities:
+  - id: Ai_Mon_Forest_BossDemon_AltSkill_LineAtk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_AltSkill/Ai_Mon_Forest_BossDemon_AltSkill_LineAtk.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: duplicateCheck
+      value: 0
+    - key: cooldownTime
+      value: 0.25
+    - key: cancelIfCasterDead
+      value: 1
+    - key: destroyWhenDone
+      value: 1
+    - key: type
+      value: 0
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 2.5
+    - key: multiplyDamageByMaxHp
+      value: 0
+    - key: procCoefficient
+      value: 1
+    - key: origin
+      value: 1
+    - key: isDamageOverTime
+      value: 0
+    - key: forceMergeNumbers
+      value: 0
+    - key: attackEffect
+      value: 0
+    - key: attackEffectType
+      value: 2
+    - key: useChannel
+      value: 0
+    - key: destroyIfChannelCanceled
+      value: 0
+    - key: knockupAmount
+      value: 0
+    - key: applyElemental
+      value: 0
+    - key: elementalChance
+      value: 1
+    - key: elemental
+      value: 0
+    - key: doKnockback
+      value: 1
+    - key: useDirectionOfCast
+      value: 0
+    - key: closeEnemyMultiplier
+      value: 1
+    - key: closeEnemyDistanceThreshold
+      value: 4
+    - key: knockbackSettings.distance
+      value: 3
+    - key: knockbackSettings.duration
+      value: 0.15
+    - key: knockbackSettings.ignoreTenacity
+      value: 0
+    - key: heroDamageMultiplier
+      value: 1
+    - key: monsterDamageMultiplier
+      value: 1
+    - key: affectedByAttackSpeed
+      value: 0
+    - key: strengthMultiplier
+      value: 1
+    - key: damageDelay
+      value: 1.5
+    effects:
+    - key: hitEffect
+      prefab: {fileID: 3991193286674016833, guid: 4052ef7ec467e384b91c382db84b1dd7, type: 3}
+    - key: mainEffectAfterDelay
+      prefab: {fileID: 3576419128758879102, guid: f9374c58055a2ef48bd5e93aa0501333, type: 3}
+    - key: fxReady
+      prefab: {fileID: 8783424545456283386, guid: 53c65c44302d2824285b371fa6f13958, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 1
+        radius: 1
+        size: {x: 3, y: 17}
+        offset: {x: 0, y: 0}
+        points: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_AltSkill_LineAtk_Spawner
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_AltSkill/Ai_Mon_Forest_BossDemon_AltSkill_LineAtk_Spawner.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: waves
+      value: 4
+    - key: perWaveCount
+      value: 10
+    - key: startDelay
+      value: 1
+    - key: waveInterval
+      value: 2
+    - key: postDelay
+      value: 1.25
+    effects:
+    - key: startEffect
+      prefab: {fileID: 8696435451468714410, guid: 40a5f3f60838a0746957b5b306eee3f3, type: 3}
+    - key: fxSpawn
+      prefab: {fileID: 6996594911830310923, guid: 76f397cb95c2351459aff3d6743da5d1, type: 3}
+    animations:
+    - key: eachWaveAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 4524ca1f1da02564ba04f266e0d4a145, type: 2}
+        start: 0.80474335
+        end: 1.6250292
+        duration: 2
+        ease: 0
+    ranges: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_AltSkill_Stomp
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_AltSkill/Ai_Mon_Forest_BossDemon_AltSkill_Stomp.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: rotDuration
+      value: 1.55
+    - key: rotSpeed
+      value: 120
+    - key: maxRotSpeedMult
+      value: 5
+    - key: minRotSpeedMult
+      value: 1
+    - key: rotDistanceThreshold
+      value: 4
+    - key: stompAfterDelay
+      value: 0.45
+    - key: stompCount
+      value: 3
+    - key: treeCount
+      value: 20
+    - key: treeInterval
+      value: 0.01
+    - key: treeRadius
+      value: 1
+    - key: startWidth
+      value: 1.5
+    - key: endWidth
+      value: 10
+    - key: bendPower
+      value: 8
+    - key: maxBendAngle
+      value: 60
+    - key: distance
+      value: 18
+    - key: spreadCurve
+      value: 0.8
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 3
+    - key: radius
+      value: 5
+    effects:
+    - key: fxStompReady
+      prefab: {fileID: 716212910330558992, guid: 9041f7cc62fd1404bbfa4eb0b50e93be, type: 3}
+    - key: fxStomp
+      prefab: {fileID: 2247759185361940174, guid: 0138f0f99f9592d4498751306c7a6df2, type: 3}
+    - key: fxTarget
+      prefab: {fileID: 8567665356418208443, guid: 66b893648617e074ab5d0200ab096d42, type: 3}
+    - key: fxHit
+      prefab: {fileID: 4626549063781087645, guid: a63de0f0880f58a4aa1cba9046ab9797, type: 3}
+    animations:
+    - key: readyAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 8c3252d115c330744ba9f3edd0b36b2f, type: 2}
+        start: 0
+        end: 1.5089821
+        duration: 3
+        ease: 2
+    - key: stompAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 8c3252d115c330744ba9f3edd0b36b2f, type: 2}
+        start: 1.5425152
+        end: 3.3532941
+        duration: 3
+        ease: 2
+    ranges: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_AltSkill_Stomp_Tree
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_AltSkill/Ai_Mon_Forest_BossDemon_AltSkill_Stomp_Tree.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: duplicateCheck
+      value: 0
+    - key: cooldownTime
+      value: 0.25
+    - key: cancelIfCasterDead
+      value: 1
+    - key: destroyWhenDone
+      value: 1
+    - key: type
+      value: 0
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 1.875
+    - key: multiplyDamageByMaxHp
+      value: 0
+    - key: procCoefficient
+      value: 1
+    - key: origin
+      value: 0
+    - key: isDamageOverTime
+      value: 0
+    - key: forceMergeNumbers
+      value: 0
+    - key: attackEffect
+      value: 0
+    - key: attackEffectType
+      value: 2
+    - key: useChannel
+      value: 0
+    - key: destroyIfChannelCanceled
+      value: 0
+    - key: knockupAmount
+      value: 2.5
+    - key: applyElemental
+      value: 0
+    - key: elementalChance
+      value: 1
+    - key: elemental
+      value: 0
+    - key: doKnockback
+      value: 0
+    - key: useDirectionOfCast
+      value: 0
+    - key: closeEnemyMultiplier
+      value: 1
+    - key: closeEnemyDistanceThreshold
+      value: 4
+    - key: knockbackSettings.distance
+      value: 1.25
+    - key: knockbackSettings.duration
+      value: 0.25
+    - key: knockbackSettings.ignoreTenacity
+      value: 0
+    - key: heroDamageMultiplier
+      value: 1
+    - key: monsterDamageMultiplier
+      value: 1
+    - key: affectedByAttackSpeed
+      value: 0
+    - key: strengthMultiplier
+      value: 1
+    - key: damageDelay
+      value: 0.75
+    effects:
+    - key: mainEffectAfterDelay
+      prefab: {fileID: 8759203730198458435, guid: 1d1225649edd28c419c31c3cab7d274f, type: 3}
+    - key: fxTelegraph
+      prefab: {fileID: 3647645836423434307, guid: bc4736ad0ea3161428bcb28f99e155af, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 0
+        radius: 1.75
+        size: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        points: []
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_AltSkill
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_AltSkill/At_Mon_Forest_BossDemon_AltSkill.prefab
+    values: []
+    effects: []
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 15
+      channel: 0.25
+      postDelay: 0
+      range: 14
+      instance: Ai_Mon_Forest_BossDemon_AltSkill_LineAtk_Spawner
+      start:
+      - clip: {fileID: 7400000, guid: a38e3106f75df88438a447fe1cd98661, type: 2}
+        start: 0.8692609
+        end: 1.7258118
+        duration: 3
+        ease: 0
+      end: []
+    - cooldown: 15
+      channel: 0.25
+      postDelay: 0
+      range: 14
+      instance: Ai_Mon_Forest_BossDemon_AltSkill_Stomp
+      start: []
+      end: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_Atk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Atk/Ai_Mon_Forest_BossDemon_Atk.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: duplicateCheck
+      value: 0
+    - key: cooldownTime
+      value: 0.25
+    - key: cancelIfCasterDead
+      value: 1
+    - key: destroyWhenDone
+      value: 1
+    - key: type
+      value: 0
+    - key: damageAD
+      value: 1
+    - key: damageAP
+      value: 0
+    - key: multiplyDamageByMaxHp
+      value: 0
+    - key: procCoefficient
+      value: 1
+    - key: origin
+      value: 0
+    - key: isDamageOverTime
+      value: 0
+    - key: forceMergeNumbers
+      value: 0
+    - key: attackEffect
+      value: 0
+    - key: attackEffectType
+      value: 2
+    - key: useChannel
+      value: 0
+    - key: destroyIfChannelCanceled
+      value: 0
+    - key: knockupAmount
+      value: 0
+    - key: applyElemental
+      value: 0
+    - key: elementalChance
+      value: 1
+    - key: elemental
+      value: 0
+    - key: doKnockback
+      value: 1
+    - key: useDirectionOfCast
+      value: 0
+    - key: closeEnemyMultiplier
+      value: 1
+    - key: closeEnemyDistanceThreshold
+      value: 4
+    - key: knockbackSettings.distance
+      value: 2
+    - key: knockbackSettings.duration
+      value: 0.5
+    - key: knockbackSettings.ignoreTenacity
+      value: 0
+    - key: heroDamageMultiplier
+      value: 1
+    - key: monsterDamageMultiplier
+      value: 1
+    - key: affectedByAttackSpeed
+      value: 0
+    - key: strengthMultiplier
+      value: 1
+    - key: damageGracePeriod
+      value: 0
+    - key: isDirectionMode
+      value: 1
+    - key: dash.distance
+      value: 5
+    - key: dash.duration
+      value: 0.15
+    - key: dash.ease
+      value: 2
+    - key: dash.rotateForward
+      value: 1
+    - key: dash.affectedByMovementSpeed
+      value: 0
+    - key: dash.useLinearSweep
+      value: 1
+    - key: dash.canGoOverTerrain
+      value: 0
+    effects:
+    - key: hitEffect
+      prefab: {fileID: 7713601739815561470, guid: 90af2918e6fe84c4fb75244e888ea462, type: 3}
+    - key: mainEffect
+      prefab: {fileID: 4687332732058928233, guid: 131f73d3ee12e644783904ea08b90dcc, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 1
+        radius: 1
+        size: {x: 1.5, y: 3}
+        offset: {x: 0, y: 1.5}
+        points:
+        - {x: 0.8, y: 3}
+        - {x: 0.8, y: 5}
+        - {x: -0.8, y: 5}
+        - {x: -0.8, y: 3}
+        - {x: -0.2, y: 0.42}
+        - {x: 0.2, y: 0.41}
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_Atk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Atk/At_Mon_Forest_BossDemon_Atk.prefab
+    values:
+    - key: allowNonTargetedCast
+      value: 1
+    effects: []
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 1.4
+      channel: 0.5
+      postDelay: 0.5
+      range: 5.5
+      instance: Ai_Mon_Forest_BossDemon_Atk
+      start:
+      - clip: {fileID: 7400000, guid: a56d23e3818a0cd4ab7be0f37d876cdb, type: 2}
+        start: 0
+        end: 0.8224543
+        duration: 1
+        ease: 0
+      - clip: {fileID: 7400000, guid: 7d4f0d66b7d492a4b82a00a4c6485f2c, type: 2}
+        start: 0
+        end: 0.8277275
+        duration: 1
+        ease: 0
+      end:
+      - clip: {fileID: 7400000, guid: a56d23e3818a0cd4ab7be0f37d876cdb, type: 2}
+        start: 0.72038966
+        end: 1.6000004
+        duration: 1
+        ease: 0
+      - clip: {fileID: 7400000, guid: 7d4f0d66b7d492a4b82a00a4c6485f2c, type: 2}
+        start: 0.7310755
+        end: 1.666667
+        duration: 1
+        ease: 0
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_Blink
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Blink/Ai_Mon_Forest_BossDemon_Blink.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: ease
+      value: 2
+    - key: duration
+      value: 0.4
+    effects:
+    - key: startEffect
+      prefab: {fileID: 4824074673458242591, guid: 71ce45e4b98520d4cb4070ec7c3465c9, type: 3}
+    animations: []
+    ranges: []
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_Blink
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Blink/At_Mon_Forest_BossDemon_Blink.prefab
+    values: []
+    effects: []
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 6
+      channel: 0
+      postDelay: 0.4
+      range: 16
+      instance: Ai_Mon_Forest_BossDemon_Blink
+      start: []
+      end: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_DelayedAtk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_DelayedAtk/Ai_Mon_Forest_BossDemon_DelayedAtk.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: channel.duration
+      value: 0.8
+    - key: animBaseDuration
+      value: 0.8
+    - key: postDelay
+      value: 0.7
+    - key: delayedAtkDashDis
+      value: 5
+    effects:
+    - key: chargeEffect
+      prefab: {fileID: 7229513921930490448, guid: a1b32fb190ad2fa46a9c3c8e627d2dce, type: 3}
+    - key: fxTelegraphOnTarget
+      prefab: {fileID: 8749159360243413854, guid: 4c66d44f7fbd97748ae4b9954fc02d22, type: 3}
+    animations:
+    - key: startAnim
+      entries:
+      - clip: {fileID: 7400000, guid: a56d23e3818a0cd4ab7be0f37d876cdb, type: 2}
+        start: 0
+        end: 0.7245636
+        duration: 1
+        ease: 5
+      - clip: {fileID: 7400000, guid: 7d4f0d66b7d492a4b82a00a4c6485f2c, type: 2}
+        start: 0
+        end: 0.72565013
+        duration: 1
+        ease: 5
+    - key: endAnim
+      entries:
+      - clip: {fileID: 7400000, guid: a56d23e3818a0cd4ab7be0f37d876cdb, type: 2}
+        start: 0.72038966
+        end: 1.6000004
+        duration: 0.8
+        ease: 0
+      - clip: {fileID: 7400000, guid: 7d4f0d66b7d492a4b82a00a4c6485f2c, type: 2}
+        start: 0.7310755
+        end: 1.666667
+        duration: 0.8
+        ease: 0
+    ranges:
+    - key: delayedAtkRange
+      range:
+        shape: 2
+        radius: 1
+        size: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        points:
+        - {x: 0.904, y: 6.6132007}
+        - {x: 0.904, y: 11.022001}
+        - {x: -0.904, y: 11.022001}
+        - {x: -0.904, y: 6.6132007}
+        - {x: -0.226, y: 0.5544}
+        - {x: 0.226, y: 0.54120004}
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_DelayedAtk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_DelayedAtk/At_Mon_Forest_BossDemon_DelayedAtk.prefab
+    values: []
+    effects: []
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 1.4
+      channel: 0.01
+      postDelay: 0.1
+      range: 6
+      instance: Ai_Mon_Forest_BossDemon_DelayedAtk
+      start: []
+      end: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_MainSkill/Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: initialDelay
+      value: 0.65
+    - key: waves
+      value: 5
+    - key: waveInterval
+      value: 0.65
+    - key: perWaveMissileCountStart
+      value: 3
+    - key: perWaveMissileCountAdded
+      value: 2
+    - key: postDelay
+      value: 2
+    effects:
+    - key: startEffect
+      prefab: {fileID: 4927949394748252227, guid: 63377af394f96b64bb4c5e7974d355c4, type: 3}
+    - key: spawnEffect
+      prefab: {fileID: 2364843734765821768, guid: 8fb494f2f535e99429b6302f0ec664d6, type: 3}
+    animations:
+    - key: eachWaveAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 4524ca1f1da02564ba04f266e0d4a145, type: 2}
+        start: 0.80474335
+        end: 1.6250292
+        duration: 2
+        ease: 0
+    ranges: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles_Missile
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_MainSkill/Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles_Missile.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: mode
+      value: 1
+    - key: endDistance
+      value: 20
+    - key: start
+      value: 1
+    - key: startInFrontDistance
+      value: 0.5
+    - key: endsWithSameHeight
+      value: 1
+    - key: customEndHeight
+      value: 0
+    - key: rotationType
+      value: 1
+    - key: destroyOnComplete
+      value: 1
+    - key: killOnDissipate
+      value: 1
+    - key: scaleVerticalOffsetOnLength
+      value: 0
+    - key: scaleHorizontalOffsetOnLength
+      value: 0
+    - key: collisionRadius
+      value: 0.5
+    - key: canCollideMidFlight
+      value: 1
+    - key: dissipateOnTerrain
+      value: 0
+    - key: preserveCompleteEffectPositionAndRotation
+      value: 0
+    - key: use3DVelocity
+      value: 0
+    - key: _initialSpeed
+      value: 3
+    - key: _targetSpeed
+      value: 25
+    - key: _acceleration
+      value: 12
+    - key: enableRandomCurve
+      value: 0
+    - key: randomCurveMagnitude
+      value: 3
+    - key: ensurePositiveY
+      value: 1
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 1.24
+    effects:
+    - key: effectOnFly
+      prefab: {fileID: 5333090499779642296, guid: b165bda77b148b34e993523f9c6ef6a4, type: 3}
+    - key: effectOnEntity
+      prefab: {fileID: 2005223010020937607, guid: 9ac165081652aca4ca9ddcaed5fafbd9, type: 3}
+    animations: []
+    ranges: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_MainSkill_Stomp
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_MainSkill/Ai_Mon_Forest_BossDemon_MainSkill_Stomp.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: waves
+      value: 3
+    - key: treeInterval
+      value: 0.025
+    - key: perWaveTreeCount
+      value: 12
+    - key: waveInterval
+      value: 0.75
+    - key: knockupAmount
+      value: 2
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 2.25
+    - key: knockback.distance
+      value: 1.5
+    - key: knockback.duration
+      value: 0.6
+    - key: knockback.ignoreTenacity
+      value: 0
+    effects:
+    - key: startEffect
+      prefab: {fileID: 7329609481131778313, guid: 2aa22a7df8a8f414290f7bf80de30cc3, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 0
+        radius: 6.5
+        size: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        points: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_MainSkill_Stomp_Tree
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_MainSkill/Ai_Mon_Forest_BossDemon_MainSkill_Stomp_Tree.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: duplicateCheck
+      value: 0
+    - key: cooldownTime
+      value: 0.25
+    - key: cancelIfCasterDead
+      value: 1
+    - key: destroyWhenDone
+      value: 1
+    - key: type
+      value: 0
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 1.875
+    - key: multiplyDamageByMaxHp
+      value: 0
+    - key: procCoefficient
+      value: 1
+    - key: origin
+      value: 0
+    - key: isDamageOverTime
+      value: 0
+    - key: forceMergeNumbers
+      value: 0
+    - key: attackEffect
+      value: 0
+    - key: attackEffectType
+      value: 2
+    - key: useChannel
+      value: 0
+    - key: destroyIfChannelCanceled
+      value: 0
+    - key: knockupAmount
+      value: 2
+    - key: applyElemental
+      value: 0
+    - key: elementalChance
+      value: 1
+    - key: elemental
+      value: 0
+    - key: doKnockback
+      value: 0
+    - key: useDirectionOfCast
+      value: 0
+    - key: closeEnemyMultiplier
+      value: 1
+    - key: closeEnemyDistanceThreshold
+      value: 4
+    - key: knockbackSettings.distance
+      value: 1.25
+    - key: knockbackSettings.duration
+      value: 0.25
+    - key: knockbackSettings.ignoreTenacity
+      value: 0
+    - key: heroDamageMultiplier
+      value: 1
+    - key: monsterDamageMultiplier
+      value: 1
+    - key: affectedByAttackSpeed
+      value: 0
+    - key: strengthMultiplier
+      value: 1
+    - key: damageDelay
+      value: 1
+    - key: knockback.distance
+      value: 0.5
+    - key: knockback.duration
+      value: 0.5
+    - key: knockback.ignoreTenacity
+      value: 0
+    effects:
+    - key: startEffect
+      prefab: {fileID: 7556650728834284840, guid: cc0956c86ef84f24da86673c67cf9a80, type: 3}
+    - key: hitEffect
+      prefab: {fileID: 1541094703992812282, guid: a9f7f9e158d22884abfabf9069383aa2, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 0
+        radius: 1.75
+        size: {x: 1, y: 1}
+        offset: {x: 0, y: 0}
+        points: []
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_MainSkill
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_MainSkill/At_Mon_Forest_BossDemon_MainSkill.prefab
+    values: []
+    effects:
+    - key: cast0
+      prefab: {fileID: 6400322272620371699, guid: 6fb58e6dccb193647ad03a9bafe559a3, type: 3}
+    - key: cast1
+      prefab: {fileID: 1502664734821975531, guid: 45b2a2de1351598418399a3f9e243043, type: 3}
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 14
+      channel: 0.25
+      postDelay: 1
+      range: 14
+      instance: Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles
+      start:
+      - clip: {fileID: 7400000, guid: a38e3106f75df88438a447fe1cd98661, type: 2}
+        start: 0.8692609
+        end: 1.7258118
+        duration: 3
+        ease: 0
+      end: []
+    - cooldown: 14
+      channel: 1.2
+      postDelay: 3
+      range: 14
+      instance: Ai_Mon_Forest_BossDemon_MainSkill_Stomp
+      start:
+      - clip: {fileID: 7400000, guid: 9f273736190374e4b808b84f13599ad5, type: 2}
+        start: 0.7168009
+        end: 2.1535957
+        duration: 1.35
+        ease: 0
+      end:
+      - clip: {fileID: 7400000, guid: 9f273736190374e4b808b84f13599ad5, type: 2}
+        start: 2.0937295
+        end: 2.6325276
+        duration: 2
+        ease: 0
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_Spawn
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Spawn/Ai_Mon_Forest_BossDemon_Spawn.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: summonBonusLevel
+      value: 4
+    - key: summonBonusCount
+      value: 2
+    - key: summonInterval
+      value: 0.25
+    - key: postDelayAfterSummon
+      value: 1.5
+    - key: initDestroyCount
+      value: 2
+    - key: maxDestroyStallTime
+      value: 30
+    effects:
+    - key: startEffectNoStop
+      prefab: {fileID: 2814163890060700577, guid: 92a4e13022b7e794d86df8ec0b19cf21, type: 3}
+    animations: []
+    ranges: []
+    configs: []
+    summons:
+    - Mon_Forest_Hound
+    - Mon_Forest_SpiderSpitter
+    - Mon_Forest_SpiderWarrior
+    - Mon_Forest_Treant
+  - id: At_Mon_Forest_BossDemon_Spawn
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_Spawn/At_Mon_Forest_BossDemon_Spawn.prefab
+    values: []
+    effects:
+    - key: cast0
+      prefab: {fileID: 5247072083519484581, guid: 5d89e201531747c45b054ee7fe9f0d05, type: 3}
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 18
+      channel: 2
+      postDelay: 2
+      range: 50
+      instance: Ai_Mon_Forest_BossDemon_Spawn
+      start:
+      - clip: {fileID: 7400000, guid: 10b44b7ded2b53d439a3da2d97e23ff3, type: 2}
+        start: 0
+        end: 0.49628752
+        duration: 4
+        ease: 2
+      end:
+      - clip: {fileID: 7400000, guid: 10b44b7ded2b53d439a3da2d97e23ff3, type: 2}
+        start: 0.5213239
+        end: 2.4666667
+        duration: 3
+        ease: 2
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_SpecialAtk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_SpecialAtk/Ai_Mon_Forest_BossDemon_SpecialAtk.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: spawnCount
+      value: 10
+    - key: spawnInterval
+      value: 0.05
+    - key: spawnDistance
+      value: 4
+    - key: duration
+      value: 2.75
+    - key: postDelay
+      value: 0.35
+    - key: rotStartSpeed
+      value: 100
+    - key: rotMaxSpeed
+      value: 50
+    effects:
+    - key: startEffect
+      prefab: {fileID: 4100784098186903088, guid: 2cec4bde9aefc8540887575d27c1465e, type: 3}
+    - key: fxCharged
+      prefab: {fileID: 6171052093591325501, guid: 9dd81a3ae8ef05a4699acad11b617fee, type: 3}
+    - key: fxEnd
+      prefab: {fileID: 3811743460575319734, guid: 1fce75cfa9fbea846877e42a89e7eb9b, type: 3}
+    - key: fxTelegraph
+      prefab: {fileID: 4590285200987367666, guid: afc05408d3f58444f8fa2164adfb554b, type: 3}
+    animations:
+    - key: startAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 77c9c52ee15f7e740a6e72a9fe6a5ac7, type: 2}
+        start: 0
+        end: 0.8111501
+        duration: 3.5
+        ease: 2
+    - key: endAnim
+      entries:
+      - clip: {fileID: 7400000, guid: 77c9c52ee15f7e740a6e72a9fe6a5ac7, type: 2}
+        start: 0.8111501
+        end: 1.8821836
+        duration: 1
+        ease: 11
+    ranges: []
+    configs: []
+    summons: []
+  - id: Ai_Mon_Forest_BossDemon_SpecialAtk_Instance
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_SpecialAtk/Ai_Mon_Forest_BossDemon_SpecialAtk_Instance.prefab
+    values:
+    - key: budgetCost
+      value: 0
+    - key: duplicateCheck
+      value: 0
+    - key: cooldownTime
+      value: 0.25
+    - key: cancelIfCasterDead
+      value: 1
+    - key: destroyWhenDone
+      value: 1
+    - key: type
+      value: 0
+    - key: damageAD
+      value: 0
+    - key: damageAP
+      value: 2
+    - key: multiplyDamageByMaxHp
+      value: 0
+    - key: procCoefficient
+      value: 1
+    - key: origin
+      value: 0
+    - key: isDamageOverTime
+      value: 0
+    - key: forceMergeNumbers
+      value: 0
+    - key: attackEffect
+      value: 0
+    - key: attackEffectType
+      value: 2
+    - key: useChannel
+      value: 0
+    - key: destroyIfChannelCanceled
+      value: 0
+    - key: knockupAmount
+      value: 1.5
+    - key: applyElemental
+      value: 1
+    - key: elementalChance
+      value: 1
+    - key: elemental
+      value: 0
+    - key: doKnockback
+      value: 1
+    - key: useDirectionOfCast
+      value: 0
+    - key: closeEnemyMultiplier
+      value: 1
+    - key: closeEnemyDistanceThreshold
+      value: 4
+    - key: knockbackSettings.distance
+      value: 0.5
+    - key: knockbackSettings.duration
+      value: 1
+    - key: knockbackSettings.ignoreTenacity
+      value: 0
+    - key: heroDamageMultiplier
+      value: 1
+    - key: monsterDamageMultiplier
+      value: 1
+    - key: affectedByAttackSpeed
+      value: 0
+    - key: strengthMultiplier
+      value: 1
+    - key: damageDelay
+      value: 0.05
+    effects:
+    - key: mainEffectAfterDelay
+      prefab: {fileID: 4830398193587854762, guid: 1e39a87b2a79f87479727ab05828be9c, type: 3}
+    animations: []
+    ranges:
+    - key: range
+      range:
+        shape: 1
+        radius: 1
+        size: {x: 8, y: 4}
+        offset: {x: 0, y: 2}
+        points: []
+    configs: []
+    summons: []
+  - id: At_Mon_Forest_BossDemon_SpecialAtk
+    source: Dew/Monsters/Mon_Forest_BossDemon/Mon_Forest_BossDemon_SpecialAtk/At_Mon_Forest_BossDemon_SpecialAtk.prefab
+    values: []
+    effects: []
+    animations: []
+    ranges: []
+    configs:
+    - cooldown: 20
+      channel: 0.01
+      postDelay: 1
+      range: 15
+      instance: Ai_Mon_Forest_BossDemon_SpecialAtk
+      start: []
+      end: []
+    summons: []

@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6696574887538573278
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66f335fb1ffd8684294ad653bf1c7564, type: 3}
+  m_Name: ColorAdjustments
+  m_EditorClassIdentifier: 
+  active: 1
+  postExposure:
+    m_OverrideState: 1
+    m_Value: 0.6
+  contrast:
+    m_OverrideState: 0
+    m_Value: 15
+  colorFilter:
+    m_OverrideState: 0
+    m_Value: {r: 0.93773586, g: 0.9614555, b: 1, a: 1}
+  hueShift:
+    m_OverrideState: 0
+    m_Value: 66
+  saturation:
+    m_OverrideState: 0
+    m_Value: 100
+--- !u!114 &-1651530097930806029
+MonoBehaviour:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4536e3dccbfdf59408140b1fb80b7b59, type: 3}
+  m_Name: OriginalDewPostProcessing
+  m_EditorClassIdentifier: 
+  active: 1
+  sobelThickness:
+    m_OverrideState: 0
+    m_Value: 1
+  sobelMultiplier:
+    m_OverrideState: 0
+    m_Value: 1
+  highlightedBoost:
+    m_OverrideState: 0
+    m_Value: 100
+  cartoonOutline:
+    m_OverrideState: 0
+    m_Value: 0
+  vfIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  vfRange:
+    m_OverrideState: 0
+    m_Value: {x: 0, y: 10}
+  vfIntensityBottom:
+    m_OverrideState: 0
+    m_Value: 0
+  vfRangeBottom:
+    m_OverrideState: 0
+    m_Value: {x: -100, y: -50}
+  vfColor:
+    m_OverrideState: 0
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+    hdr: 0
+  vfNoise:
+    m_OverrideState: 0
+    m_Value: {fileID: 0}
+  vfNoiseScale:
+    m_OverrideState: 0
+    m_Value: {x: 1, y: 1}
+  vfNoiseWeight:
+    m_OverrideState: 0
+    m_Value: 1
+  vfNoiseScroll:
+    m_OverrideState: 0
+    m_Value: {x: 0, y: 0}
+  vfSteps:
+    m_OverrideState: 0
+    m_Value: 10
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: Profile_A3876B5FB07323575D918BBC
+  m_EditorClassIdentifier: 
+  components:
+  - {fileID: -6696574887538573278}
+  - {fileID: -1651530097930806029}
