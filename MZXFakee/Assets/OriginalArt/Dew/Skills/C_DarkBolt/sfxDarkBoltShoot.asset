@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxDarkBoltShoot
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 8bfa9b35290d25e4a81598ba8da73f07, type: 3}
+  - {fileID: 8300000, guid: d5f13d4f9410edc4b8c7362f9a1a9bff, type: 3}
+  - {fileID: 8300000, guid: 867fb5046ea149140b5238b520cdc73c, type: 3}
+  - {fileID: 8300000, guid: a69422801e5b2fb45b32e0f3073e67a7, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.1
+  maxPitch: 1.2
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: 1f75c5376241a8b4a86c1bce8a6d3321

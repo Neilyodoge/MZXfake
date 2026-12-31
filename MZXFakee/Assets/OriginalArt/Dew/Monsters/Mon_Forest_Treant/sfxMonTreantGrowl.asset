@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxMonTreantGrowl
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: dec60dc6c9725ae4e8ab2b311e0e51e6, type: 3}
+  - {fileID: 8300000, guid: aaf094794d329364e8c4966631d9d3cd, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.65
+  timeOffset: 0
+  <resourceId>k__BackingField: 7b6ae2530469dad4cad6d8038e0a8b4a

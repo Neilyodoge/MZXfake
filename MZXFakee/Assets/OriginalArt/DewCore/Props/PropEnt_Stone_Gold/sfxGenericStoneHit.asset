@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxGenericStoneHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: cf09f28000dd21c42af8d8130b1ccf32, type: 3}
+  - {fileID: 8300000, guid: da835d2278e51a748b46a9be1c7cec2a, type: 3}
+  - {fileID: 8300000, guid: 16e524e4cf1a80c4081657ba2d537b1f, type: 3}
+  - {fileID: 8300000, guid: ba4be509ece1346428f62e57273ec7d3, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: e02fd14559bed5949a275a798fcbe005

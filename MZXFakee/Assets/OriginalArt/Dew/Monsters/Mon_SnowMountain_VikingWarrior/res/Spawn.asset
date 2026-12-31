@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 873afd71feb1093ef1e4884454af9890, type: 3}
+  m_Name: Spawn
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 0b0fba383bd7c624f8320fe57dab0332, type: 2}
+    trimRange: {x: 0, y: 0.875}
+    duration: 1
+    timeCurve: 3
+  onlyUpperBody: 0
+  overrideWalk: 0
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: 94bae0af3e85ac3479c4bf8e921ffad7

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: SpiderSay
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a7ad6e2e557cc624e8ec226c90ab85fa, type: 3}
+  - {fileID: 8300000, guid: 8e47aeedbba8e5e478385af41046362f, type: 3}
+  - {fileID: 8300000, guid: 3fc3c92871b2bd84d8a2efa07a1859fb, type: 3}
+  - {fileID: 8300000, guid: d5974cc3b30724a4baf77904d51a5d46, type: 3}
+  - {fileID: 8300000, guid: d9672ca341ff1c544b02cfa470ff895d, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.3
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: 572c73a07205c91419eaf5a3b7ec744d

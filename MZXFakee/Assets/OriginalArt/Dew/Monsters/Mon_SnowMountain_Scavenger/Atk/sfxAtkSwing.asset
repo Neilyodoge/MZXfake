@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxAtkSwing
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 8ccff423570ca6549a093e7eb91ffc61, type: 3}
+  - {fileID: 8300000, guid: a0957bf1c18f1fc4fac9ded53cf6dccd, type: 3}
+  - {fileID: 8300000, guid: 165687f673e0e594991dc0fd2b34542d, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1
+  maxPitch: 1.3
+  volume: 0.35
+  timeOffset: 0
+  <resourceId>k__BackingField: 7d9bb5352edbca043be07a69d645b1c7

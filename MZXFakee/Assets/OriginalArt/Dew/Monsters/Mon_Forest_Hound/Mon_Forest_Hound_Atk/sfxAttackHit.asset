@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxAttackHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: eaf79bab553947c4cb2984868bb0deb3, type: 3}
+  - {fileID: 8300000, guid: 4b745629f36060b4fa029a53fe06db5b, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.4
+  volume: 0.6
+  timeOffset: 0
+  <resourceId>k__BackingField: 4f97435715daf2f47ace5b4e51dbbd2a

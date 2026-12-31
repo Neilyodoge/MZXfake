@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxBossDemonGenericHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: d2aa5f721dad60245af2bf775ba30a8a, type: 3}
+  - {fileID: 8300000, guid: 5afcc4100b063cd49b74ffa90689a6ca, type: 3}
+  - {fileID: 8300000, guid: 6a6c78cf9fad0114c87546d4ae7ec024, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.6
+  maxPitch: 0.75
+  volume: 0.8
+  timeOffset: 0
+  <resourceId>k__BackingField: f96940ce9704aee4188ae046db1f600a

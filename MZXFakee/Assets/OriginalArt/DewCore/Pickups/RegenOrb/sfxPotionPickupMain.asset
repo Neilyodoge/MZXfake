@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxPotionPickupMain
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 71ef7ae4f71f3d04a9c7bb8bdb725d71, type: 3}
+  pitch: 1.2
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 816ef047b123ae34e8536d3b0ccde0de

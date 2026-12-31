@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20a56421ebfc4154c8a77af426738eb9, type: 3}
+  m_Name: sfxJump
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 8d3be06d9e1e60f4894b6baf1cdd4e75, type: 3}
+  - {fileID: 8300000, guid: 35dc4f724fd16ae4cb22fc2f3eb9671e, type: 3}
+  - {fileID: 8300000, guid: acde0792f5345b14898da7f8af26d82b, type: 3}
+  pitch: 2
+  randomizePitch: 0
+  minPitch: 1.4
+  maxPitch: 1.8
+  volume: 0.6
+  timeOffset: 0.5
+  <resourceId>k__BackingField: 47b85b7467feab1478b7ef490f09c7aa
