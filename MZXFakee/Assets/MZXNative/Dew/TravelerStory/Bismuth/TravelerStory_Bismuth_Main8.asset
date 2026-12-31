@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -158744345, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: TravelerStory_Bismuth_Main8
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  heroType: Hero_Bismuth
+  nodeType: 1
+  titleKey: TravelerStory_Bismuth_Main8_Title
+  contentKey: TravelerStory_Bismuth_Main8_Content
+  contentChunkCount: 1
+  contentChunkPrice: 10
+  contentImages:
+  - {fileID: 21300000, guid: deb353d6d34b5c8b851532e61408ef63, type: 2}
+  shortKey: TravelerStory_Bismuth_Main8_Short
+  emote:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  accessory:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  unlocksPolarisEnding: 1
+  grantedStardust: 0
+  requiredNodeId: TravelerStory_Bismuth_Main7
+  isUnlockedByStardust: 0
+  requiredMasteryLevel: 40
+  requiredStardust: 0

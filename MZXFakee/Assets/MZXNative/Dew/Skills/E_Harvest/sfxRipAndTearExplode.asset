@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxRipAndTearExplode
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 9ee761589dd05d53b208433734608771, type: 3}
+  - {fileID: 8300000, guid: 682fd105808852669d9d3b0acc8052fa, type: 3}
+  - {fileID: 8300000, guid: 4fd9fbd0010c57d99fca29ee12108cd1, type: 3}
+  - {fileID: 8300000, guid: d56f8ccb094451bca7b8fdcb523ae9a9, type: 3}
+  - {fileID: 8300000, guid: 9604cfae7ae252739b69da21980c364f, type: 3}
+  pitch: 0.85
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 1.2
+  volume: 0.8
+  timeOffset: 0
+  <resourceId>k__BackingField: 0600c7b64930633419652d17093de276

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxTransitionRoom
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 36377ae0828c5b6cb48a8a248a173899, type: 3}
+  - {fileID: 8300000, guid: a6ff997ca9b05596a0aa780ae5d73a8e, type: 3}
+  - {fileID: 8300000, guid: 4827e98b0837516fb2e56781ce3b37b2, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.95
+  maxPitch: 1.05
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: 12d99564943dea747b4b4a8fe8f6b3cd

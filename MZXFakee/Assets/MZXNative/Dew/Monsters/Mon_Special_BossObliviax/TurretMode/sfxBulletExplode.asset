@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxBulletExplode
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f04afef3cefb5f26be6b7b0bc773b236, type: 3}
+  - {fileID: 8300000, guid: f7c43401355c55b38932090f9cec83c0, type: 3}
+  - {fileID: 8300000, guid: 60410819822b570a85050b59670f1f79, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 1.5
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 7248f3ab3cfae7d46a5e7a5f75d426db

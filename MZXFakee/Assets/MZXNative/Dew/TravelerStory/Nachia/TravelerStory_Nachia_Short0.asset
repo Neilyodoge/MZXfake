@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -158744345, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: TravelerStory_Nachia_Short0
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  heroType: Hero_Nachia
+  nodeType: 2
+  titleKey: TravelerStory_Nachia_Short0_Title
+  contentKey: TravelerStory_Nachia_Short0_Content
+  contentChunkCount: 1
+  contentChunkPrice: 10
+  contentImages:
+  - {fileID: 21300000, guid: 0e189fdc918c58a696c152119e50a0b9, type: 2}
+  shortKey:
+  emote:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  accessory:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  unlocksPolarisEnding: 0
+  grantedStardust: 0
+  requiredNodeId: TravelerStory_Nachia_Main2
+  isUnlockedByStardust: 1
+  requiredMasteryLevel: 0
+  requiredStardust: 30

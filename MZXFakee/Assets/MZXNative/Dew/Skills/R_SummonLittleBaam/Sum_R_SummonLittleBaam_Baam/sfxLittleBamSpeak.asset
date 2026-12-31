@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxLittleBamSpeak
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 737655a0c2885c62a5b15a1ffbe35555, type: 3}
+  - {fileID: 8300000, guid: 98dcb860985652f1ad4450ba5f8cb9a4, type: 3}
+  - {fileID: 8300000, guid: 24a24fea14145dd2ab3075d1ead5a5ad, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.4
+  maxPitch: 1.75
+  volume: 0.4
+  timeOffset: 0
+  <resourceId>k__BackingField: 6c7ad80a44a8c344a89575c14d125a23

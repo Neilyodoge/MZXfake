@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxFlamingWhip
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 453d1e82ce235e3293024aa9884218ca, type: 3}
+  - {fileID: 8300000, guid: d5e64d7a79725d858807ee625cbc3f77, type: 3}
+  - {fileID: 8300000, guid: 8593f2594b015f84888f39882654d134, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 1.8
+  volume: 0.35
+  timeOffset: 0
+  <resourceId>k__BackingField: c1ea895831ce3c34d9e01e0731d01304

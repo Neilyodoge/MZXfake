@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSpectreBulletShoot
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 4c1d07d7f5cd5fc995e530b909a090c0, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: a310dd7635be72e4394bd9065cddf0f6

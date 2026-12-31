@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxPerWave
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: aa9faf077c1f5c178aa9b2d19b567259, type: 3}
+  - {fileID: 8300000, guid: 06d9a53c254655c08b221e57a094f17c, type: 3}
+  - {fileID: 8300000, guid: d3db4d909f115968915fd38999ae4e0b, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.4
+  timeOffset: 0
+  <resourceId>k__BackingField: 4d7d1a5fdd597ee45b57fa4bb371f15e

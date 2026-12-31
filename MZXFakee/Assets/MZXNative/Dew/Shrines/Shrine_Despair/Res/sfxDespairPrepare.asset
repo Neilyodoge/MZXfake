@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxDespairPrepare
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 44b15f76dcdc50bf9f2c3761fc86da23, type: 3}
+  - {fileID: 8300000, guid: a08ac8007e7d5fa4af6e6932b3b20f4f, type: 3}
+  - {fileID: 8300000, guid: da583334d9245dbbbf2d39f0411d4708, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.35
+  timeOffset: 0
+  <resourceId>k__BackingField: cfe9070f6cb25ff4390376de6938d9c4

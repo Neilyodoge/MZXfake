@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxWing
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 32c81f7f3b225dbc800e25b9605b68fe, type: 3}
+  - {fileID: 8300000, guid: 0a82f0d2477f5d498a0ee04229240b4a, type: 3}
+  - {fileID: 8300000, guid: cbeaa01733cc577691104e8d6775f8bf, type: 3}
+  - {fileID: 8300000, guid: 8180c3b4c77f52749890f4791faba45c, type: 3}
+  - {fileID: 8300000, guid: 73d99a6a6f175e839974cc4b7a4f5f8f, type: 3}
+  - {fileID: 8300000, guid: 6ad08a6dc0d75b64ba20cadbed5a7983, type: 3}
+  - {fileID: 8300000, guid: 57ec82112f9557b19f49b5f945a2cbb8, type: 3}
+  pitch: 0.6
+  randomizePitch: 0
+  minPitch: 0.4
+  maxPitch: 0.7
+  volume: 0.15
+  timeOffset: 0
+  <resourceId>k__BackingField: 8ace2c28da4328e46929ad88d536632b

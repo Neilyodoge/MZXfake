@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxFrostBiteHitFirst
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: d7ee76d9801956d5a2ebc1f4265e6947, type: 3}
+  - {fileID: 8300000, guid: 539fdc97e45f566998335063d933fdc5, type: 3}
+  - {fileID: 8300000, guid: c63910f7193354ad9f87fc1c4f6bdc25, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.4
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: 3f75be2151d400540b3b0233d62faa20

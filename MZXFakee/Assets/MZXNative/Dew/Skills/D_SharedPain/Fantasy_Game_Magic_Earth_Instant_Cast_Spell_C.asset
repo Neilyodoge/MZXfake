@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: Fantasy_Game_Magic_Earth_Instant_Cast_Spell_C
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 926fd19884b4555ea55051ea57459b6a, type: 3}
+  pitch: 2
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.5
+  volume: 0.15
+  timeOffset: 0
+  <resourceId>k__BackingField: 7057665cf3c345d4fb66900c03f88a99

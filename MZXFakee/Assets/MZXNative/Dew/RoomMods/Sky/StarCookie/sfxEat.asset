@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxEat
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 2ac4b0d2c0855520a9acdb08b4b8e2c4, type: 3}
+  - {fileID: 8300000, guid: 5ea4ec52672a526b9f57fc88a422aa7b, type: 3}
+  - {fileID: 8300000, guid: 10979a33520b5b10b9cf64201c82e65b, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.9
+  timeOffset: 0
+  <resourceId>k__BackingField: a51343e8a01fbbd40ad9b80c54f5034e

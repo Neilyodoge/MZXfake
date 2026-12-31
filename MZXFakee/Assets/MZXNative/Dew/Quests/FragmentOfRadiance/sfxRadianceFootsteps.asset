@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxRadianceFootsteps
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: cd66843c623655aa83d82d0ffb8abbd6, type: 3}
+  - {fileID: 8300000, guid: ac0103cfe12958d38488e90273e96ce9, type: 3}
+  - {fileID: 8300000, guid: 6397eb041fe656aca119cb4b2067b428, type: 3}
+  - {fileID: 8300000, guid: 9c7960411ef35a3b93cb9e7bc16bbd6f, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.1
+  timeOffset: 0
+  <resourceId>k__BackingField: 0221cf8fee2d78347afc4018c3bcaa5c

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxFlap
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 96a5eb381e01529683239c131f018316, type: 3}
+  - {fileID: 8300000, guid: 8ac5bddc2ee45a44b28e30caed19d384, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.8
+  maxPitch: 1.5
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: c4d61d0499dfac44d95f097d7dd70bf6

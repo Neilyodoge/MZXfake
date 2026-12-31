@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -158744345, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: TravelerStory_Husk_Main6
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  heroType: Hero_Husk
+  nodeType: 1
+  titleKey: TravelerStory_Husk_Main6_Title
+  contentKey: TravelerStory_Husk_Main6_Content
+  contentChunkCount: 3
+  contentChunkPrice: 10
+  contentImages:
+  - {fileID: 21300000, guid: d3f796a1fc685f13875bd4f61e3f7d2a, type: 2}
+  shortKey: TravelerStory_Husk_Main6_Short
+  emote:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  accessory:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  unlocksPolarisEnding: 0
+  grantedStardust: 250
+  requiredNodeId: TravelerStory_Husk_Main5
+  isUnlockedByStardust: 0
+  requiredMasteryLevel: 30
+  requiredStardust: 0

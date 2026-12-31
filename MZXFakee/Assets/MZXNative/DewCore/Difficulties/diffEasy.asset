@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1470422742, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: diffEasy
+  m_EditorClassIdentifier:
+  difficultyColor: {r: 0.7677465, g: 0.9056604, b: 0.39643997, a: 1}
+  icon: {fileID: 21300000, guid: 81dd290e88cf595c9d172e9baecc6303, type: 2}
+  iconScale: 0.95
+  maxPopulationMultiplier: 1
+  regenOrbChanceMultiplier: 1.6
+  predictionStrengthCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.023400411
+      outSlope: 0.023400411
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.24166666
+    - serializedVersion: 3
+      time: 0.89970016
+      value: 0.10081425
+      inSlope: 0.4939134
+      outSlope: 0.4939134
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.9745474
+      value: 0.25557715
+      inSlope: 0.908203
+      outSlope: 0.908203
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 1
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 3.3364747
+      outSlope: 3.3364747
+      weightedMode: 0
+      inWeight: 0.041666687
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  healRawMultiplier: 1
+  scoreMultiplier: 1
+  specialSkillChanceMultiplier: 0.1
+  bossKillBonusStardust: 0
+  hardVariantBossZones: 0
+  enableBleedOuts: 0
+  lostSoulDistance: {x: 1, y: 1}
+  beneficialNodeMultiplier: 1.5
+  harmfulNodeMultiplier: 1
+  hunterSpreadChance: 0.7
+  enemyHealthPercentage: -15
+  enemyPowerPercentage: -20
+  enemyMovementSpeedPercentage: -10
+  enemyAttackSpeedPercentage: -15
+  enemyAbilityHasteFlat: -10
+  miniBossArmor: 0
+  heroicBossArmor: 0
+  healthFactorBeforeLoop: 0.65
+  healthFactorAfterLoop: 1
+  damageFactorBeforeLoop: 0.7
+  damageFactorAfterLoop: 0.9
+  positionSampleCount: 5
+  positionSampleLagBehindFrames: 2
+  positionSampleInterval: 0.1

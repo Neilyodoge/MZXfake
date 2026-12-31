@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxDaggerHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 370054f8ac6f5921ba1d4b7b09fc6942, type: 3}
+  - {fileID: 8300000, guid: 2ab1310fbd2a5de5b1a1baa997f7200e, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 1
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: 775a727b4cf8fb44d877ebd81f8f50b3

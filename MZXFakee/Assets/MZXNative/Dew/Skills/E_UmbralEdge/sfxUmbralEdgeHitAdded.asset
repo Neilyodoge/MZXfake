@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxUmbralEdgeHitAdded
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 7de129ec9d66519bb286fd30f8912fdb, type: 3}
+  - {fileID: 8300000, guid: 9ace0d70ad51589bb620f464d536bc4e, type: 3}
+  - {fileID: 8300000, guid: 08f30f1f8a62525aab4488900b796f38, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: b0226207784d646438491a17b974be08

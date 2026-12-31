@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1470422742, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: diffLimbo
+  m_EditorClassIdentifier:
+  difficultyColor: {r: 0.93962264, g: 0.3740761, b: 0.3740761, a: 1}
+  icon: {fileID: 21300000, guid: fae14f6a85115516bd1177e64fe1f00c, type: 2}
+  iconScale: 1
+  maxPopulationMultiplier: 1.2
+  regenOrbChanceMultiplier: 0.9
+  predictionStrengthCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.0013424546
+      outSlope: 0.0013424546
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 0.33066574
+      value: 0.00044390373
+      inSlope: 0.022246277
+      outSlope: 0.022246277
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 1
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1.4933586
+      outSlope: 1.4933586
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  healRawMultiplier: 0.55
+  scoreMultiplier: 4
+  specialSkillChanceMultiplier: 1
+  bossKillBonusStardust: 7
+  hardVariantBossZones: 2
+  enableBleedOuts: 0
+  lostSoulDistance: {x: 2, y: 2}
+  beneficialNodeMultiplier: 0.6
+  harmfulNodeMultiplier: 1
+  hunterSpreadChance: 0.9
+  enemyHealthPercentage: 25
+  enemyPowerPercentage: 32
+  enemyMovementSpeedPercentage: 15
+  enemyAttackSpeedPercentage: 20
+  enemyAbilityHasteFlat: 25
+  miniBossArmor: 45
+  heroicBossArmor: 45
+  healthFactorBeforeLoop: 1
+  healthFactorAfterLoop: 1.2
+  damageFactorBeforeLoop: 0.95
+  damageFactorAfterLoop: 1.25
+  positionSampleCount: 3
+  positionSampleLagBehindFrames: 0
+  positionSampleInterval: 0.1

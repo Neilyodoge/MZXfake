@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: SFX-Spell-02-Earth_wav
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f0083f787c9b512a9cc16eb1fbfd35b5, type: 3}
+  pitch: 0.8
+  randomizePitch: 0
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: 7c8c51b2a89c1f447ad36d8c5b783a3f

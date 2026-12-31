@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxStardustSpawn
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 0ecc45701bf35b77a7b9c846816bedf3, type: 3}
+  - {fileID: 8300000, guid: e8e3cf0898655100adc69e6b1da8a1fc, type: 3}
+  - {fileID: 8300000, guid: 137e344cc8d55e12b7dd48fc2915720f, type: 3}
+  - {fileID: 8300000, guid: 09cbe2513cd25fa99cdc4fc72cc21aa6, type: 3}
+  - {fileID: 8300000, guid: 0f84a6ca350e502b9889de4e7ef844f2, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.35
+  timeOffset: 0
+  <resourceId>k__BackingField: e32e68d51c767724482e389fbb9de17d

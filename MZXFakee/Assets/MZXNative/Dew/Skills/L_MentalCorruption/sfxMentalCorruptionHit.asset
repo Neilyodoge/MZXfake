@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxMentalCorruptionHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 67b0ca18e2f25d769f3daf79f8c208fe, type: 3}
+  - {fileID: 8300000, guid: 49ed50b788cd567e85b4035c1ba2e814, type: 3}
+  - {fileID: 8300000, guid: ab65a0a70e975fdd8e266bf817f82aa7, type: 3}
+  - {fileID: 8300000, guid: 4dad1222a6a059b680325fe3ac6c4336, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.65
+  timeOffset: 0
+  <resourceId>k__BackingField: 80e9dc392bfd23a42a532ce7664e3dd3

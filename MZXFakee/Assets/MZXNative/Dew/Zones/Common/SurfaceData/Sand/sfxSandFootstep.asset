@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSandFootstep
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a726ed4fecf25c41bb08e896d341a858, type: 3}
+  - {fileID: 8300000, guid: 1a0bce69e8875b8688692fd2d351a864, type: 3}
+  - {fileID: 8300000, guid: 2a8595edc2b957f082d15d44f3326c3c, type: 3}
+  - {fileID: 8300000, guid: 40149aef06d455bb87caa70bc933a4ff, type: 3}
+  - {fileID: 8300000, guid: c000c8310a765f8b8d034d7435f5cf84, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.2
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: 5f7f8a173625ea342b49be8872a508a0

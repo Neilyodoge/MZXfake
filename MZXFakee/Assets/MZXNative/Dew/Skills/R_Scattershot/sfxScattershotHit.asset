@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxScattershotHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: b0f02d33e1565255b222078aa019a339, type: 3}
+  - {fileID: 8300000, guid: 1be65d42fcc75a6994c387d38bb5e4b8, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.4
+  maxPitch: 1.8
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: a24e424bef1072a42a0985f0bf502c45

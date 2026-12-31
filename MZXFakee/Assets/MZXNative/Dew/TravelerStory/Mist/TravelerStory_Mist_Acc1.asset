@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -158744345, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: TravelerStory_Mist_Acc1
+  m_EditorClassIdentifier:
+  serializationData:
+    SerializedFormat: 0
+    SerializedBytes:
+    ReferencedUnityObjects: []
+    SerializedBytesString:
+    Prefab: {fileID: 0}
+    PrefabModificationsReferencedUnityObjects: []
+    PrefabModifications: []
+    SerializationNodes: []
+  heroType: Hero_Mist
+  nodeType: 8
+  titleKey:
+  contentKey:
+  contentChunkCount: 1
+  contentChunkPrice: 10
+  contentImages: []
+  shortKey:
+  emote:
+    guid:
+    typeName:
+    typeAssemblyQualifiedName:
+    isMonoBehaviour: 0
+    isActor: 0
+  accessory:
+    guid: b8b50c82bd28b9548a923808be4e97c7
+    typeName: Accessory
+    typeAssemblyQualifiedName: Accessory, Dew.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+    isMonoBehaviour: 1
+    isActor: 0
+  unlocksPolarisEnding: 0
+  grantedStardust: 0
+  requiredNodeId: TravelerStory_Mist_Emote0
+  isUnlockedByStardust: 1
+  requiredMasteryLevel: 0
+  requiredStardust: 100

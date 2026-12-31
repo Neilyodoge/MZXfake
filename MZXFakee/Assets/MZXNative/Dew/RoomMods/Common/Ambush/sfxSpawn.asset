@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSpawn
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 35481354567d5249b0901b8bbf822581, type: 3}
+  - {fileID: 8300000, guid: 0843dc50a15c5ab5be376121f8fc6d50, type: 3}
+  - {fileID: 8300000, guid: 33aea9c12fed5d70ae5b19fa7f089525, type: 3}
+  - {fileID: 8300000, guid: d86377e3342056818e60d9a041894807, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.1
+  maxPitch: 1.3
+  volume: 0.2
+  timeOffset: 0
+  <resourceId>k__BackingField: 61ac0c9349419d94db1fad89d3eb88f6

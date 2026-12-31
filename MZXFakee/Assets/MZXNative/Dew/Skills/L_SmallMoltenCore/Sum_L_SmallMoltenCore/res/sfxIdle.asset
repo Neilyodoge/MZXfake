@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxIdle
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: c798588053ee549480ced2d5c26166d0, type: 3}
+  - {fileID: 8300000, guid: 00daf47dceab59529891580351e91e02, type: 3}
+  - {fileID: 8300000, guid: 4ea7e02fd8a15a74a301c046161e152a, type: 3}
+  - {fileID: 8300000, guid: 273b1fe04a5a5162b50a322aa5ae1ed5, type: 3}
+  pitch: 0.7
+  randomizePitch: 1
+  minPitch: 0.6
+  maxPitch: 0.8
+  volume: 0.12
+  timeOffset: 0
+  <resourceId>k__BackingField: df8ad19d02fbe9645a4b17c0d7331926

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxPurchaseTreasureFlavour
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 4bad10290ccb5d8cbee2dfc1393ec60d, type: 3}
+  - {fileID: 8300000, guid: f4f8c9c0fcd358c8801fd9a0622245cc, type: 3}
+  - {fileID: 8300000, guid: aa478ec75b7a5e53b9af9b5ec17473c4, type: 3}
+  - {fileID: 8300000, guid: 5a966b576ed65d6daa12a75e10e8a780, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.35
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: 772741d08d6f8f74695751fb4edc7cd0

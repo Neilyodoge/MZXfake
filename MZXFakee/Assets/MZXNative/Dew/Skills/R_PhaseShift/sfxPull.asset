@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxPull
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 51fd252610ef56b78b82da017857a5b7, type: 3}
+  pitch: 1.2
+  randomizePitch: 0
+  minPitch: 1.2
+  maxPitch: 1.3
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 644b887bd64dc2f4f918e4e48410c1d6

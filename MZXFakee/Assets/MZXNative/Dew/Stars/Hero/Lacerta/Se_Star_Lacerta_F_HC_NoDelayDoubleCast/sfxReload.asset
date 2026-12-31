@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxReload
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 1331cc94416c5d21b05970b6b6dbc5e2, type: 3}
+  - {fileID: 8300000, guid: 9af5ad710a145f6cb960a683da9054a4, type: 3}
+  - {fileID: 8300000, guid: f5cfb998a93253b4a5a54d5fdf1dbc75, type: 3}
+  pitch: 1.2
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 1.6
+  volume: 0.38
+  timeOffset: 0
+  <resourceId>k__BackingField: dc1299ec072e5d6418225f0635e740f8

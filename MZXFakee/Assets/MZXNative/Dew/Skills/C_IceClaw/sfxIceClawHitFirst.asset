@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxIceClawHitFirst
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e552176208595daa8b654dfc6c2020d6, type: 3}
+  - {fileID: 8300000, guid: 758da24e3ba052719301d2839e843476, type: 3}
+  - {fileID: 8300000, guid: 5dab86775d685932a9266bbcf9d4aca1, type: 3}
+  - {fileID: 8300000, guid: bd0809eab3685800870e9228805c362c, type: 3}
+  - {fileID: 8300000, guid: 5819fb1a66e65994911e3e064dde8d96, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.4
+  volume: 0.85
+  timeOffset: 0
+  <resourceId>k__BackingField: ad3f7167097971d448fdeb53104640e4

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animParry
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 9456604061e2516c96a81e69da899142, type: 2}
+    trimRange: {x: 0, y: 0.2706891}
+    duration: 0.55
+    timeCurve: 11
+  - rawClip: {fileID: 7400000, guid: e4d0bcb262665709ba66456f82249723, type: 2}
+    trimRange: {x: 0, y: 0.2706891}
+    duration: 0.55
+    timeCurve: 11
+  - rawClip: {fileID: 7400000, guid: be09e3bafc3d57aca0dfaacb7705d388, type: 2}
+    trimRange: {x: 0, y: 0.33597764}
+    duration: 0.55
+    timeCurve: 11
+  - rawClip: {fileID: 7400000, guid: 6ed93add15b75cf5bee06ded9d644d47, type: 2}
+    trimRange: {x: 0, y: 0.33597764}
+    duration: 0.55
+    timeCurve: 11
+  - rawClip: {fileID: 7400000, guid: 59c1aea00dba5eeaa6ac25bb0d310c14, type: 2}
+    trimRange: {x: 0, y: 0.9739293}
+    duration: 0.55
+    timeCurve: 2
+  - rawClip: {fileID: 7400000, guid: 7747fe0503ee54088c48d46435821ebf, type: 2}
+    trimRange: {x: 0, y: 0.9779116}
+    duration: 0.55
+    timeCurve: 2
+  onlyUpperBody: 0
+  overrideWalk: 2
+  overrideWalkNormalizedDuration: 0.65
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: 60fb8abaee585764fb0fc8bd0bb0c54e
