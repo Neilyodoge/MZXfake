@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxStarSaveChangesFlavour
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 8afdee7f03125343bb30c2d5f5b14330, type: 3}
+  - {fileID: 8300000, guid: 60093f1aa7605b2180e65b2e5d3eace0, type: 3}
+  - {fileID: 8300000, guid: 76093e0bf0d0530eb37e14bf26a9c540, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.6
+  timeOffset: 0
+  <resourceId>k__BackingField: 129cac0da67cfa34db196901b58bdf86

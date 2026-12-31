@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -125600806, guid: 0898fdae13c5574cb88681c24fc262c0, type: 3}
+  m_Name: Ripples
+  m_EditorClassIdentifier:
+  active: 1
+  mode:
+    m_OverrideState: 1
+    m_Value: 0
+  strength:
+    m_OverrideState: 1
+    m_Value: 1.56
+  distance:
+    m_OverrideState: 1
+    m_Value: 5.53
+  speed:
+    m_OverrideState: 1
+    m_Value: 1.25
+  width:
+    m_OverrideState: 1
+    m_Value: 0.97
+  height:
+    m_OverrideState: 1
+    m_Value: 0.52
+  shader: {fileID: 4800000, guid: 3527e120ddbd518bbb56f897477f8f5c, type: 3}

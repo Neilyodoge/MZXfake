@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_Forest_Boss
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 0692b741f5041b240800c109d26de785
+      typeName: Mon_Forest_BossDemon
+      typeAssemblyQualifiedName: Mon_Forest_BossDemon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 1
+    minCount: 1
+    maxCount: 1
+    conditions: []
+    useAnd: 1

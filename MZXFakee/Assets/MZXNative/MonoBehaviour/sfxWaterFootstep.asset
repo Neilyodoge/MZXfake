@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxWaterFootstep
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 92edf2a858a353778a8ab60b2b73232b, type: 3}
+  - {fileID: 8300000, guid: 56108a7259335ae29db98f3a740063ec, type: 3}
+  - {fileID: 8300000, guid: dcd8207bf1c950ffa3990957c3a7a2e1, type: 3}
+  - {fileID: 8300000, guid: b2cb7f6546be5ac48add20080576a1be, type: 3}
+  pitch: 0.5
+  randomizePitch: 1
+  minPitch: 1.1
+  maxPitch: 1.3
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: aeeae52a711f208498b76afc2b3734ff

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxMudExplosion
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: b8bae087b78e5c9d854894ba46d26456, type: 3}
+  - {fileID: 8300000, guid: df7e3fb297a95002a2b2db8f0433fe3b, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.55
+  maxPitch: 1.2
+  volume: 0.35
+  timeOffset: 0
+  <resourceId>k__BackingField: 20518fc7daea410419ff6384bda3178b

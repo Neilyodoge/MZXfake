@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_Ink_Default
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 16add519b5eabeb4884f1015d8210d28
+      typeName: Mon_Ink_EgoSword
+      typeAssemblyQualifiedName: Mon_Ink_EgoSword, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 2
+    maxCount: 4
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: 631d85ee1c33a98458776d5209d90d76
+      typeName: Mon_Ink_GhostBlade
+      typeAssemblyQualifiedName: Mon_Ink_GhostBlade, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: 6c086b1050b7a29408f18c64893b97f8
+      typeName: Mon_Ink_GhostSpear
+      typeAssemblyQualifiedName: Mon_Ink_GhostSpear, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 2
+      conditionValueMax: Infinity
+    useAnd: 0
+  - monster:
+      guid: 393c58fd7e85cf741876467e0a866a0f
+      typeName: Mon_Ink_Archer
+      typeAssemblyQualifiedName: Mon_Ink_Archer, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 3
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: a2f9ec9db6672ba44ac5d00a2207f7d5
+      typeName: Mon_Ink_DivineAnimal
+      typeAssemblyQualifiedName: Mon_Ink_DivineAnimal, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.25
+    minCount: 1
+    maxCount: 1
+    conditions:
+    - type: 0
+      conditionValueMin: 4
+      conditionValueMax: Infinity
+    useAnd: 0

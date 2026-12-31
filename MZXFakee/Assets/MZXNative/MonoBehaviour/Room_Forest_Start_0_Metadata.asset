@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1093044892, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: Room_Forest_Start_0_Metadata
+  m_EditorClassIdentifier:
+  customRules: []
+  customPropRules:
+  - {fileID: 11400000, guid: 9f55d69e47c651a1a4da07a2da68885d, type: 2}
+  sceneActors:
+  - Forest_Fireplace
+  - Rift_RoomExit
+  - Forest_LoopCat_Spawner
+  hasSectionWithNoNodes: 0
+  area: 571.875

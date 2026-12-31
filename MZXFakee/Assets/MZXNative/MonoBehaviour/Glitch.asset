@@ -1,0 +1,241 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 878912973, guid: 8c2337e3aa6758389c3a0488e44cd07b, type: 3}
+  m_Name: Glitch
+  m_EditorClassIdentifier:
+  _active: 1
+  _shader: {fileID: 4800000, guid: fd498ed98f765e138bb9846e3bd1772a, type: 3}
+  _crushPix: 720
+  _clipSpeed: 15
+  _chaoticPeriod:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.4698
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.3333
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _chaoticImpact:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.3333
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _periodMax:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 1
+      outWeight: 1
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _periodMin:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: -0.0542
+      outSlope: -0.0542
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _lockMax:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.0481
+      inSlope: 0.9518
+      outSlope: 0.9518
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.9518
+      outSlope: 0.9518
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.3333
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _noiseScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.018
+      inSlope: 0.9819
+      outSlope: 0.9819
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.3333
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.9819
+      outSlope: 0.9819
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.3333
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _crushLerp:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: -5.7671
+      outSlope: -5.7671
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.1525
+    - serializedVersion: 3
+      time: 1
+      value: 0.1397
+      inSlope: -0.254803
+      outSlope: -0.2548
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.4444
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _gridScale:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.0241
+      inSlope: 0.1746
+      outSlope: 0.17
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0
+      outWeight: 0.33
+    - serializedVersion: 3
+      time: 1
+      value: 0.1987
+      inSlope: 0.1746
+      outSlope: 0.1746
+      tangentMode: 0
+      weightedMode: 3
+      inWeight: 0.33
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _crushCorrection: {x: 4, y: 2}
+  _lockCorrection: {x: 2, y: 1}
+  _clipTex:
+  - {fileID: 2800000, guid: 4149ca002b435a94b889ffcfa905c6cc, type: 3}
+  - {fileID: 2800000, guid: 7308e4a94dcf5d43855724cbfad5abfc, type: 3}
+  - {fileID: 2800000, guid: b3fb82f1ed17544b9fcd630272612d6e, type: 3}
+  - {fileID: 2800000, guid: 1f2f08bfd6aa5ec891a946912597d6c5, type: 3}
+  - {fileID: 2800000, guid: d252434628f55c2aa9daeaabe1c63e09, type: 3}
+  - {fileID: 2800000, guid: eeea8fe995e35d9cb5913fea2fc9abfe, type: 3}
+  - {fileID: 2800000, guid: 68e412db994c5793b428d6b8c4018656, type: 3}
+  - {fileID: 2800000, guid: e17e151d1d0f51c0b6e647439b4f3589, type: 3}
+  - {fileID: 2800000, guid: da14e4d387e659fc842722f507e5942e, type: 3}
+  - {fileID: 2800000, guid: 6cba41b4d0795e6dac3463889e357b0a, type: 3}
+  - {fileID: 2800000, guid: 978ddc1ff2ec57e9a194d89991ef9fac, type: 3}
+  - {fileID: 2800000, guid: 37a429309c005926b8efa1f1705c3874, type: 3}
+  - {fileID: 2800000, guid: 0c8a3f1e6083506f853db5e5bc9cb889, type: 3}
+  - {fileID: 2800000, guid: 984a57fb4184508c8e85697ad614d01d, type: 3}
+  - {fileID: 2800000, guid: 3fa90fa1b9d35a2ab79c083fff6d3b79, type: 3}
+  - {fileID: 2800000, guid: 7f47c020508757f2bb33de5d9713e2e1, type: 3}
+  - {fileID: 2800000, guid: cc406ec5ca5052359c912da08e2e8bee, type: 3}
+  - {fileID: 2800000, guid: 574b6a24dbdc5b578c4ff210642b6ba4, type: 3}
+  - {fileID: 2800000, guid: e3d2d85e43d353f282b6d39496fef3da, type: 3}
+  - {fileID: 2800000, guid: ddb007b2fb985155b4715d577bc1c4fc, type: 3}
+  - {fileID: 2800000, guid: e616245b3206517d889d8d1b0e4be8cb, type: 3}
+  - {fileID: 2800000, guid: f06ac8d81bbc57e6bd77fb9ed6887a67, type: 3}
+  - {fileID: 2800000, guid: 44085a72af025bcba3482c4dc96e1c50, type: 3}
+  - {fileID: 2800000, guid: 78c4fea9f3045b7881f1ab9d7954cb36, type: 3}
+  - {fileID: 2800000, guid: edb9393998e45c74ae0e6b585155d5a5, type: 3}
+  - {fileID: 2800000, guid: 63fd545e516152ae82467ac65c26d66b, type: 3}
+  - {fileID: 2800000, guid: d6cc84b4c8ba5ee7844d84d0fdf51f53, type: 3}
+  - {fileID: 2800000, guid: 6ff8f138652e5401b070629febaf1082, type: 3}
+  - {fileID: 2800000, guid: 0872ef74176d55a8b23f65abd0550cb6, type: 3}
+  - {fileID: 2800000, guid: 921ee44f6a115f2a8b1625943b2ede0d, type: 3}
+  - {fileID: 2800000, guid: ea4aa92655935ea8872d0b464f64dbc1, type: 3}
+  - {fileID: 2800000, guid: d0c84e942796526781b0f99b73c70290, type: 3}
+  - {fileID: 2800000, guid: 71322a5784b75449aeefdf67773df89a, type: 3}
+  - {fileID: 2800000, guid: 13efd2cc2e8c5b258dc77f8fb6cb8159, type: 3}
+  - {fileID: 2800000, guid: 92e4f43275235d8fa1eeeb25e979dd42, type: 3}
+  - {fileID: 2800000, guid: c2807193ba7257cd9fc8976bae9624bc, type: 3}
+  - {fileID: 2800000, guid: f19876303f0f5904b2b4a17bc01f5ed9, type: 3}

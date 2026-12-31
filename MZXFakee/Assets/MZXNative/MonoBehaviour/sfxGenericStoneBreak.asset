@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxGenericStoneBreak
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 03905dc5494557c688e82aaf56e3d5b8, type: 3}
+  - {fileID: 8300000, guid: 3c2da3b97fd75199a040956003f41411, type: 3}
+  - {fileID: 8300000, guid: 56f51cd055fe58428ec2162ec42c9ced, type: 3}
+  - {fileID: 8300000, guid: 4e3c63b16b9159ab9554cbd437ae0824, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.4
+  volume: 0.2
+  timeOffset: 0
+  <resourceId>k__BackingField: f6a95a955bf45f34189696a7cbf0e85e

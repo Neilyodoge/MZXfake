@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxTakeDamageDoT
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 87cc389390f8505f88dd15bd77355aa0, type: 3}
+  - {fileID: 8300000, guid: 51f2874456b95eb693d847cd6a09dfe4, type: 3}
+  - {fileID: 8300000, guid: b40ae49cdd82567eb7da7a20df0801f5, type: 3}
+  - {fileID: 8300000, guid: bdcd7acdb0845157a97ef4193e984cae, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 2
+  volume: 0.65
+  timeOffset: 0
+  <resourceId>k__BackingField: ff71bdde70d94d542b9b605ac9d5532d

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: volHysteriaLoop
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: e828a4aadd4b5e5dad6ba86498e7de46, type: 2}
+  - {fileID: 11400000, guid: 36dfd49db3925c20895e2b6cf5ca654c, type: 2}
+  - {fileID: 11400000, guid: e37145bc0674562ab41acde36ca70363, type: 2}
+  - {fileID: 11400000, guid: 9cca195b0d8a551ebc86783632ac8d99, type: 2}

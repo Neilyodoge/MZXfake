@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -460526793, guid: 2c51e16aab925b828f12fc2a73497d15, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier:
+  items:
+  - ID: 1
+    Name: Sword of Ages
+    Icon: {fileID: 21300000, guid: 431ba37477d15e0b9d8d2839ccbee221, type: 2}
+    Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+    Quality: 5
+    EquipType: 1
+    ItemType: 1
+    Type: Sword
+    Subtype: Two-Handed
+    Damage: 1200
+    AttackSpeed: 3.6
+    Block: 0
+    Armor: 0
+    Stamina: 230
+    Strength: 370
+    Durability: 100
+    RequiredLevel: 60
+  - ID: 2
+    Name: Shield of the Protector
+    Icon: {fileID: 21300000, guid: 6639358ae1ce5b8e882759ad5735f9d5, type: 2}
+    Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam gravida luctus tincidunt.
+    Quality: 4
+    EquipType: 2
+    ItemType: 2
+    Type: Shield
+    Subtype: Off-Hand
+    Damage: 0
+    AttackSpeed: 0
+    Block: 1029
+    Armor: 8100
+    Stamina: 405
+    Strength: 160
+    Durability: 140
+    RequiredLevel: 42
+  - ID: 3
+    Name: Deadly Arrows
+    Icon: {fileID: 21300000, guid: 4b27598d64c55753bf1400e0c98a9e35, type: 2}
+    Description: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam gravida luctus tincidunt.
+    Quality: 3
+    EquipType: 1
+    ItemType: 1
+    Type: Ranged
+    Subtype: Arrows
+    Damage: 246
+    AttackSpeed: 1.6
+    Block: 0
+    Armor: 0
+    Stamina: 120
+    Strength: 320
+    Durability: 80
+    RequiredLevel: 20

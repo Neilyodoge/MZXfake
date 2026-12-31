@@ -1,0 +1,3102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 557908366, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: MonsterAbilityPrewarmConfig
+  m_EditorClassIdentifier:
+  monsters:
+  - editorName: Mon_DarkCave_BossSeeker
+    monsterPrefab:
+      guid: 37d16d3666221b5468fded16a508599c
+      typeName: Mon_DarkCave_BossSeeker
+      typeAssemblyQualifiedName: Mon_DarkCave_BossSeeker, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_BossSeeker_Atk
+      abilityPrefab:
+        guid: 538639b2203769f4eae8353a9c19cc99
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_DarkCave_BossSeeker_Atk_DelayedExplosion
+      abilityPrefab:
+        guid: 7dcb58234ba08e4488f8a8275af524c6
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 200
+    - editorName: Ai_Mon_DarkCave_BossSeeker_Atk_Projectile
+      abilityPrefab:
+        guid: d821d693f55380548a5c900ef0d4c956
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 200
+    - editorName: Ai_Mon_DarkCave_BossSeeker_BlinkBarrage
+      abilityPrefab:
+        guid: ebe7d04463f23d4419e8eae3a0d28203
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_DarkCave_BossSeeker_GreenChaserOrb
+      abilityPrefab:
+        guid: 5d661064da9ec2b4ba974c236875250c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_DarkCave_BossSeeker_PurpleOrb_Instance
+      abilityPrefab:
+        guid: ada55ba626d968249b5b9c76c1ae2832
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Ai_Mon_DarkCave_BossSeeker_RedFissure
+      abilityPrefab:
+        guid: e063c0cc0e1cf1644a8d33d8fb607b2f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_DarkCave_BossSeeker_TunnelVision_SecondPoolAtk
+      abilityPrefab:
+        guid: 5afbdabe446c2e74eb42948915bf8d6c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Ai_Mon_DarkCave_BossSeeker_YellowDiagram_MainInstance
+      abilityPrefab:
+        guid: 4aa809d76bafbfc4282545100cfa7b72
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Ai_Mon_DarkCave_BossSeeker_YellowDiagram_SubInstance
+      abilityPrefab:
+        guid: 89684a70543097f4c8a4af97c664b0ca
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Se_Mon_DarkCave_BossSeeker_Blink
+      abilityPrefab:
+        guid: 7ea106e2aa0518a46ab2c0743f62e046
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_DarkCave_BossSeeker_Hallucination
+      abilityPrefab:
+        guid: 4f3cbe75d36b83b4a8a17587ac670976
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_DarkCave_BossSeeker_TunnelVision
+      abilityPrefab:
+        guid: 5e0f3f55e23b9004ca5a18fed1d2a923
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_DarkCave_BossSeeker_TunnelVision_Disappear
+      abilityPrefab:
+        guid: 6d7c2ade8a1409b40934bc358afd1354
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+  - editorName: Mon_DarkCave_CaveBat
+    monsterPrefab:
+      guid: 074b38732ad4d454d953130dc7201b90
+      typeName: Mon_DarkCave_CaveBat
+      typeAssemblyQualifiedName: Mon_DarkCave_CaveBat, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_CaveBat_Atk
+      abilityPrefab:
+        guid: a09b903d5ce104b4db1d904809bd4098
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_DarkCave_CaveBat_Dash
+      abilityPrefab:
+        guid: d5635cdcb0a63824b9e1ca74ad5487c8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_DarkCave_CaveSpider
+    monsterPrefab:
+      guid: ad312488df695dd43a726e09201aa514
+      typeName: Mon_DarkCave_CaveSpider
+      typeAssemblyQualifiedName: Mon_DarkCave_CaveSpider, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_CaveSpider_Atk
+      abilityPrefab:
+        guid: 0648d8c42b5dd3a469de6a741813a14b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Forest_SpiderWarrior_Jump
+      abilityPrefab:
+        guid: a03ca68508ac39845a52760ce1739af8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_DarkCave_DarkElemental
+    monsterPrefab:
+      guid: aa51cc656ea1c894ea3311e528a51983
+      typeName: Mon_DarkCave_DarkElemental
+      typeAssemblyQualifiedName: Mon_DarkCave_DarkElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_DarkElemental_Atk_Projectile
+      abilityPrefab:
+        guid: bf510321059f77544885768d9b9dbf1b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+    - editorName: Ai_Mon_DarkCave_DarkElemental_Barrage_Arrow
+      abilityPrefab:
+        guid: e8380d26ffd88534eb796d240b403579
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 30
+    - editorName: Ai_Mon_DarkCave_DarkElemental_Barrage_Spawner
+      abilityPrefab:
+        guid: 2ef42e19e8c3dfd4abfd4abae740fc91
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_DarkCave_DarkElemental_Teleport
+      abilityPrefab:
+        guid: 3699d8f8fe1b62f4b830c9ffeac60f6f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_DarkCave_NightOlm
+    monsterPrefab:
+      guid: 3cb9cd901e44cb64086646b8f08f3e33
+      typeName: Mon_DarkCave_NightOlm
+      typeAssemblyQualifiedName: Mon_DarkCave_NightOlm, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_MirageSkin_Delusion_Missile
+      abilityPrefab:
+        guid: 184eec8ae3dce2f488c0f619af0a3d81
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+    - editorName: Ai_MirageSkin_Delusion_Missile_Explode
+      abilityPrefab:
+        guid: a8c5f41eaa24ee8499d7a076260bc2fb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+    - editorName: Ai_Mon_DarkCave_NightOlm_Atk
+      abilityPrefab:
+        guid: 9fb169f9a975d1d4eaef82beb83190b7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_DarkCave_NightOlm_Atk_Projectile
+      abilityPrefab:
+        guid: 92dba1d51e52473428273ca93d149a6f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 40
+  - editorName: Mon_DarkCave_Oppressor
+    monsterPrefab:
+      guid: ac3527ea2fae9ca47adf94dc4f8176c2
+      typeName: Mon_DarkCave_Oppressor
+      typeAssemblyQualifiedName: Mon_DarkCave_Oppressor, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_Oppressor_Atk
+      abilityPrefab:
+        guid: f4e9b68dea7d5b34fbb95699aeef1d2f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_DarkCave_Oppressor_Hypnotize
+      abilityPrefab:
+        guid: 64262ff11c1cd8e4db7d1e3400f77f4f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_DarkCave_SeekerHallucination
+    monsterPrefab:
+      guid: 4936197cf5701b946a22c9cbb4783372
+      typeName: Mon_DarkCave_SeekerHallucination
+      typeAssemblyQualifiedName: Mon_DarkCave_SeekerHallucination, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_DarkCave_BossSeeker_Atk
+      abilityPrefab:
+        guid: 538639b2203769f4eae8353a9c19cc99
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Despair_BossAzurak
+    monsterPrefab:
+      guid: af6258fc36630ab4bba026ac82be0c37
+      typeName: Mon_Despair_BossAzurak
+      typeAssemblyQualifiedName: Mon_Despair_BossAzurak, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_BossAzurak_Atk_InitDamage
+      abilityPrefab:
+        guid: 0dccd8d6332ad074eb7e982c8446309d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Despair_BossAzurak_Atk_SubDamage
+      abilityPrefab:
+        guid: 79d7cec0a15705740a4e20ff0c7bd9e4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 293
+    - editorName: Ai_Mon_Despair_BossAzurak_Atk_SubSpawner
+      abilityPrefab:
+        guid: 1a14be88e488385479547aa073b7c39b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 59
+    - editorName: Ai_Mon_Despair_BossAzurak_Roll
+      abilityPrefab:
+        guid: 72cc30cc4f2011641840efa5365e7c34
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Despair_BossAzurak_StompBlock
+      abilityPrefab:
+        guid: 954880c2528584840a1ac5b70daff8dc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Despair_BossAzurak_StompBlock_Artillery
+      abilityPrefab:
+        guid: 32bd74be70cdc5f4eb6f85aa1935305d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 90
+    - editorName: Ai_Mon_Despair_BossAzurak_StompBlock_Artillery_Damage
+      abilityPrefab:
+        guid: 64743714f703ac44288de289d2b1f33a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 90
+    - editorName: Ai_Mon_Despair_BossAzurak_StompGlobal
+      abilityPrefab:
+        guid: 43686c3b1ae6bb84282c1499443e03ac
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Despair_BossAzurak_StompTargetArea
+      abilityPrefab:
+        guid: 596034c125efa924eb1f382e787ae1be
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Despair_BossAzurak_SummonDisplacers
+      abilityPrefab:
+        guid: b73409cb77fca8d49ae9233204bad999
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Despair_BossAzurak_Hide
+      abilityPrefab:
+        guid: 7ec302cf4fef149418f7bc2b7952182b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Se_Mon_Despair_BossAzurak_Roll_DeathInterrupt
+      abilityPrefab:
+        guid: 4980bae35eeb0794baa2487704de9f1c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+  - editorName: Mon_Despair_Displacer
+    monsterPrefab:
+      guid: eed14132b128cb34194bee300c2dd9af
+      typeName: Mon_Despair_Displacer
+      typeAssemblyQualifiedName: Mon_Despair_Displacer, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_Displacer_Atk
+      abilityPrefab:
+        guid: a825bd16b9ee8c741b3d74b4afd60cfe
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 6
+    - editorName: Ai_Mon_Despair_Displacer_Blink
+      abilityPrefab:
+        guid: 1ecd6974e1da8444696c5bfa08d7845a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Despair_Displacer_Dash
+      abilityPrefab:
+        guid: 4690884530e0ca24da3e3524e1cea3fd
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Despair_Displacer_SpawnEgg
+      abilityPrefab:
+        guid: b11a43c71a4048f4ca55c81bd4fc5cb3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Despair_DreadBug
+    monsterPrefab:
+      guid: ed1fbe7ed7161a741b0c389017b24d16
+      typeName: Mon_Despair_DreadBug
+      typeAssemblyQualifiedName: Mon_Despair_DreadBug, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_DreadBug_Atk
+      abilityPrefab:
+        guid: 1e026c4909e7d954fb646b57c10d2c75
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 4
+    - editorName: Ai_Mon_Despair_DreadBug_Jump
+      abilityPrefab:
+        guid: 2bfdb35bb42adeb43bb3146903bfb052
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Despair_DreadBug_JumpBack
+      abilityPrefab:
+        guid: a40887215d3c09b44ac8ced0c403bc75
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+  - editorName: Mon_Despair_ParalyticFly
+    monsterPrefab:
+      guid: 54ed44d54acd83c48a904d0ce4cf1cb6
+      typeName: Mon_Despair_ParalyticFly
+      typeAssemblyQualifiedName: Mon_Despair_ParalyticFly, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_ParalyticFly_Atk
+      abilityPrefab:
+        guid: e30156a1ee0deca479c2b9156851fc9e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 8
+    - editorName: Ai_Mon_Despair_ParalyticFly_Melee
+      abilityPrefab:
+        guid: 7ce1310ad543c0344b6ce0e8d05758c3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Despair_ParalyticFly_Paralyze
+      abilityPrefab:
+        guid: 661dbdc6df778534db6fe5024324c4fc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Despair_ParalyticFly_Atk_Instance
+      abilityPrefab:
+        guid: 928739ad1dcc1514a912833dc69d14da
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+    - editorName: Se_Mon_Despair_ParalyticFly_Paralyze
+      abilityPrefab:
+        guid: e70abb44188c0df4b8028a54a7434f78
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+  - editorName: Mon_Despair_UnstableRat
+    monsterPrefab:
+      guid: ad877ee065f44744f9dac8daeadb1618
+      typeName: Mon_Despair_UnstableRat
+      typeAssemblyQualifiedName: Mon_Despair_UnstableRat, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_UnstableRat_Atk
+      abilityPrefab:
+        guid: 6482358b5b0478f4fa1c1d4322e91e8e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Despair_UnstableRat_Explosion
+      abilityPrefab:
+        guid: f07422cf7a982f9448bd6795e286edb5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+  - editorName: Mon_Despair_WretchedArtillery
+    monsterPrefab:
+      guid: 0c7f8580dc285a74fb466ee22f4774d2
+      typeName: Mon_Despair_WretchedArtillery
+      typeAssemblyQualifiedName: Mon_Despair_WretchedArtillery, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Despair_WretchedArtillery_BarrageAtk
+      abilityPrefab:
+        guid: b0b29b33e9e75ab40874078a040c34b2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Ai_Mon_Despair_WretchedArtillery_BarrageAtk_AoE
+      abilityPrefab:
+        guid: 48e75e8c2fec9e34ca6f33de0db42fd0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 15
+    - editorName: Ai_Mon_Despair_WretchedArtillery_BarrageAtk_Missile
+      abilityPrefab:
+        guid: 2f8595cde2367244681d2b62aa7ead4b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 15
+    - editorName: Ai_Mon_Despair_WretchedArtillery_Melee
+      abilityPrefab:
+        guid: dddab8d84386ca94f9d121f89b3f632d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Forest_BossDemon
+    monsterPrefab:
+      guid: 0692b741f5041b240800c109d26de785
+      typeName: Mon_Forest_BossDemon
+      typeAssemblyQualifiedName: Mon_Forest_BossDemon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_BossDemon_AltSkill_LineAtk
+      abilityPrefab:
+        guid: 3913699c2838349458266fd31ea5cecb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 200
+    - editorName: Ai_Mon_Forest_BossDemon_AltSkill_LineAtk_Spawner
+      abilityPrefab:
+        guid: f20cf0df2dab2bd49875b9b196c1661e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_AltSkill_Stomp
+      abilityPrefab:
+        guid: 4994f1310ad253240a95969e49f2ad31
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_AltSkill_Stomp_Tree
+      abilityPrefab:
+        guid: b465ede2216b16045bac03a5530861b7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 200
+    - editorName: Ai_Mon_Forest_BossDemon_Atk
+      abilityPrefab:
+        guid: 9168b5ffacfdea3408399627a9fe6286
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_Blink
+      abilityPrefab:
+        guid: e2acdbd19a425de4aa4a54f17121bc0a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_DelayedAtk
+      abilityPrefab:
+        guid: efd850743322d47459fa3775c1968816
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles
+      abilityPrefab:
+        guid: 9934bee6f1e123546a501d110f1a9a49
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_MainSkill_SpawnMissiles_Missile
+      abilityPrefab:
+        guid: b39c46f83dfbff14690135c54a5c89b8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 200
+    - editorName: Ai_Mon_Forest_BossDemon_MainSkill_Stomp
+      abilityPrefab:
+        guid: bef6d5664381820478ae22395e695b06
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_MainSkill_Stomp_Tree
+      abilityPrefab:
+        guid: 15992d183fa6d4a42963b96e72e542ff
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 200
+    - editorName: Ai_Mon_Forest_BossDemon_Spawn
+      abilityPrefab:
+        guid: eda5c459c2d38bc42b6a891952fc0060
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Forest_BossDemon_SpecialAtk_Instance
+      abilityPrefab:
+        guid: 61a63047ab5d165429aa02bcf45351f6
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 20
+  - editorName: Mon_Forest_Hound
+    monsterPrefab:
+      guid: 33ff0703328e9554b8d1d75bb639b119
+      typeName: Mon_Forest_Hound
+      typeAssemblyQualifiedName: Mon_Forest_Hound, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_Hound_Atk
+      abilityPrefab:
+        guid: de8b5b0e0cf3a1549a9260841b843bdf
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Forest_Hound_Charge
+      abilityPrefab:
+        guid: 6a9dcd0afabebcb43944d2301ce4a5a1
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Forest_Scarab
+    monsterPrefab:
+      guid: 9ae62e99d793d32409e555b5a4942e20
+      typeName: Mon_Forest_Scarab
+      typeAssemblyQualifiedName: Mon_Forest_Scarab, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_Scarab_Atk
+      abilityPrefab:
+        guid: d9a8af4989bc42a43a4dece5841174e2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Forest_SpiderSpitter
+    monsterPrefab:
+      guid: 6087916f117e24e44bcbc6a419bced8c
+      typeName: Mon_Forest_SpiderSpitter
+      typeAssemblyQualifiedName: Mon_Forest_SpiderSpitter, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_SpiderSpitter_Atk
+      abilityPrefab:
+        guid: c28f7103ffbaf6649b1045a478976247
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 4
+    - editorName: Ai_Mon_Forest_SpiderSpitter_Backdash
+      abilityPrefab:
+        guid: 92bafd245e370c24dbae80e3f79fc906
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Forest_SpiderSpitter_Melee
+      abilityPrefab:
+        guid: 9ef08473313ba4a4cb6e955585ffbb5d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Forest_SpiderWarrior
+    monsterPrefab:
+      guid: ccd379b5ec5f8be4f9751611cc74eec1
+      typeName: Mon_Forest_SpiderWarrior
+      typeAssemblyQualifiedName: Mon_Forest_SpiderWarrior, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_SpiderWarrior_Atk
+      abilityPrefab:
+        guid: 45fa7a2703224a448912584628765cd5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Forest_SpiderWarrior_Jump
+      abilityPrefab:
+        guid: a03ca68508ac39845a52760ce1739af8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Forest_Treant
+    monsterPrefab:
+      guid: a0f466853c03a664e873e9f2ec8ec292
+      typeName: Mon_Forest_Treant
+      typeAssemblyQualifiedName: Mon_Forest_Treant, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_Treant_MeleeAtk
+      abilityPrefab:
+        guid: f37538ea4efdc694e85fbb8d57d82205
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Forest_Treant_PowerBomb
+      abilityPrefab:
+        guid: 80842165e000c5a41bba0661a885ed2f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Forest_Treant_Rage
+      abilityPrefab:
+        guid: 3f568ab39c533d3449c034dddee7804c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Ink_Archer
+    monsterPrefab:
+      guid: 393c58fd7e85cf741876467e0a866a0f
+      typeName: Mon_Ink_Archer
+      typeAssemblyQualifiedName: Mon_Ink_Archer, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_Archer_Atk
+      abilityPrefab:
+        guid: 32daf6b079817f34b857b74d34c280f9
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_Archer_Dodge
+      abilityPrefab:
+        guid: 4ffad9edd9189a246ab67129a46d2d6b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Ink_BossDarkMoon
+    monsterPrefab:
+      guid: fa7153e178b02744d8fae196cbd63f3f
+      typeName: Mon_Ink_BossDarkMoon
+      typeAssemblyQualifiedName: Mon_Ink_BossDarkMoon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_BossDarkMoon_Blade
+      abilityPrefab:
+        guid: fc2695a2ab47f7a4a9a5c26cc8300023
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 96
+    - editorName: Ai_Mon_Ink_BossDarkMoon_Eclipse
+      abilityPrefab:
+        guid: cb385a265c0e21e4d952a26c8d560816
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossDarkMoon_Hammer
+      abilityPrefab:
+        guid: abc1533f0210c71429f3b3d48886bc86
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossDarkMoon_ShortDash
+      abilityPrefab:
+        guid: c71af3e057da36c4b9e0b4cdd146ea94
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossDarkMoon_SpawnEgoSword_Controller
+      abilityPrefab:
+        guid: e86b9a64e01692d4f92d598d04536544
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossDarkMoon_Spear
+      abilityPrefab:
+        guid: dd0500a27c6344c47a3ec10289a6ba14
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 96
+  - editorName: Mon_Ink_BossWhiteNight
+    monsterPrefab:
+      guid: cb066b2a92ab4cc4ea2af6f453b3197e
+      typeName: Mon_Ink_BossWhiteNight
+      typeAssemblyQualifiedName: Mon_Ink_BossWhiteNight, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_BossWhiteNight_AltAtk
+      abilityPrefab:
+        guid: 211fc07a64aa6f541ba4c126d797118f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 20
+    - editorName: Ai_Mon_Ink_BossWhiteNight_AltAtk_Ready
+      abilityPrefab:
+        guid: 573e857fbb3189e47978768ebb0f50fd
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 20
+    - editorName: Ai_Mon_Ink_BossWhiteNight_AtkInstance
+      abilityPrefab:
+        guid: b51bec1111a2bd348b8ffa64549e413e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 12
+    - editorName: Ai_Mon_Ink_BossWhiteNight_BuddhasPalm_Instance
+      abilityPrefab:
+        guid: 046cadcf8415d4d40854584efbee9783
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 45
+    - editorName: Ai_Mon_Ink_BossWhiteNIght_BuddhasPalm_Spawner
+      abilityPrefab:
+        guid: a415493af670b124bb8d1ec80dcb0662
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossWhiteNight_Cataclysm
+      abilityPrefab:
+        guid: 08470bf1fab82bf4d9ad000fe4519641
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossWhiteNight_Cataclysm_Instance
+      abilityPrefab:
+        guid: 29bd0f5bc35664a40b01ff0c04024f06
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 6
+    - editorName: Ai_Mon_Ink_BossWhiteNight_Cataclysm_SafeZone
+      abilityPrefab:
+        guid: 257fe588f53999d438fc078a719f44f7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 6
+    - editorName: Ai_Mon_Ink_BossWhiteNight_DestructionWave
+      abilityPrefab:
+        guid: 0cafc4a8c8a9f0b4ba005c8464b42a21
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossWhiteNight_DestructionWave_Wave
+      abilityPrefab:
+        guid: eeb16a306492e944aadedb490db3cf4c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 6
+    - editorName: Ai_Mon_Ink_BossWhiteNight_Oppression
+      abilityPrefab:
+        guid: dc885cb8def00df4bba722e538092116
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossWhiteNight_RageInstance
+      abilityPrefab:
+        guid: c619ea34470abf14cabd614421256143
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 129
+    - editorName: Ai_Mon_Ink_BossWhiteNight_RageInstance_Rock
+      abilityPrefab:
+        guid: a2b063f887637044297fa4ae4e416db0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 36
+    - editorName: Ai_Mon_Ink_BossWhiteNight_RageInstance_RockSpawner
+      abilityPrefab:
+        guid: 6a44b1b778b4723469842636a5a4c39b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Ink_BossWhiteNight_Ready
+      abilityPrefab:
+        guid: 6d51d2cba010017419043a84b3a4335b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Ink_BossWhiteNight_Cataclysm
+      abilityPrefab:
+        guid: 78265c28e223f8442b649e1b3b0be7d0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Ink_BossWhiteNight_Cataclysm_NotSafe
+      abilityPrefab:
+        guid: c614d2bbc7843f34bbd66a107a461950
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 6
+  - editorName: Mon_Ink_DivineAnimal
+    monsterPrefab:
+      guid: a2f9ec9db6672ba44ac5d00a2207f7d5
+      typeName: Mon_Ink_DivineAnimal
+      typeAssemblyQualifiedName: Mon_Ink_DivineAnimal, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_DivineAnimal_Atk
+      abilityPrefab:
+        guid: a1689282b72107940b17fea3c08bf07d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_DivineAnimal_Bite
+      abilityPrefab:
+        guid: fd9eb06d3bd42814cac671a2c0c1cc48
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_DivineAnimal_Missile
+      abilityPrefab:
+        guid: 87bdb5efef810974386ec93bb40af146
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+    - editorName: Ai_Mon_Ink_DivineAnimal_Missile_Sub
+      abilityPrefab:
+        guid: 24d7afb7641cdf94eaddeed6255f82d4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_DivineAnimal_Stomp
+      abilityPrefab:
+        guid: 1485f1d70b05734409f35a6787178b24
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+  - editorName: Mon_Ink_EgoSword
+    monsterPrefab:
+      guid: 16add519b5eabeb4884f1015d8210d28
+      typeName: Mon_Ink_EgoSword
+      typeAssemblyQualifiedName: Mon_Ink_EgoSword, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_EgoSword_Melee
+      abilityPrefab:
+        guid: edb7e7b207209df478abe7641a05ff2a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Ink_GhostBlade
+    monsterPrefab:
+      guid: 631d85ee1c33a98458776d5209d90d76
+      typeName: Mon_Ink_GhostBlade
+      typeAssemblyQualifiedName: Mon_Ink_GhostBlade, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_GhostBlade_MeleeAtk
+      abilityPrefab:
+        guid: e254d13f9b56ad24d9110d4bb093fee7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_GhostBlade_SwiftStep
+      abilityPrefab:
+        guid: 1a62c81de47d7c940bb8619abd498ab0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_GhostBlade_SwiftStep_Atk
+      abilityPrefab:
+        guid: fe19b236f7e79b444845867212dabe65
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+    - editorName: Ai_Mon_Ink_GhostBlade_SwiftStep_Projectile
+      abilityPrefab:
+        guid: dc31924893f2936459bfb717eaf82862
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+  - editorName: Mon_Ink_GhostSpear
+    monsterPrefab:
+      guid: 6c086b1050b7a29408f18c64893b97f8
+      typeName: Mon_Ink_GhostSpear
+      typeAssemblyQualifiedName: Mon_Ink_GhostSpear, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_GhostSpear_Atk
+      abilityPrefab:
+        guid: eede0d9f91167a84eb48685b431a2d17
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_GhostSpear_Dash
+      abilityPrefab:
+        guid: dc8a88e809e21564ab1562a67358ea5a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Ink_Tiger
+    monsterPrefab:
+      guid: 0f0f35d8893ec7f4cbe69be776b1356b
+      typeName: Mon_Ink_Tiger
+      typeAssemblyQualifiedName: Mon_Ink_Tiger, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Ink_Tiger_Atk
+      abilityPrefab:
+        guid: f78baa170bff28348b6c035f1bb790d7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_Tiger_DashAtk
+      abilityPrefab:
+        guid: 86306843a1fe68548896f27fac1024fb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Ink_Tiger_ShadowWalk
+      abilityPrefab:
+        guid: cdca484a42338c84dbb6c436b7d6c8f8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Ink_Tiger_Walk
+      abilityPrefab:
+        guid: bec270ba92574ca47ac9f89fcfcb3324
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_LavaLand_BossInfernus
+    monsterPrefab:
+      guid: c84dd7349182a7647b9eee4fd72ffceb
+      typeName: Mon_LavaLand_BossInfernus
+      typeAssemblyQualifiedName: Mon_LavaLand_BossInfernus, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Atk
+      abilityPrefab:
+        guid: d453452f6b9753444bd9910e41878d09
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_LavaLand_BossInfernus_BreathFire
+      abilityPrefab:
+        guid: 75fe5956d19f8f042b87dcf58874c638
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Jump
+      abilityPrefab:
+        guid: 05b2ce0d79e339c468a72c555cc2dfb4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Jump_Land
+      abilityPrefab:
+        guid: 4b56b92d53b028e4ab40a500b355c4a0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 12
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Meteor
+      abilityPrefab:
+        guid: 08daffe7d2158a141afc8723cb7c201d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 300
+    - editorName: Ai_Mon_LavaLand_BossInfernus_MeteorSpawner
+      abilityPrefab:
+        guid: 142b0443a39cda94ca5bdf1ad3e3be70
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 12
+    - editorName: Ai_Mon_LavaLand_BossInfernus_PowerBomb_FlamePillar
+      abilityPrefab:
+        guid: 73ad2cb4374c4bc4090ca22b9f6c4efc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 20
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Roar
+      abilityPrefab:
+        guid: 932a57c80d55f59418b2c512a7d8c465
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 12
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Roar_Projectile
+      abilityPrefab:
+        guid: f0ab836b02335c64ea71919d1d9aa21d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 20
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Stomp
+      abilityPrefab:
+        guid: a796c4432560a2144a2588268a79c33d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_LavaLand_BossInfernus_Stomp_Eruption
+      abilityPrefab:
+        guid: 684a69483b7f363478966241a6aff87b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 64
+    - editorName: Ai_Mon_LavaLand_BossInfernus_WallStunKnockback
+      abilityPrefab:
+        guid: b8b8f2754a3aea34a931e4c4dcd626a3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 29
+    - editorName: Se_Mon_LavaLand_BossInfernus_InvulShield
+      abilityPrefab:
+        guid: 922cd861530ba264ea184db524e30222
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_LavaLand_BossInfernus_Jump_Invul
+      abilityPrefab:
+        guid: 73d83a7771af04b4ea306b7d59302837
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 12
+  - editorName: Mon_LavaLand_FireElemental
+    monsterPrefab:
+      guid: 37fc7771d7a2b5a45b711233e00c9f45
+      typeName: Mon_LavaLand_FireElemental
+      typeAssemblyQualifiedName: Mon_LavaLand_FireElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_LavaLand_FireElemental_BackDash
+      abilityPrefab:
+        guid: c1765e03135022749a03739ebeccabaf
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_FireElemental_Destruct
+      abilityPrefab:
+        guid: 0a74d7d84cfc6eb4faf6145b6a59b48f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_FireElemental_Explosion
+      abilityPrefab:
+        guid: a801f806c603b03428cad8af5b373b79
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_FireElemental_ExplosionSub
+      abilityPrefab:
+        guid: 2ca2419031e31c34494d705489775f59
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Ai_Mon_LavaLand_FireElemental_LaserAtk
+      abilityPrefab:
+        guid: bfbc8027cc65d944b8d109e8b59e9257
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_LavaLand_InfernoSpider
+    monsterPrefab:
+      guid: ca2a865b585f7cb4fbe7ca8d35bc5adb
+      typeName: Mon_LavaLand_InfernoSpider
+      typeAssemblyQualifiedName: Mon_LavaLand_InfernoSpider, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Forest_SpiderWarrior_Jump
+      abilityPrefab:
+        guid: a03ca68508ac39845a52760ce1739af8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_InfernoSpider_Atk
+      abilityPrefab:
+        guid: 58bf825d6b3e9234bb140898d4a695fe
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_InfernoSpider_LavaAtk
+      abilityPrefab:
+        guid: 1814aaf5766e5d04aa46c4bdbb9a8bef
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_LavaLand_Magmadon
+    monsterPrefab:
+      guid: d131001049a874547a47ea086cd1b412
+      typeName: Mon_LavaLand_Magmadon
+      typeAssemblyQualifiedName: Mon_LavaLand_Magmadon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_LavaLand_Magmadon_AtkSpawner
+      abilityPrefab:
+        guid: 34e6c3336e04bd547bb45c52b807f512
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_Magmadon_Charge
+      abilityPrefab:
+        guid: 9f6122002d9e6ec44bc7e11b4e87d7ad
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_Magmadon_Projectile
+      abilityPrefab:
+        guid: e9f5320714e32b545b701c48a1a2ae21
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 10
+  - editorName: Mon_LavaLand_SuperheatedWolf
+    monsterPrefab:
+      guid: daea347fe51952444b8c09ffdb4ade2f
+      typeName: Mon_LavaLand_SuperheatedWolf
+      typeAssemblyQualifiedName: Mon_LavaLand_SuperheatedWolf, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_LavaLand_SuperheatedWolf_Atk
+      abilityPrefab:
+        guid: ea86b49719632b84eb5160a60ffaa0a5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_LavaLand_SuperheatedWolf_SelfDestruct
+      abilityPrefab:
+        guid: c6869b972fad0a54f9c415d481e41158
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_MorasDomain_NightmareBlob
+    monsterPrefab:
+      guid: ccf67b948e575f1498b058e26b5aacd8
+      typeName: Mon_MorasDomain_NightmareBlob
+      typeAssemblyQualifiedName: Mon_MorasDomain_NightmareBlob, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_MorasDomain_NightmareBlob_Atk
+      abilityPrefab:
+        guid: 0405ec1d48d4840428df87d1f8858bd3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Polaris
+    monsterPrefab:
+      guid: 91740bd2ee420124ba2e2e65148fabe3
+      typeName: Mon_Polaris
+      typeAssemblyQualifiedName: Mon_Polaris, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Polaris_Smite
+      abilityPrefab:
+        guid: 6c9d45bbcdddea9408ea8e074a60f410
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Primus_BossPrimusAeron
+    monsterPrefab:
+      guid: ca2beb7fe50882d419c18845a7d51090
+      typeName: Mon_Primus_BossPrimusAeron
+      typeAssemblyQualifiedName: Mon_Primus_BossPrimusAeron, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adaptation_Orb
+      abilityPrefab:
+        guid: 3ecce18112d4fa846aeecaa5ab408348
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 35
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Arbalest
+      abilityPrefab:
+        guid: 6eca00c353a51cd49be13c867b4513d7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Arbalest_Projectile
+      abilityPrefab:
+        guid: 6cabf6dc1a1bacd4fa2f5f348b7d6423
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 29
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Atk
+      abilityPrefab:
+        guid: 67b9123943d032f48b9fd41c5985a52e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 257
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Doom_Meteor
+      abilityPrefab:
+        guid: 515935278598fde46a282d8b42693a9a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 24
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Doom_Meteor_SubFireball
+      abilityPrefab:
+        guid: 8106b3fa2e4cb46418ba57d81f50044d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 400
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_IceBlock_Damage
+      abilityPrefab:
+        guid: a3835b82ff3e26d48bf64f405b2ae5a4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 11
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_IceClaw
+      abilityPrefab:
+        guid: 801c3a8af13d51e449c5bb2100dc468a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_SmiteStorm
+      abilityPrefab:
+        guid: 1c51ffa52cd1d03409c05bd9db34b2e8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_SmiteStorm_Smite
+      abilityPrefab:
+        guid: e79d3b95a9db763439deb8bb8f4ef214
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 305
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Starfall
+      abilityPrefab:
+        guid: c03454f49f7c77d439f65fc928a9a3c7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Adapt_Starfall_Instance
+      abilityPrefab:
+        guid: d7c1951d9a29c224483de10ba6f05319
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 168
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Dash
+      abilityPrefab:
+        guid: a8c12cc2e275f064081d43b3566192b5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 95
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_Atk
+      abilityPrefab:
+        guid: 62104e942dab8954aa61a326c8e7f90a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 155
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_DropGiantSword
+      abilityPrefab:
+        guid: 4c8c785b2e7b5dd438bd557faecd1e36
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_GoldRain_Attack
+      abilityPrefab:
+        guid: dbe5998b720e0b74396e5ffb092c1cf5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 129
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_GoldRain_Attack_SubInstance
+      abilityPrefab:
+        guid: 31611dd5fb771f149a0f692b153de604
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 24
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_GoldRain_RainInstance
+      abilityPrefab:
+        guid: 46fed41d6a41b814988c77168efb8fc7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 223
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_Grab
+      abilityPrefab:
+        guid: 3caa23734b6b65a44ba85b0b1c6a35f4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_JumpAttack
+      abilityPrefab:
+        guid: 4bf25661dd4ef434dbc62328327a8324
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_JumpAttack_CircleInstance
+      abilityPrefab:
+        guid: def81ac3d1cddd346a3b340e0b53d67a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 27
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_JumpAttack_ConeInstance
+      abilityPrefab:
+        guid: 601d3c2d012668f4694f159315a18889
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 135
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Force_Swipe
+      abilityPrefab:
+        guid: b53f3beedc1e87a4193938388ec57f38
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 78
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_PhaseSwitcher_GreatSword
+      abilityPrefab:
+        guid: dd1aa4768b9e9d8429a7e0b742a571e2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_Atk
+      abilityPrefab:
+        guid: e00293e16f0617d41a4db998322b99b7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 39
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_Atk_FirstSwipe
+      abilityPrefab:
+        guid: 3537fc6de9ef7df4dbcff93d41ee630a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 38
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_Atk_SecondSwipe
+      abilityPrefab:
+        guid: ba0bcb138573244419b6a8552ced763f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 38
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_DashAttack
+      abilityPrefab:
+        guid: 76e1e9b325ef89d45b972217857479cc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_MassDelusion
+      abilityPrefab:
+        guid: faa2f8afa1de0a24fb5974e0ec2ca23a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_MassSilence_Instance
+      abilityPrefab:
+        guid: 21e65890632699d4787b39e45dfe02f2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 21
+    - editorName: Ai_Mon_Primus_BossPrimusAeron_Rage_MassSilence_Spawner
+      abilityPrefab:
+        guid: 720737a2657e1f6429348ee175782e87
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Primus_SpawnAttack
+      abilityPrefab:
+        guid: a7d324c9f49f83c48b68f9f7c1caf20f
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Adaptation
+      abilityPrefab:
+        guid: b6be88554e4008f4492a9b34254051ee
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Adapt_Doom_Initial
+      abilityPrefab:
+        guid: 88400bde6c8494a40809c15660dff0b4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Adapt_Doom_Ongoing
+      abilityPrefab:
+        guid: 242e21c38f09e214fb4bf78fd51b9000
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Adapt_IceBlock
+      abilityPrefab:
+        guid: 19e44508fe9bda242ac2c94775b4a4e4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Force_GoldRain
+      abilityPrefab:
+        guid: 1b5ce88c7425d284ca8eee993302ce3c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Force_GoldRain_Disappear
+      abilityPrefab:
+        guid: 3ccbba6ee3006a44e91b191a5fa630e2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 24
+    - editorName: Se_Mon_Primus_BossPrimusAeron_PhaseSwitcher
+      abilityPrefab:
+        guid: 08c9c99079e88a340ba6f6485f7735b6
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Primus_BossPrimusAeron_Rage_DecayingShield
+      abilityPrefab:
+        guid: 464f34a4421a5bc4faf09365279e4e5d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Primus_Pizza_Fly
+      abilityPrefab:
+        guid: 3d714eed1901dce4eafc5f1f7d6759d0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+  - editorName: Mon_Sky_Baam
+    monsterPrefab:
+      guid: 6b8c596c63750d44bbbac1b882f197d3
+      typeName: Mon_Sky_Baam
+      typeAssemblyQualifiedName: Mon_Sky_Baam, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_Baam_Atk
+      abilityPrefab:
+        guid: 75e392ddb9a05c54ea30c5d8d97e4acf
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 13
+    - editorName: Ai_Mon_Sky_Baam_Teleport
+      abilityPrefab:
+        guid: e8675109c2839524eb331026839239a7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 5
+    - editorName: Ai_Mon_Sky_Baam_TeleportSequence
+      abilityPrefab:
+        guid: fecad6b3dca4f9a47870022169a3b12d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 5
+  - editorName: Mon_Sky_BigBaam_Buffer
+    monsterPrefab:
+      guid: 8497bb4e4486fd548922581cebf3d916
+      typeName: Mon_Sky_BigBaam_Buffer
+      typeAssemblyQualifiedName: Mon_Sky_BigBaam_Buffer, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_BigBaam_BeamAtk
+      abilityPrefab:
+        guid: 23cd5cb927c87de409663064d8cabe98
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Sky_BigBaam_Melee
+      abilityPrefab:
+        guid: 3fb52eb57efc9ee4a99960398c45a2dc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Sky_BigBaam_Main_Buff_Buffed
+      abilityPrefab:
+        guid: 2c9ed38713275f045a9226e0326facf7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Sky_BigBaam_Regular
+    monsterPrefab:
+      guid: f4fd9b4ae11f68546afcb3b2cb16c3f8
+      typeName: Mon_Sky_BigBaam_Regular
+      typeAssemblyQualifiedName: Mon_Sky_BigBaam_Regular, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_BigBaam_BeamAtk
+      abilityPrefab:
+        guid: 23cd5cb927c87de409663064d8cabe98
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 14
+    - editorName: Ai_Mon_Sky_BigBaam_Melee
+      abilityPrefab:
+        guid: 3fb52eb57efc9ee4a99960398c45a2dc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 8
+  - editorName: Mon_Sky_BigBaam_Rooter
+    monsterPrefab:
+      guid: 4188544e42ef34d4e890b870b1ab116f
+      typeName: Mon_Sky_BigBaam_Rooter
+      typeAssemblyQualifiedName: Mon_Sky_BigBaam_Rooter, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_BigBaam_BeamAtk
+      abilityPrefab:
+        guid: 23cd5cb927c87de409663064d8cabe98
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 16
+    - editorName: Ai_Mon_Sky_BigBaam_Main_Root
+      abilityPrefab:
+        guid: 2ac3d2a69e0479949b027c0989cec370
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 6
+    - editorName: Ai_Mon_Sky_BigBaam_Melee
+      abilityPrefab:
+        guid: 3fb52eb57efc9ee4a99960398c45a2dc
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_Sky_BigBaam_Main_Root_Slowed
+      abilityPrefab:
+        guid: 12fee350ac7c390499c98fa4e76b230b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 12
+  - editorName: Mon_Sky_BossNyx
+    monsterPrefab:
+      guid: d14879a7c1f558041886a29cef613ee6
+      typeName: Mon_Sky_BossNyx
+      typeAssemblyQualifiedName: Mon_Sky_BossNyx, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_BossNyx_AltTeleport
+      abilityPrefab:
+        guid: 807ff7ed4fe989847a405f5d2edf81c2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 24
+    - editorName: Ai_Mon_Sky_BossNyx_Atk
+      abilityPrefab:
+        guid: b486b780b7a7b9c4f8c24b29dfc7ab30
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 35
+    - editorName: Ai_Mon_Sky_BossNyx_Blackhole
+      abilityPrefab:
+        guid: b4eab0cec40606e438a44289dc9361cd
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Ai_Mon_Sky_BossNyx_CreateSeeds
+      abilityPrefab:
+        guid: 77a2ed41a805fd84d9b3820495d9163c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 11
+    - editorName: Ai_Mon_Sky_BossNyx_LaserAtk_Instance
+      abilityPrefab:
+        guid: 4e97e3e412982dd488dcdccf8492fd38
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 40
+    - editorName: Ai_Mon_Sky_BossNyx_LineAtk
+      abilityPrefab:
+        guid: a9611b2acda14e34c964ab38f771f78a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 76
+    - editorName: Ai_Mon_Sky_BossNyx_PillarOfStars
+      abilityPrefab:
+        guid: 6520147a561a7684090ab15995b7b5ce
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 35
+    - editorName: Ai_Mon_Sky_BossNyx_Starfall
+      abilityPrefab:
+        guid: 06097e356fc15224eaf23ba2be4742a2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 27
+    - editorName: Ai_Mon_Sky_BossNyx_Starfall_Instance
+      abilityPrefab:
+        guid: a00f051970fbbd943a0563308e7f2a84
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 40
+    - editorName: Ai_Mon_Sky_BossNyx_StellarDash
+      abilityPrefab:
+        guid: be3af0b361c46c64c8eff2ecfe9d5b7b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Ai_Mon_Sky_BossNyx_Swipe
+      abilityPrefab:
+        guid: 4489011164f2a6f4ca4f840e85a51500
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 21
+    - editorName: Ai_Mon_Sky_BossNyx_Teleport
+      abilityPrefab:
+        guid: 8788f84aee3c77c4a828a1b494288da4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 38
+  - editorName: Mon_Sky_LittleBaam
+    monsterPrefab:
+      guid: 0d9c6e2d71c94c5479672dc168add7e7
+      typeName: Mon_Sky_LittleBaam
+      typeAssemblyQualifiedName: Mon_Sky_LittleBaam, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_LittleBaam_Atk
+      abilityPrefab:
+        guid: bff8e1b597ca8e94aa16f45da39e5825
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 5
+    - editorName: Ai_Mon_Sky_LittleBaam_Reposition
+      abilityPrefab:
+        guid: 6f640d487d9b69a48bdfffcd55b132aa
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+  - editorName: Mon_Sky_StarSeed
+    monsterPrefab:
+      guid: 208ea5ff7f229c14c86a2f0c393c9bb0
+      typeName: Mon_Sky_StarSeed
+      typeAssemblyQualifiedName: Mon_Sky_StarSeed, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_StarSeed_Atk
+      abilityPrefab:
+        guid: bac20126ae365af41bc5626c3547962e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 9
+    - editorName: Ai_Mon_Sky_StarSeed_SelfDestruct
+      abilityPrefab:
+        guid: 7a3fc05c5414e314480ac071e26ba877
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 1
+    - editorName: Ai_Mon_Sky_StarSeed_SelfDestruct_Projectile
+      abilityPrefab:
+        guid: 0f8c3a21a333b8d47b365541c506b858
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+  - editorName: Mon_Sky_StellaMatter
+    monsterPrefab:
+      guid: d4669dd0476aef84c912f51e5e15eda8
+      typeName: Mon_Sky_StellaMatter
+      typeAssemblyQualifiedName: Mon_Sky_StellaMatter, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Sky_StellaMatter_Atk
+      abilityPrefab:
+        guid: 05e5831d421ed264eaca7aeca6626cf1
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Sky_StellaMatter_Melee
+      abilityPrefab:
+        guid: 83ec8af0cdb6c8943b129efd883fcdc3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_Sky_StellaMatter_ThrowMagazine
+      abilityPrefab:
+        guid: 47fef4aa40418134f96416bebffd16e9
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_SnowMountain_BossSkoll
+    monsterPrefab:
+      guid: 0dd22221108973b4183bf1c9a19e50b9
+      typeName: Mon_SnowMountain_BossSkoll
+      typeAssemblyQualifiedName: Mon_SnowMountain_BossSkoll, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Atk
+      abilityPrefab:
+        guid: 877c91bcfc62ef348b7afb5c9d32d641
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 39
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Atk_Damage
+      abilityPrefab:
+        guid: 24b86c1c16ef8624b90a25eb8097a690
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 39
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraBlade
+      abilityPrefab:
+        guid: d54ae8dbc2a3e5f40ba73b56348fd1f2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 10
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraBladeRain
+      abilityPrefab:
+        guid: eff315f982426a742a3dd4ff658bd2d1
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraBladeRain_Instance
+      abilityPrefab:
+        guid: 5336e932399c8954984809d7a40ff60c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 180
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraBladeSpawner
+      abilityPrefab:
+        guid: 46ec812902c0f034099cb61307370353
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraExplosion_AfterAtk
+      abilityPrefab:
+        guid: a9cd850a3cd93ff498cd5c2a2228f988
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 30
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraExplosion_Spawner
+      abilityPrefab:
+        guid: 1693607629e726e4ba8f3d7bd3b96997
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_AuraSlice
+      abilityPrefab:
+        guid: 9d80f1d2139c5c04498efa949eb332da
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Capture
+      abilityPrefab:
+        guid: faa5fbfcd4dcb1b4690124347f7ef158
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_DeathFromAbove
+      abilityPrefab:
+        guid: 9b256e1a37ccd014bb3df89efcc4df16
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_DeathFromAbove_Land
+      abilityPrefab:
+        guid: 61d3fa586cdbb1b4ab44cfcc00c0546b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_SummonArrow_Instance
+      abilityPrefab:
+        guid: 981a716b44724ef45aeb99c013ba345a
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 38
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_SummonArrow_Spawner
+      abilityPrefab:
+        guid: 81a96beec956b22429495d9173304ac8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Swipe
+      abilityPrefab:
+        guid: 8c27c863914e24444b075a8697611354
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Sword
+      abilityPrefab:
+        guid: bad3c468d713905438d5c4d0066507d1
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_SnowMountain_BossSkoll_Whirlwind
+      abilityPrefab:
+        guid: 275cc27d5a131a74faf46caa7e9d9c13
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_SnowMountain_BossSkoll_DeathFromAbove_Invulnerable
+      abilityPrefab:
+        guid: 56857de30207f0f44a61a486d5e41dc7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 3
+  - editorName: Mon_SnowMountain_IceElemental
+    monsterPrefab:
+      guid: 8ca201dc695ad5c42b44ad30c67630e6
+      typeName: Mon_SnowMountain_IceElemental
+      typeAssemblyQualifiedName: Mon_SnowMountain_IceElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_IceElemental_Atk
+      abilityPrefab:
+        guid: 4f39af58d3d0cab46a8a2c4d59e52cb5
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 7
+    - editorName: Ai_Mon_SnowMountain_IceElemental_DoubleSwipe
+      abilityPrefab:
+        guid: 3a7edb143df76cc4396c1439d2198fc4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_SnowMountain_IceElemental_IceBreaker
+      abilityPrefab:
+        guid: dbcfb358d28c9e44c9904cb039686961
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_SnowMountain_IceElemental_IceBreaker_SubExplosion
+      abilityPrefab:
+        guid: c54558e1a66511f4daf9310cfd0342c3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 4
+  - editorName: Mon_SnowMountain_LivingShards
+    monsterPrefab:
+      guid: 713ae5236ee3a5844a9b33bd4dee8221
+      typeName: Mon_SnowMountain_LivingShards
+      typeAssemblyQualifiedName: Mon_SnowMountain_LivingShards, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_LivingShards_Atk
+      abilityPrefab:
+        guid: 9d48ec4c5ab005f4bab1c95dd8276adb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 3
+  - editorName: Mon_SnowMountain_Scavenger
+    monsterPrefab:
+      guid: 9f305c7e8255342418d780a61d996395
+      typeName: Mon_SnowMountain_Scavenger
+      typeAssemblyQualifiedName: Mon_SnowMountain_Scavenger, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_Scavenger_Atk
+      abilityPrefab:
+        guid: 89e206d8541b8a2419f0155f99d445fb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 14
+    - editorName: Ai_Mon_SnowMountain_Scavenger_Jump
+      abilityPrefab:
+        guid: bbb66d33568dc25408cc862e73e18c68
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_SnowMountain_Scavenger_Throw
+      abilityPrefab:
+        guid: 62b8dd86dcff734409dab8bf4b157449
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_SnowMountain_SnowWolf
+    monsterPrefab:
+      guid: 1a9929ebf69987a46a5b11982bc4e163
+      typeName: Mon_SnowMountain_SnowWolf
+      typeAssemblyQualifiedName: Mon_SnowMountain_SnowWolf, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_SnowWolf_Atk
+      abilityPrefab:
+        guid: 5f1760a5211e0a54f99ef1688797ee34
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 1
+      countPerMonster: 7
+    - editorName: Ai_Mon_SnowMountain_SnowWolf_Pounce
+      abilityPrefab:
+        guid: fec167dca60a65c49b9cc77012e9c972
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Se_Mon_SnowMountain_SnowWolf_SlowApproach
+      abilityPrefab:
+        guid: 8127db7ed13c89441a5d3d9bbc8af076
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_SnowMountain_VikingWarrior
+    monsterPrefab:
+      guid: 456307d565595284c81bbc9fb71570ee
+      typeName: Mon_SnowMountain_VikingWarrior
+      typeAssemblyQualifiedName: Mon_SnowMountain_VikingWarrior, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_SnowMountain_VikingWarrior_Atk
+      abilityPrefab:
+        guid: 8800e34381c3e0e4e942cdc2cea334f7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+    - editorName: Ai_Mon_SnowMountain_VikingWarrior_SpawnSword
+      abilityPrefab:
+        guid: 01d309b0c9863bd4f9e7b647feab0e66
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Special_AmbushSpawner
+    monsterPrefab:
+      guid: cd40c1357a71f4c4b812e81d4a5d507b
+      typeName: Mon_Special_AmbushSpawner
+      typeAssemblyQualifiedName: Mon_Special_AmbushSpawner, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Special_AmbushSpawner_Spawn
+      abilityPrefab:
+        guid: 3ede680eb22770b48ac4aa986fff76df
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 2
+  - editorName: Mon_Special_BossErebos
+    monsterPrefab:
+      guid: e18174f41a74fbc4e9122df95a736a03
+      typeName: Mon_Special_BossErebos
+      typeAssemblyQualifiedName: Mon_Special_BossErebos, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Special_BossErebos_AntiGravity_Spawner
+      abilityPrefab:
+        guid: 6e3e2a5a888a6af46b73e921dc052813
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_AtkSpawner
+      abilityPrefab:
+        guid: 7020bf85469116743a97994062f8ce52
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_Gaze_Spawner
+      abilityPrefab:
+        guid: 52308987269a87d44b5e443c32ebe41e
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_Meteor
+      abilityPrefab:
+        guid: 971be6ab63274a249bcc43622cbbd302
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_Ripple
+      abilityPrefab:
+        guid: 6fcab1f581e2ec946b075d5fd7e6c93d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_SpawnBlackhole
+      abilityPrefab:
+        guid: 4751d89695645c14baf3923ebed280e7
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_SpawnTormentor_Spawner
+      abilityPrefab:
+        guid: f1b286e8fcad9224ebe32d627275bfcb
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_StarRain_Spawner
+      abilityPrefab:
+        guid: a7c8fe1fd4524ae48b3f1fe00131d6cf
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossErebos_Teleport
+      abilityPrefab:
+        guid: 826f5770c459f8945b054352e51fc778
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+  - editorName: Mon_Special_BossLightElemental
+    monsterPrefab:
+      guid: b1bf8439e9b72a94396b81056e3d13da
+      typeName: Mon_Special_BossLightElemental
+      typeAssemblyQualifiedName: Mon_Special_BossLightElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Special_BossLightElemental_BeamAtk_Spawner
+      abilityPrefab:
+        guid: b54f20063c3ccb64d9f4b44085a65ea6
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossLightElemental_BeamBarrage
+      abilityPrefab:
+        guid: fee10a46a6bb1984e98371e9b925cca8
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossLightElemental_Lightning_Spawner
+      abilityPrefab:
+        guid: 5837c62bb299e474099c1104d5d15158
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossLightElemental_Summon
+      abilityPrefab:
+        guid: 42896e3172d82604e9690b6e3768e042
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+  - editorName: Mon_Special_BossMaw
+    monsterPrefab:
+      guid: a8446e7b9a6384b46a29ea62c0c2ddd5
+      typeName: Mon_Special_BossMaw
+      typeAssemblyQualifiedName: Mon_Special_BossMaw, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Special_BossMaw_AnnihilationStance
+      abilityPrefab:
+        guid: c9d3117dbc55ddf488ee195473db78e3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_Atk
+      abilityPrefab:
+        guid: 8c80765216ecb544da368bdf7d06135d
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_Cataclysm_Spawner
+      abilityPrefab:
+        guid: f328adbb61dcc2947bcbbc9674f53206
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_ChainReaction
+      abilityPrefab:
+        guid: 17c9d148441515b439682706dc551ba3
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_Chomp_Charge
+      abilityPrefab:
+        guid: 793cace7ef6bb0a46ac5f99a5aa9b716
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_DarkSpear
+      abilityPrefab:
+        guid: e820c1d69e2d4824aa88632297c91bb2
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_MoonlightPact
+      abilityPrefab:
+        guid: 7370f321caeed3748a89b776398f16db
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_PillarOfFlame_Spawner
+      abilityPrefab:
+        guid: 69ff67a6940da164baada7531588968c
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_PrecisionShot
+      abilityPrefab:
+        guid: 5350f3f474c22434da09a08cc2b60534
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_Purgatory_Spawner
+      abilityPrefab:
+        guid: 9e8e02aa0967dd94f9abe9b722798e74
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_ScatterShot_Spawner
+      abilityPrefab:
+        guid: 4a8f120c884348d4799fe6ba0e357212
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_ShadowWalk
+      abilityPrefab:
+        guid: 63e0efeafb8607a4f86c1753ac3c7172
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossMaw_SliceThroat
+      abilityPrefab:
+        guid: 66098038645c5754ba458cad2c508f53
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Se_Mon_Special_BossMaw_ShadowOverdrive_Initial
+      abilityPrefab:
+        guid: 3217cb21d59b92146bba912b7b5c6970
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+  - editorName: Mon_Special_BossObliviax
+    monsterPrefab:
+      guid: 008f8143275b1da49bd167cd8cc171af
+      typeName: Mon_Special_BossObliviax
+      typeAssemblyQualifiedName: Mon_Special_BossObliviax, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    abilities:
+    - editorName: Ai_Mon_Special_BossObliviax_Artillery
+      abilityPrefab:
+        guid: 4439c0847cdfaf5448846cf0b6b15256
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_Atk
+      abilityPrefab:
+        guid: 10a6e7b3050cf3542abdcf9736f72594
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_BackStep
+      abilityPrefab:
+        guid: e85aa26f144674c4b9d8e21b81315206
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_ChargeSequence_Ready
+      abilityPrefab:
+        guid: abc11f4126440db48955b6f9d3ffd2ab
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_DashAtk_Spawner
+      abilityPrefab:
+        guid: 70b1dc908a9a9db4b9935f343bf22246
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_Laugh
+      abilityPrefab:
+        guid: defa90532383bd644a41ff9aec87bef4
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_NeedleAtk_Ready
+      abilityPrefab:
+        guid: d13ad23b0198d4b4199b5061aa72c9c0
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_ShadowWalk
+      abilityPrefab:
+        guid: aebd981a62aefdb48b823b54d9110c0b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_TurnAtk
+      abilityPrefab:
+        guid: 811f1015f071a644597e01ea1cbde77b
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48
+    - editorName: Ai_Mon_Special_BossObliviax_TurretMode
+      abilityPrefab:
+        guid: a02b470e51db9e2488eb9b0740924d63
+        typeName: GameObject
+        typeAssemblyQualifiedName: UnityEngine.GameObject, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        isMonoBehaviour: 0
+        isActor: 0
+      isBasicAttack: 0
+      countPerMonster: 48

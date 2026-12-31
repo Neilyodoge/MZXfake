@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_Forest_Default
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 9ae62e99d793d32409e555b5a4942e20
+      typeName: Mon_Forest_Scarab
+      typeAssemblyQualifiedName: Mon_Forest_Scarab, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 2
+    maxCount: 5
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: 6087916f117e24e44bcbc6a419bced8c
+      typeName: Mon_Forest_SpiderSpitter
+      typeAssemblyQualifiedName: Mon_Forest_SpiderSpitter, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: ccd379b5ec5f8be4f9751611cc74eec1
+      typeName: Mon_Forest_SpiderWarrior
+      typeAssemblyQualifiedName: Mon_Forest_SpiderWarrior, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 1
+    conditions:
+    - type: 0
+      conditionValueMin: 2
+      conditionValueMax: Infinity
+    useAnd: 0
+  - monster:
+      guid: 33ff0703328e9554b8d1d75bb639b119
+      typeName: Mon_Forest_Hound
+      typeAssemblyQualifiedName: Mon_Forest_Hound, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 3
+    conditions:
+    - type: 0
+      conditionValueMin: 3
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: a0f466853c03a664e873e9f2ec8ec292
+      typeName: Mon_Forest_Treant
+      typeAssemblyQualifiedName: Mon_Forest_Treant, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.25
+    minCount: 1
+    maxCount: 1
+    conditions:
+    - type: 0
+      conditionValueMin: 4
+      conditionValueMax: Infinity
+    useAnd: 1

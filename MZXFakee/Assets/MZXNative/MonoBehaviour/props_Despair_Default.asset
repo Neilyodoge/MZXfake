@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 232708127, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: props_Despair_Default
+  m_EditorClassIdentifier:
+  entries:
+  - prop:
+      guid: 8407cba5c1f02cf4591d1cdbe42c2876
+      typeName: PropEnt_Stone_DreamDust
+      typeAssemblyQualifiedName: PropEnt_Stone_DreamDust, Dew.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 1
+    count: {x: 2, y: 3}
+    roomIndexRange: {x: 0, y: 2147483647}
+  - prop:
+      guid: 13741e39e5e23dc419faa736a67371cf
+      typeName: PropEnt_Stone_Gold
+      typeAssemblyQualifiedName: PropEnt_Stone_Gold, Dew.Core, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 1
+    count: {x: 2, y: 2}
+    roomIndexRange: {x: 0, y: 2147483647}

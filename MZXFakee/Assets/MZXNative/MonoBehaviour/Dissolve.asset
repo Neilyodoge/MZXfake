@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1320214066, guid: 8c2337e3aa6758389c3a0488e44cd07b, type: 3}
+  m_Name: Dissolve
+  m_EditorClassIdentifier:
+  _active: 1
+  _shader: {fileID: 4800000, guid: 95332c5f4f035624a7748108bdbe60cc, type: 3}
+  _tweenMove:
+    enabled: 1
+    value:
+      Range: {x: 0, y: 7}
+      Value: 1
+  _tweenLerp:
+    enabled: 1
+    value:
+      Range: {x: 0, y: 7}
+      Value: 0.3
+  _scaleDefault: 0
+  _velocityDefault: {x: 0, y: 0, z: 0}
+  _textureDefault: {fileID: 2800000, guid: e09e187fb98957e9b2aa83dc20f0147f, type: 3}
+  _shadeDefault: 0

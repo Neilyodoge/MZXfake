@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1093044892, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: Room_Primus_Boss_0_Metadata
+  m_EditorClassIdentifier:
+  customRules:
+  - {fileID: 11400000, guid: 1830fa5dd16c5429aa6d55c1ef509fe1, type: 2}
+  customPropRules: []
+  sceneActors:
+  - Primus_Pizza1
+  - Shrine_PrimusEndingLightPillar
+  - Primus_Pizza0
+  hasSectionWithNoNodes: 0
+  area: 4656.25

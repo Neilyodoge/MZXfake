@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxMudFootsteps
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 55d6cbfc68145a2eadff010d63f2902b, type: 3}
+  - {fileID: 8300000, guid: d4a306c41a725ec7bbf5b79c1525344b, type: 3}
+  - {fileID: 8300000, guid: a1399d539ef95378a88bdd5302186626, type: 3}
+  - {fileID: 8300000, guid: 38bc98fe90e8541b9be8d7793ab8876a, type: 3}
+  - {fileID: 8300000, guid: 7b57589f223052c5b42411a858004fa2, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.1
+  maxPitch: 0.9
+  volume: 0.15
+  timeOffset: 0
+  <resourceId>k__BackingField: 7d8538bb30c92a846bb41b35bc90d972

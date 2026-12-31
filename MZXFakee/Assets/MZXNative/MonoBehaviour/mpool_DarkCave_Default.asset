@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_DarkCave_Default
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 074b38732ad4d454d953130dc7201b90
+      typeName: Mon_DarkCave_CaveBat
+      typeAssemblyQualifiedName: Mon_DarkCave_CaveBat, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 2
+    maxCount: 5
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: ad312488df695dd43a726e09201aa514
+      typeName: Mon_DarkCave_CaveSpider
+      typeAssemblyQualifiedName: Mon_DarkCave_CaveSpider, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: aa51cc656ea1c894ea3311e528a51983
+      typeName: Mon_DarkCave_DarkElemental
+      typeAssemblyQualifiedName: Mon_DarkCave_DarkElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 3
+    conditions:
+    - type: 0
+      conditionValueMin: 1
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: 3cb9cd901e44cb64086646b8f08f3e33
+      typeName: Mon_DarkCave_NightOlm
+      typeAssemblyQualifiedName: Mon_DarkCave_NightOlm, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 2
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: ac3527ea2fae9ca47adf94dc4f8176c2
+      typeName: Mon_DarkCave_Oppressor
+      typeAssemblyQualifiedName: Mon_DarkCave_Oppressor, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 3
+      conditionValueMax: Infinity
+    useAnd: 1

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -620169188, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: spawn_Despair_Default
+  m_EditorClassIdentifier:
+  pool: {fileID: 11400000, guid: 24d6517ef0ce5062b0a64ddad365105d, type: 2}
+  initialDelay: {x: 0, y: 0.5}
+  isBossSpawn: 0
+  wavesMin: 2
+  wavesMax: 3
+  populationPerWave: {x: 3, y: 4}
+  nextWavePopulationThreshold: {x: 2, y: 3}
+  waveTimeoutMin: 6
+  waveTimeoutMax: 10
+  spawnMinDistance: 3
+  spawnMaxDistance: 10
+  onOverPopulation: 0
+  stallCancelTimeout: 90

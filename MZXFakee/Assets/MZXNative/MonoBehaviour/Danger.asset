@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 480543412, guid: 0898fdae13c5574cb88681c24fc262c0, type: 3}
+  m_Name: Danger
+  m_EditorClassIdentifier:
+  active: 1
+  overlayTex:
+    m_OverrideState: 1
+    m_Value: {fileID: 2800000, guid: a3a0616d17385c5f880689173bf4cc78, type: 3}
+    dimension: 1
+  color:
+    m_OverrideState: 1
+    m_Value: {r: 0, g: 0.107189134, b: 0.65882355, a: 1}
+  intensity:
+    m_OverrideState: 1
+    m_Value: 0.342
+  size:
+    m_OverrideState: 1
+    m_Value: 0.475
+  shader: {fileID: 4800000, guid: c9c65953131b5fbbb11b1b4c3192385c, type: 3}

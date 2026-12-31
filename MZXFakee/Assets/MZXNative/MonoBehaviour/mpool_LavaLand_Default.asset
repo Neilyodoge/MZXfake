@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_LavaLand_Default
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 9ae62e99d793d32409e555b5a4942e20
+      typeName: Mon_Forest_Scarab
+      typeAssemblyQualifiedName: Mon_Forest_Scarab, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 2
+    maxCount: 5
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: ca2a865b585f7cb4fbe7ca8d35bc5adb
+      typeName: Mon_LavaLand_InfernoSpider
+      typeAssemblyQualifiedName: Mon_LavaLand_InfernoSpider, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: daea347fe51952444b8c09ffdb4ade2f
+      typeName: Mon_LavaLand_SuperheatedWolf
+      typeAssemblyQualifiedName: Mon_LavaLand_SuperheatedWolf, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 2
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: 37fc7771d7a2b5a45b711233e00c9f45
+      typeName: Mon_LavaLand_FireElemental
+      typeAssemblyQualifiedName: Mon_LavaLand_FireElemental, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 3
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: d131001049a874547a47ea086cd1b412
+      typeName: Mon_LavaLand_Magmadon
+      typeAssemblyQualifiedName: Mon_LavaLand_Magmadon, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.25
+    minCount: 1
+    maxCount: 1
+    conditions:
+    - type: 0
+      conditionValueMin: 4
+      conditionValueMax: Infinity
+    useAnd: 1

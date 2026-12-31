@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxFootstepBoots
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 2e13ff3bf55f5609a72b221f1bf5a6fc, type: 3}
+  - {fileID: 8300000, guid: 5354e72ec91954b394d13a0cf0790f3c, type: 3}
+  - {fileID: 8300000, guid: 884589ec272d55dbb9bd74b6b759dfd0, type: 3}
+  - {fileID: 8300000, guid: 035c1e9f39b3517683d450cfe01d7a09, type: 3}
+  - {fileID: 8300000, guid: cba46e481adb53fa9b310b1485372167, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.6
+  maxPitch: 0.7
+  volume: 0.4
+  timeOffset: 0
+  <resourceId>k__BackingField: f69907155d47b1744931e9966012062d

@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1503193282, guid: 62e992888fe65eadb0418b36fae8f685, type: 3}
+  m_Name: InternalSettings
+  m_EditorClassIdentifier:
+  m_standardDrawers:
+  - {fileID: 114709867586078768, guid: 1c18fe147909539eaab78ed0534ae029, type: 2}
+  - {fileID: 114709867586078768, guid: a297fd34dc285e7085d703996e21a306, type: 2}
+  - {fileID: 114061268324235159, guid: be0e7c056b74526b808e300162b92a97, type: 2}
+  - {fileID: 114243736805655561, guid: a849a33e81aa5a33834e9a8251954bf6, type: 2}
+  - {fileID: 114044625135789424, guid: c11b644c330e5310bc232ee2c8f8bbd9, type: 2}
+  - {fileID: 114243736805655561, guid: 961145aeb24b50bfb62a1ad5a4d468bf, type: 2}
+  - {fileID: 114044625135789424, guid: ed30b4cb3edb58dfbd85aaad514aad44, type: 2}
+  - {fileID: 114025901758691103, guid: 044ff90846985465aad6f8e5d5f7d62a, type: 2}
+  - {fileID: 114977153420339851, guid: 9a5a842a182a5ef589e7da1022c7adfc, type: 2}
+  - {fileID: 114061268324235159, guid: 1aa0cfc83d5957bbba7fefd1aafc729a, type: 2}
+  - {fileID: 114977153420339851, guid: f90ed7f6db185b6cb3ad11302670c531, type: 2}
+  - {fileID: 114642988549198181, guid: 8be77b69d0755cbdb9b7ebc5df998271, type: 2}
+  - {fileID: 114336590748365959, guid: ec0c4808c09b542b9c742953527a3429, type: 2}
+  - {fileID: 114372920208702427, guid: 133d138ce48058bebd59a66dd61e29bf, type: 2}
+  - {fileID: 114061268324235159, guid: f6ed2956fb7d5634810dc9fd4339026a, type: 2}
+  - {fileID: 114884547391421755, guid: 0141a2391c4056608bbb80e870731bfc, type: 2}
+  m_referenceDrawers:
+  - {fileID: 114587765826080250, guid: cd5ea64a198d5dbf9d67fb52a5bfcc0f, type: 2}
+  - {fileID: 114061268324235159, guid: 51a2dae150575dbb98df5f85eab3a72a, type: 2}
+  m_hiddenVariables:
+  - m_type: Object
+    m_variables:
+    - hideFlags
+    - useGUILayout
+    - runInEditMode
+    - m_CachedPtr
+    - m_InstanceID
+    - m_UnityRuntimeErrorString
+  - m_type: Renderer
+    m_variables:
+    - material
+    - materials
+  - m_type: MeshFilter
+    m_variables:
+    - mesh
+  - m_type: Transform
+    m_variables:
+    - '*'
+  - m_type: Component
+    m_variables:
+    - name
+    - tag
+  - m_type: Collider
+    m_variables:
+    - material
+  - m_type: Collider2D
+    m_variables:
+    - material
+  - m_type: CanvasRenderer
+    m_variables:
+    - '*'
+  - m_type: Animator
+    m_variables:
+    - bodyPosition
+    - bodyRotation
+    - playbackTime
+  m_exposedVariables:
+  - m_type: Transform
+    m_variables:
+    - localPosition
+    - localEulerAngles
+    - localScale

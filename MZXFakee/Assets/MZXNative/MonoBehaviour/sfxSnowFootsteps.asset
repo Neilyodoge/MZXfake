@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSnowFootsteps
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 4d0babae06fa5e9ba09e5bc7e5460898, type: 3}
+  - {fileID: 8300000, guid: 5bca27ca40ee51a8a890bae6a0d54cc7, type: 3}
+  - {fileID: 8300000, guid: 5c7684e8847e5777a7dd21c048974819, type: 3}
+  - {fileID: 8300000, guid: 32226b303a795879a7698c90ee5c64a3, type: 3}
+  - {fileID: 8300000, guid: f1f487126b805b1ba64a3291b2cb8275, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1
+  maxPitch: 1.4
+  volume: 0.1
+  timeOffset: 0
+  <resourceId>k__BackingField: 5e3a8dbc370a2d843b9aa8759a2903b8

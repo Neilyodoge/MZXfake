@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxGoldFlavour
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 9372d6ed53745769a8984a2a9299472d, type: 3}
+  - {fileID: 8300000, guid: 88df135ff570579cb0cc916365b8868c, type: 3}
+  - {fileID: 8300000, guid: d4b4a6082bc95196b66bc524ab5ba8e7, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 2
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: a9cfeb229d4f03a428fca319e45d7ad2

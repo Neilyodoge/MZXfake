@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -438352271, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: mpool_Sky_Default
+  m_EditorClassIdentifier:
+  scrambleOrder: 1
+  entries:
+  - monster:
+      guid: 0d9c6e2d71c94c5479672dc168add7e7
+      typeName: Mon_Sky_LittleBaam
+      typeAssemblyQualifiedName: Mon_Sky_LittleBaam, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.5
+    minCount: 2
+    maxCount: 3
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: 6b8c596c63750d44bbbac1b882f197d3
+      typeName: Mon_Sky_Baam
+      typeAssemblyQualifiedName: Mon_Sky_Baam, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.7
+    minCount: 2
+    maxCount: 2
+    conditions: []
+    useAnd: 1
+  - monster:
+      guid: 208ea5ff7f229c14c86a2f0c393c9bb0
+      typeName: Mon_Sky_StarSeed
+      typeAssemblyQualifiedName: Mon_Sky_StarSeed, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.75
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 2
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: f4fd9b4ae11f68546afcb3b2cb16c3f8
+      typeName: Mon_Sky_BigBaam_Regular
+      typeAssemblyQualifiedName: Mon_Sky_BigBaam_Regular, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.6
+    minCount: 1
+    maxCount: 2
+    conditions:
+    - type: 0
+      conditionValueMin: 3
+      conditionValueMax: Infinity
+    useAnd: 1
+  - monster:
+      guid: 4188544e42ef34d4e890b870b1ab116f
+      typeName: Mon_Sky_BigBaam_Rooter
+      typeAssemblyQualifiedName: Mon_Sky_BigBaam_Rooter, Dew.Contents, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+      isMonoBehaviour: 1
+      isActor: 1
+    chance: 0.35
+    minCount: 1
+    maxCount: 1
+    conditions:
+    - type: 0
+      conditionValueMin: 4
+      conditionValueMax: Infinity
+    useAnd: 0

@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -403799091, guid: 398017323be25a3494843ae886d04133, type: 3}
+  m_Name: CustomEffectComponent
+  m_EditorClassIdentifier:
+  active: 1
+  sobelThickness:
+    m_OverrideState: 0
+    m_Value: 1
+  sobelMultiplier:
+    m_OverrideState: 0
+    m_Value: 1
+  highlightedBoost:
+    m_OverrideState: 0
+    m_Value: 100
+  cartoonOutline:
+    m_OverrideState: 0
+    m_Value: 0
+  vfIntensity:
+    m_OverrideState: 1
+    m_Value: 0
+  vfRange:
+    m_OverrideState: 0
+    m_Value: {x: 0, y: 10}
+  vfIntensityBottom:
+    m_OverrideState: 0
+    m_Value: 0
+  vfRangeBottom:
+    m_OverrideState: 0
+    m_Value: {x: -100, y: -50}
+  vfColor:
+    m_OverrideState: 0
+    m_Value: {r: 0, g: 0, b: 0, a: 1}
+    hdr: 0
+  vfNoise:
+    m_OverrideState: 0
+    m_Value: {fileID: 0}
+  vfNoiseScale:
+    m_OverrideState: 0
+    m_Value: {x: 1, y: 1}
+  vfNoiseWeight:
+    m_OverrideState: 0
+    m_Value: 1
+  vfNoiseScroll:
+    m_OverrideState: 0
+    m_Value: {x: 0, y: 0}
+  vfSteps:
+    m_OverrideState: 0
+    m_Value: 10

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7fd9488000d3734a9e00ee676215985, type: 3}
+  m_Name: volExplode
+  m_EditorClassIdentifier:
+  components:
+  - {fileID: 11400000, guid: c0ffff4952d756d68248e2af19d76ebe, type: 2}
+  - {fileID: 11400000, guid: 1983d672cb3c5ad2b6469e1d1f906a70, type: 2}
+  - {fileID: 11400000, guid: 922aae626ced50d7a6b89f5345d58714, type: 2}
+  - {fileID: 11400000, guid: 336ae24996955d71b205e08360c69a4b, type: 2}

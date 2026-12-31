@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1705574310, guid: e6bcd03e32a353eaa78566161581cf48, type: 3}
+  m_Name: BRGIRConfig
+  m_EditorClassIdentifier:
+  cullingShader: {fileID: 7200000, guid: 8d716c0f5f1b5359bb16004bf30756b4, type: 2}
+  uploadShader: {fileID: 7200000, guid: 49d7fd37612157d6949494509d3efeab, type: 2}
+  occlusionShader: {fileID: 7200000, guid: 7e8b4cb34e385fbda459fe2ec7667e05, type: 2}
+  useBakedOcclusionCulling: 1
+  useGPUOcclusionCulling: 0
+  useHZBRetestPass: 0
+  hzbPixelExpansion: 2
+  shadowCasterOcclusion: 1
+  defaultSmallMeshSize: 0.3
+  defaultSmallMeshFadeMode: 0
+  defaultSmallMeshFadeWidth: 0.5
+  maxPoolRefsPerChunk: 128
+  initialChunkCount: 256
+  initialPoolCapacity: 4096
+  enableAutoCompaction: 0
+  prototypeIdleGracePeriod: 30
+  combineMultiMeshLODs: 1
+  enablePerInstanceColor: 0
+  enableSpeedTreeWind: 1
+  negativeScaleMode: 0
+  hdrpForwardDepthFix: 0
+  supportLegacyLightProbes: 0
+  terrainMaxUploadsPerFrame: 16
+  terrainMaxUnloadsPerFrame: 16
+  terrainMaxConcurrentJobs: 32
+  terrainCompleteJobsSameFrame: 0
+  terrainSkipThrottleOnStart: 0
+  terrainDetailUnloadHysteresis: 10
+  terrainDetailObjectMotionVectors: 0
+  cullDetailsAtDetailDistance: 1
+  allowTextureGrass: 0
+  _textureGrassShader: {fileID: 0}
+  maxShadowCrossfadeCascade: 4
+  debugDisableCrossfade: 0
+  animatedCrossfadeMode: 0
+  defaultAnimatedCrossfadeDuration: 0.3
+  skipIntermediateLODs: 1
+  debugDisableCPUChunkCulling: 0
+  debugDisableCulling: 0
+  debugDisableRendering: 0
+  debugDisableDrawFiltering: 0
+  showChunkBounds: 0
