@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxIdleVoice
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 1c41d12b85495c0c932b049603b023f2, type: 3}
+  - {fileID: 8300000, guid: 63b5d3462bbf5941ac37b3d7327ab2fd, type: 3}
+  - {fileID: 8300000, guid: 5d18395302e65d669643eb73dc72db3f, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.1
+  timeOffset: 0
+  <resourceId>k__BackingField: f896301c2e88933419a916552bf4f50d

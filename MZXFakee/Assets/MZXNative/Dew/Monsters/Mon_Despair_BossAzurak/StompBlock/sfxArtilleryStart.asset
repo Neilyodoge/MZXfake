@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxArtilleryStart
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: c82fd6e71adc502b911d6cfaf4113aa2, type: 3}
+  - {fileID: 8300000, guid: 13994a0f797c50599473cd96f90af704, type: 3}
+  - {fileID: 8300000, guid: 6a519a2ddf0f5a0799d476ae2574cfa9, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 1.5
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 31e3e8a86765f99478ed2d27267c1d1d

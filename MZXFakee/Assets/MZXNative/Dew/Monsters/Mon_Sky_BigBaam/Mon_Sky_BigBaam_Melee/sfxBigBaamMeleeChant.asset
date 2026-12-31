@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxBigBaamMeleeChant
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 014ff031f5b95ddb8a3ac55932a8f435, type: 3}
+  - {fileID: 8300000, guid: c535d7bc17c65a5298e7f9ca17c4f6bb, type: 3}
+  - {fileID: 8300000, guid: db5837385d7c53c598655d223a51748e, type: 3}
+  - {fileID: 8300000, guid: c20ab91d5b645d7b9d003bbf694d08fe, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 2.6
+  maxPitch: 2.8
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: d9cd47e62fd55b14ca4fc5e4faf7e4e8

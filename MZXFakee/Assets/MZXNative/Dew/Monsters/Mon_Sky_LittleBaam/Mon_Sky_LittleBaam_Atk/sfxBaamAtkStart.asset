@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxBaamAtkStart
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 7887d288383e52f6a61b166904218e02, type: 3}
+  - {fileID: 8300000, guid: 273cb624246f5323a9c7b211a929375a, type: 3}
+  - {fileID: 8300000, guid: fbfa14d70f22594ca6b290548fdfb3e9, type: 3}
+  - {fileID: 8300000, guid: 5e55ddd8cebf59b9a19b49d272019de1, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.45
+  volume: 1
+  timeOffset: 0
+  <resourceId>k__BackingField: 92b87a432ccce40449a8b988f4a05328

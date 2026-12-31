@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxScavengerSayAttack
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 6c1c7e6b4fcc5878b50e6086ca538507, type: 3}
+  - {fileID: 8300000, guid: 4d8c7eec090653a7a31853c99227d07e, type: 3}
+  - {fileID: 8300000, guid: f8f04d01da035a77a519999b29084bcc, type: 3}
+  - {fileID: 8300000, guid: 7203cff908315bc5945d40d732ffc1d6, type: 3}
+  - {fileID: 8300000, guid: 0cae7f3550b159a0bac35c3d5e8b24cb, type: 3}
+  - {fileID: 8300000, guid: ba4131e923c65ab2b84bace8cca15279, type: 3}
+  - {fileID: 8300000, guid: 4ddefd57612f5fbaa180ba91207c50a6, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.4
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 6a4b195ab2aee734fbaba0a0f76502d5

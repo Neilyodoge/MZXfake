@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxStabHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: b157a0a4e5f058c5872b9a19fd140c82, type: 3}
+  - {fileID: 8300000, guid: b6a20115975552a983a511661f245914, type: 3}
+  - {fileID: 8300000, guid: 5acf177919f35827b55ddefb9b9f7445, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1
+  maxPitch: 1.1
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: afb69e59028434449a3ade1b5f1fad2a

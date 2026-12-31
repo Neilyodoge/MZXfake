@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxDisplacerBitePrepare
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: b32ec9620d775174b059a937f223173b, type: 3}
+  - {fileID: 8300000, guid: f74958898c315a3bb4f2b7a06d5ab1a4, type: 3}
+  - {fileID: 8300000, guid: 14dd989489455ae385f8765d8eb42bf1, type: 3}
+  - {fileID: 8300000, guid: 3724ee5ad0185b6b8fa056ed2b2b24f1, type: 3}
+  - {fileID: 8300000, guid: 594cd74d6daa5619a1c1a75b1d1f5c76, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.4
+  maxPitch: 2
+  volume: 0.175
+  timeOffset: 0
+  <resourceId>k__BackingField: 4068a9e2afdc1ae4c87c5c7fe152cb10

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animLand
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 3b25061d132f5e1ab8b832ddad9b5c0f, type: 2}
+    trimRange: {x: 0.23292738, y: 0.92308265}
+    duration: 1.3
+    timeCurve: 0
+  onlyUpperBody: 0
+  overrideWalk: 2
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: cd59c51461177d343b993888db53d59d

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: SpiderBiteAnimPrepare
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: facc66424eb557d4b7bf56f6693afe8e, type: 2}
+    trimRange: {x: 0, y: 0.36783615}
+    duration: 0.85
+    timeCurve: 0
+  onlyUpperBody: 0
+  overrideWalk: 0
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: 865563e814a07db4b908f79f526e1bd2

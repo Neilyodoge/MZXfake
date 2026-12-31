@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxPillarLoop
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 14a61194fbf357548778e55f487ed259, type: 3}
+  - {fileID: 8300000, guid: 78d6af0e91375296898503179c68c3d0, type: 3}
+  - {fileID: 8300000, guid: c075d843cfc250788729ee4a01914ead, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.55
+  maxPitch: 0.75
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: a2208d882c40c73418d210090487e78f

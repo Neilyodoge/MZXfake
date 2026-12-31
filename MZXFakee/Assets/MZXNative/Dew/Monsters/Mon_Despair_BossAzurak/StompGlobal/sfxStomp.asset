@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxStomp
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 626d011f7f5c56d1a4c4c2a3d31c8da8, type: 3}
+  pitch: 2
+  randomizePitch: 1
+  minPitch: 0.8
+  maxPitch: 1.35
+  volume: 0.5
+  timeOffset: 0.22
+  <resourceId>k__BackingField: e5d3bc331affcd54fa7dfccf52132f47

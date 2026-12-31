@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animAttackPrepare
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: bf37836a49fc5ba2a19f03159df2d439, type: 2}
+    trimRange: {x: 0, y: 0.21246524}
+    duration: 0.8
+    timeCurve: 0
+  - rawClip: {fileID: 7400000, guid: 392bae7a6efd5d3e8a0a33cc50f38d44, type: 2}
+    trimRange: {x: 0, y: 0.21856356}
+    duration: 0.8
+    timeCurve: 0
+  onlyUpperBody: 0
+  overrideWalk: 0
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: 0ea2739ef7325204cb05fc412a6cad2a

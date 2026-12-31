@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxScarabDeath
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 64f9d5e132a75d15897414a9de6bd8aa, type: 3}
+  - {fileID: 8300000, guid: 192a135b37525130902bed9540031330, type: 3}
+  - {fileID: 8300000, guid: 52416c3b61355b06a850e67b3c265a07, type: 3}
+  - {fileID: 8300000, guid: 2a9e2360c6785cccbc51cd37a1014ff0, type: 3}
+  - {fileID: 8300000, guid: bf11cac3180351f998d0e47f5abef5a3, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.75
+  timeOffset: 0
+  <resourceId>k__BackingField: 46666f0433f06014cbd107e899e3e997

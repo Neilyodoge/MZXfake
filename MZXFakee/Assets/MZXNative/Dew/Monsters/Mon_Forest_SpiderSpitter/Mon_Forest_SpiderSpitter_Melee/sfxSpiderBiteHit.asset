@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSpiderBiteHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 0154e67c595954fbb96cc1db26f47339, type: 3}
+  - {fileID: 8300000, guid: 10dcffbbdd9e50b590a2082df180b757, type: 3}
+  - {fileID: 8300000, guid: 2c712126e8505ec4939e837d06659a27, type: 3}
+  - {fileID: 8300000, guid: 8913b61c3b195af0b027c382cee98990, type: 3}
+  - {fileID: 8300000, guid: 7cc74f5e727b5cbdb5dcd85e114371d7, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.5
+  maxPitch: 1.65
+  volume: 0.5
+  timeOffset: 0
+  <resourceId>k__BackingField: c5bfc2a045a88f041b47f15489256db9

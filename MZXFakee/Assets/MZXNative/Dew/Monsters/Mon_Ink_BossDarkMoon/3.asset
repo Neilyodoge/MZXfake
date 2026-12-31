@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: 3
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f2b5a06da66150d88d512bad765ac22d, type: 3}
+  - {fileID: 8300000, guid: 466364f7c4495abf8cfa3f866ca5038b, type: 3}
+  - {fileID: 8300000, guid: d87aa37fa8f35072a9d28fda2fffee5a, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.7
+  maxPitch: 2.2
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: 0fd26de22976c0049a893b094791c894

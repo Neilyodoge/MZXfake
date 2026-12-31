@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxDarkElementalCastSay
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: e0b734d1133457ce8e54ff6030208234, type: 3}
+  - {fileID: 8300000, guid: 7a2fac29c7555af8ae157942af42ee0e, type: 3}
+  - {fileID: 8300000, guid: a3fe59c489c751f39674b396056e352b, type: 3}
+  - {fileID: 8300000, guid: 7ca2b7fdb2cf5cd8a3d03089cbb22f46, type: 3}
+  - {fileID: 8300000, guid: 8b88da02aa355c52b4bf7646237693a7, type: 3}
+  pitch: 1.7
+  randomizePitch: 0
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: dc40f680f0152d3448537a1eb66f6c90

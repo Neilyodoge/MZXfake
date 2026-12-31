@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animStart
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 14e5f845cf255ed1930f0cec7ff80bf3, type: 2}
+    trimRange: {x: 0.22122909, y: 0.26592183}
+    duration: 6
+    timeCurve: 0
+  onlyUpperBody: 1
+  overrideWalk: 2
+  overrideWalkNormalizedDuration: 6
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: 9f802989463957d488a2d52949815c5e

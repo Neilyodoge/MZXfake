@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxIceElementalSay
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 2d588daf17635c99b408fe24d2d6ec62, type: 3}
+  - {fileID: 8300000, guid: 450bdb053ac656599ec12c8454127564, type: 3}
+  - {fileID: 8300000, guid: 2f322f9df2955bacb769089af7cde462, type: 3}
+  - {fileID: 8300000, guid: ff192903e2655912b9cc4fbc8068c004, type: 3}
+  - {fileID: 8300000, guid: b5977e18996d51bfa42d49ad45ad93a6, type: 3}
+  pitch: 1.4
+  randomizePitch: 0
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.6
+  timeOffset: 0
+  <resourceId>k__BackingField: 96859c2cf9c3bcf499ac39c3c4d010dd

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxPillarHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 7ef9ecc2d2a45103b89a19f79fe05900, type: 3}
+  - {fileID: 8300000, guid: 092e9aa4be7d50ad9dbd146f3847b8f5, type: 3}
+  - {fileID: 8300000, guid: cf9a30c13f84585dacb57311a81a5985, type: 3}
+  - {fileID: 8300000, guid: ac3c05a25e24586b9dcdcce170756a39, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.3
+  maxPitch: 1.8
+  volume: 0.25
+  timeOffset: 0
+  <resourceId>k__BackingField: 56f5046778497944fa87490daf9c5b2c

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxScarabSayAttack
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: a14050f5e3db51b7af76f892b0f200f0, type: 3}
+  - {fileID: 8300000, guid: 3ae2a5671b8e5fa0b99f91fbe3434adf, type: 3}
+  - {fileID: 8300000, guid: b73fbbea0ce9518e86d0356d3c431454, type: 3}
+  - {fileID: 8300000, guid: 3a15dc841778532c989a1d7d794c801d, type: 3}
+  - {fileID: 8300000, guid: 38127887bbfd5cc094ae3c651c9fbc58, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.75
+  timeOffset: 0
+  <resourceId>k__BackingField: 7a6308d39dd8a0748ad454f611c30c03

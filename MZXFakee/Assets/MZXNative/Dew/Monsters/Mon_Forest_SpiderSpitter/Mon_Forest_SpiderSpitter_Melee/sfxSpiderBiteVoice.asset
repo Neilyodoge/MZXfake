@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxSpiderBiteVoice
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: bcd5930fa403538395e459f668a2fa85, type: 3}
+  - {fileID: 8300000, guid: 9409272a00bb5d619f8aa53cbe21b90a, type: 3}
+  - {fileID: 8300000, guid: 76dcf5e17e02570f9f79f3ee43f581f2, type: 3}
+  - {fileID: 8300000, guid: 0c252bf91c4b5a11939919f2cb974c2a, type: 3}
+  - {fileID: 8300000, guid: ed891a67669e5e76b462a177631d31ea, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 1.2
+  maxPitch: 1.3
+  volume: 0.7
+  timeOffset: 0
+  <resourceId>k__BackingField: 7adaa7620f203784dbca4025ecec49aa

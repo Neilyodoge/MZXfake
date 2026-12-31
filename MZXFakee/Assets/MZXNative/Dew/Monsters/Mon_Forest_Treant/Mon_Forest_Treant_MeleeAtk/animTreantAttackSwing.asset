@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -763549096, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: animTreantAttackSwing
+  m_EditorClassIdentifier:
+  entries:
+  - rawClip: {fileID: 7400000, guid: 0c12a589c26d51f6a46a7a6a42296a31, type: 2}
+    trimRange: {x: 0.50880146, y: 1.3999996}
+    duration: 1.5
+    timeCurve: 2
+  - rawClip: {fileID: 7400000, guid: fdafb0486f755f5f8be39f9c28c33264, type: 2}
+    trimRange: {x: 0.52710986, y: 1.4000015}
+    duration: 1.5
+    timeCurve: 2
+  onlyUpperBody: 0
+  overrideWalk: 0
+  overrideWalkNormalizedDuration: 1
+  hideWeaponOnHeroes: 1
+  <resourceId>k__BackingField: b621bfb78d28e594bbecd63b2b0799f1

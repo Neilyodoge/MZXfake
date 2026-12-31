@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxDraw
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: 505a4d54798b5889a0f00333543907bd, type: 3}
+  - {fileID: 8300000, guid: 780f1def1b375623b50d8f94cc82748c, type: 3}
+  - {fileID: 8300000, guid: 02202ae559465e1e8de744c752e93158, type: 3}
+  pitch: 1
+  randomizePitch: 1
+  minPitch: 0.9
+  maxPitch: 1.1
+  volume: 0.2
+  timeOffset: 0
+  <resourceId>k__BackingField: df78c092e7743434284350f1d69cde71

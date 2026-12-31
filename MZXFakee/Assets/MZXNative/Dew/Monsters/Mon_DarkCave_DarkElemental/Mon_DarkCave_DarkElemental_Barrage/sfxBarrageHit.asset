@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxBarrageHit
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f998396ed7a2596382b75d22128d84ad, type: 3}
+  - {fileID: 8300000, guid: 61b50c6df0aa56dc88f1c2bb12afdf06, type: 3}
+  - {fileID: 8300000, guid: a6c4330b1f285230a2f3d36068692987, type: 3}
+  pitch: 1.64
+  randomizePitch: 1
+  minPitch: 1.25
+  maxPitch: 2
+  volume: 0.3
+  timeOffset: 0
+  <resourceId>k__BackingField: 69b46d167b306cc4f93d60f19b5c3c0e

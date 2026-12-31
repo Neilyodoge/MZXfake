@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1836772295, guid: 9b9434d100ec5cd897e3d785c909b3a5, type: 3}
+  m_Name: sfxWolfDeath
+  m_EditorClassIdentifier:
+  clips:
+  - {fileID: 8300000, guid: f52bdbddb882576b9e25d5297161d425, type: 3}
+  - {fileID: 8300000, guid: 860246851c5a5727836c2a0a7e0df884, type: 3}
+  - {fileID: 8300000, guid: a1c95481ea70540aa71f57c347f32e7a, type: 3}
+  - {fileID: 8300000, guid: 762ea132a6995abab74fc94beecc7f1d, type: 3}
+  - {fileID: 8300000, guid: 5db47246fa165c2ba83e6854fef5fb46, type: 3}
+  pitch: 0.6
+  randomizePitch: 1
+  minPitch: 0.7
+  maxPitch: 0.8
+  volume: 0.45
+  timeOffset: 0
+  <resourceId>k__BackingField: 65e849447c029464e8deda171aab5fdc
